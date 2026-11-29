@@ -6,14 +6,14 @@
 | 2 🥈  | derinturitierutz      | 122       |
 | 3 🥉  | derintu               | 118       |
 | 4     | larvaew               | 112       |
-| 5     | uumgi                 | 108 (+1)  |
+| 5     | uumgi                 | 108       |
 | 6     | lluuucy               | 105       |
 | 7     | osnyisdead            | 104       |
 | 8     | leanmeister           | 102       |
 | 8     | qu4ttromila           | 102       |
 | 10    | dougiefresh_83*       | 100       |
+| 11 ⬆  | breadworms            | 98 (+1)   |
 | 11    | dazedforevermore      | 98        |
-| 12    | breadworms            | 97 (+1)   |
 | 13    | ytp_dl*               | 95        |
 | 14    | kishma9               | 94        |
 | 15    | destin357             | 90        |
@@ -54,4 +54,4 @@ _This does not include fish seen through gifting to another player during the wi
 
 _Only showing fishers who have seen >= 50 fish_
 
-_Last updated at 2026-11-22 10:54:13 UTC_
+_Last updated at 2026-11-29 11:08:11 UTC_

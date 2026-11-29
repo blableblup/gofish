@@ -23,10 +23,10 @@
 | 19    | 🐟 fish            | 47.64         | anyonebutfejjy    | 2026-10-27 01:18:38 |
 | 20    | 🪨 rock            | 46.46         | onetriforce       | 2026-04-18 01:40:58 |
 | 21    | 🗡️ dagger           | 45.57         | wildturky82       | 2025-05-26 04:26:17 |
-| 22 ⬆  | 🦪 oyster          | 41.00 (+3.68) | rustnroll         | 2026-11-10 04:17:58 |
-| 23 ⬇  | 🧟 deadbody        | 39.14         | therealreplica    | 2026-09-01 03:14:48 |
-| 24 ⬇  | 👑 crown           | 38.17         | allspice_boatrace | 2025-04-08 01:50:15 |
-| 25 ⬇  | 🦫 beaver          | 37.56         | aaurie            | 2025-07-25 03:29:55 |
+| 22    | 🦪 oyster          | 41.00         | rustnroll         | 2026-11-10 04:17:58 |
+| 23    | 🧟 deadbody        | 39.14         | therealreplica    | 2026-09-01 03:14:48 |
+| 24    | 👑 crown           | 38.17         | allspice_boatrace | 2025-04-08 01:50:15 |
+| 25    | 🦫 beaver          | 37.56         | aaurie            | 2025-07-25 03:29:55 |
 | 26    | 🦐 shrimp          | 32.35         | jeffbethyname69   | 2025-04-18 01:22:50 |
 | 27    | 🐡 blowfish        | 31.60         | amatusz           | 2026-05-16 05:41:27 |
 | 28    | 🧽 sponge          | 28.32         | allspice_boatrace | 2025-07-04 02:50:18 |
@@ -48,7 +48,7 @@
 | 44    | 🦆 duck            | 10.04         | mirzaasjad_       | 2025-07-21 07:24:28 |
 | 45    | 💀 skull           | 10.00         | boogie_310        | 2025-09-05 06:52:36 |
 | 46    | 🪱 worm            | 9.73          | gofishgamer       | 2025-11-20 05:35:28 |
-| 47    | 🧊 icecube         | 8.60          | amatusz           | 2026-02-24 06:14:02 |
+| 47    | 🧊 icecube         | 9.20 (+0.60)  | amatusz           | 2026-11-24 05:24:36 |
 | 48    | 🦎 lizard          | 7.66          | aaurie            | 2025-03-29 01:03:36 |
 | 49    | 🩲 briefs          | 7.07          | jeffbethyname69   | 2025-08-04 01:47:45 |
 | 50    | 🧸 teddybear       | 6.20          | aaurie            | 2025-03-10 00:33:21 |
@@ -80,4 +80,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-15 09:24:53 UTC_
+_Last updated at 2026-11-29 11:09:56 UTC_

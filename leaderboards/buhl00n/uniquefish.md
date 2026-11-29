@@ -3,7 +3,7 @@
 | Rank  | Player         | Fish seen |
 |:------|:---------------|:----------|
 | 1 🥇  | buhl00n        | 85        |
-| 2 🥈  | gimmeschmoneys | 53 (+2)   |
+| 2 🥈  | gimmeschmoneys | 54 (+1)   |
 | 3 🥉  | glorp_fishing  | 40        |
 | 4     | vagdy          | 39        |
 | 5     | ofaisalz       | 20        |
@@ -12,4 +12,4 @@ _This does not include fish seen through gifting to another player during the wi
 
 _Only showing fishers who have seen >= 20 fish_
 
-_Last updated at 2026-11-15 09:23:51 UTC_
+_Last updated at 2026-11-29 11:08:12 UTC_

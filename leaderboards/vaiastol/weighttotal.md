@@ -2,23 +2,23 @@
 
 | Rank  | Player                | Total Weight in lbs |
 |:------|:----------------------|:--------------------|
-| 1 🥇  | vaiastol              | 59005.57 (+298.32)  |
+| 1 🥇  | vaiastol              | 59361.70 (+356.13)  |
 | 2 🥈  | hahppyy               | 36131.39            |
 | 3 🥉  | eelacy                | 16302.36            |
-| 4     | proswift              | 13585.27 (+6.48)    |
+| 4     | proswift              | 13587.41 (+2.14)    |
 | 5     | divra__               | 12549.83            |
-| 6     | garout                | 12474.59            |
+| 6     | garout                | 12474.94 (+0.35)    |
 | 7     | ichezero              | 11210.20            |
-| 8 ⬆   | zfk770                | 9969.72 (+346.86)   |
-| 9 ⬇   | nicestnarwhal         | 9929.13             |
-| 10 ⬇  | leastsussyimposter    | 9791.51             |
-| 11 ⬇  | leanmeister           | 9660.42             |
+| 8     | zfk770                | 10322.83 (+353.11)  |
+| 9     | nicestnarwhal         | 9929.13             |
+| 10    | leastsussyimposter    | 9791.51             |
+| 11    | leanmeister           | 9660.42             |
 | 12    | thespecialone22       | 9311.66             |
 | 13    | ryakarr               | 7983.04             |
 | 14    | dazedforevermore      | 5610.15             |
 | 15    | itsthara              | 5215.87             |
-| 16 ⬆  | louisemaxxing         | 4975.57 (+92.37)    |
-| 17 ⬇  | pengeg                | 4975.48             |
+| 16    | louisemaxxing         | 4975.57             |
+| 17    | pengeg                | 4975.48             |
 | 18    | julialuxel            | 4536.16             |
 | 19    | milesdotcom           | 2546.43             |
 | 20    | tiaguitos97           | 2319.20             |
@@ -39,11 +39,11 @@
 | 35    | esmeohmy              | 445.30              |
 | 36    | houseofleaves*        | 439.90              |
 | 37    | creepycode*           | 434.45              |
-| 38    | ermnest               | 352.56              |
-| 39    | v6r_                  | 325.01              |
-| 40    | j4song                | 321.68              |
-| 41 ⬆  | jorpiter              | 296.93 (+13.88)     |
-| 42 ⬇  | lisa_bin              | 286.41              |
+| 38 ⬆  | jorpiter              | 357.72 (+60.79)     |
+| 39 ⬇  | ermnest               | 352.56              |
+| 40 ⬇  | v6r_                  | 325.01              |
+| 41 ⬇  | j4song                | 321.68              |
+| 42    | lisa_bin              | 286.41              |
 | 43    | respirate_            | 268.58              |
 | 44    | sandwichsundays*      | 254.32              |
 | 45    | thetaxmen             | 239.00              |
@@ -54,4 +54,4 @@
 
 _Only showing fishers with a total weight of >= 200 lbs_
 
-_Last updated at 2026-11-22 10:54:18 UTC_
+_Last updated at 2026-11-29 11:08:10 UTC_

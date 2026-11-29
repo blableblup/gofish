@@ -12,29 +12,29 @@
 | 8     | 🍄‍🟫 mushroom      | 15.75         | respirate_         | 2026-01-02 16:35:14 |
 | 9     | 🦫 beaver          | 15.30         | slimdoggiedog      | 2025-03-29 03:22:14 |
 | 10    | 🐉 dragon          | 12.52         | jonysays           | 2025-10-11 01:04:20 |
-| 11 ⬆  | 🪵 log             | 8.85          | anyonebutfejjy     | 2026-09-25 01:08:31 |
-| 12 ⬆  | 🦈 shark           | 7.26          | guy_farting420     | 2026-09-11 00:46:11 |
-| 13 ⬆  | 🐙 octopus         | 7.25          | gofishgamer        | 2025-11-18 23:02:49 |
-| 14 ⬆  | 🐋 whale           | 6.76          | bluezebra17        | 2025-07-05 05:35:40 |
-| 15 ⬆  | 🧴 sunscreenbottle | 6.17          | jeffbethyname69    | 2026-07-06 06:03:58 |
-| 16 ⬆  | 👒 hat             | 5.69          | amatusz            | 2025-07-07 03:54:58 |
-| 17 ⬆  | 🦭 seal            | 4.97          | twofistedtales     | 2025-11-24 06:35:56 |
-| 18 ⬆  | 🍄 oceanplant      | 4.77          | amatusz            | 2026-03-31 01:43:02 |
-| 19 ⬆  | 🪨 rock            | 4.25          | jeffbethyname69    | 2025-08-08 02:14:50 |
-| 20 ⬆  | 🐳 bluewhale       | 3.98          | allspice_boatrace  | 2026-05-12 02:29:22 |
-| 21 ⬆  | 🦑 squid           | 3.44          | boogie_310         | 2025-04-01 01:15:13 |
-| 22 ⬆  | 🪀 bobber          | 2.66          | mademooselle       | 2025-03-15 02:57:35 |
-| 23 ⬆  | 🩲 briefs          | 2.58          | jimmybooger        | 2025-09-06 07:35:03 |
-| 24 ⬆  | 🐬 dolphin         | 2.50          | amatusz            | 2025-08-22 02:24:12 |
-| 25 ⬆  | 🧃 beveragebox     | 2.48          | dolp_fin           | 2025-07-11 22:58:52 |
-| 26 ⬆  | 🦦 otter           | 2.32          | boogie_310         | 2025-12-02 06:24:21 |
-| 27 ⬆  | 🐡 blowfish        | 2.19          | 21mtd              | 2025-07-19 08:41:14 |
-| 28 ⬆  | 🎃 pumpkin         | 2.12          | gofishgamer        | 2025-11-26 07:36:18 |
-| 29 ⬆  | 🪼 jellyfish       | 2.10          | twofistedtales     | 2025-09-05 06:19:28 |
-| 30 ⬆  | 🕶️ darksunglasses   | 1.95          | jeffbethyname69    | 2025-08-30 01:35:48 |
-| 30 ⬆  | 🧸 teddybear       | 1.95          | jeffbethyname69    | 2025-03-21 21:47:38 |
-| 32 ⬆  | 🐊 crocodile       | 1.55          | honeytonguedbee    | 2026-04-04 03:19:50 |
-| 33 ⬇  | 🦠 plankton        | 1.48 (-10.57) | anyonebutfejjy     | 2026-11-10 04:53:07 |
+| 11    | 🪵 log             | 8.85          | anyonebutfejjy     | 2026-09-25 01:08:31 |
+| 12    | 🦈 shark           | 7.26          | guy_farting420     | 2026-09-11 00:46:11 |
+| 13    | 🐙 octopus         | 7.25          | gofishgamer        | 2025-11-18 23:02:49 |
+| 14    | 🐋 whale           | 6.76          | bluezebra17        | 2025-07-05 05:35:40 |
+| 15    | 🧴 sunscreenbottle | 6.17          | jeffbethyname69    | 2026-07-06 06:03:58 |
+| 16    | 👒 hat             | 5.69          | amatusz            | 2025-07-07 03:54:58 |
+| 17    | 🦭 seal            | 4.97          | twofistedtales     | 2025-11-24 06:35:56 |
+| 18    | 🍄 oceanplant      | 4.77          | amatusz            | 2026-03-31 01:43:02 |
+| 19    | 🪨 rock            | 4.25          | jeffbethyname69    | 2025-08-08 02:14:50 |
+| 20    | 🐳 bluewhale       | 3.98          | allspice_boatrace  | 2026-05-12 02:29:22 |
+| 21    | 🦑 squid           | 3.44          | boogie_310         | 2025-04-01 01:15:13 |
+| 22    | 🪀 bobber          | 2.66          | mademooselle       | 2025-03-15 02:57:35 |
+| 23    | 🩲 briefs          | 2.58          | jimmybooger        | 2025-09-06 07:35:03 |
+| 24    | 🐬 dolphin         | 2.50          | amatusz            | 2025-08-22 02:24:12 |
+| 25    | 🧃 beveragebox     | 2.48          | dolp_fin           | 2025-07-11 22:58:52 |
+| 26    | 🦦 otter           | 2.32          | boogie_310         | 2025-12-02 06:24:21 |
+| 27    | 🐡 blowfish        | 2.19          | 21mtd              | 2025-07-19 08:41:14 |
+| 28    | 🎃 pumpkin         | 2.12          | gofishgamer        | 2025-11-26 07:36:18 |
+| 29    | 🪼 jellyfish       | 2.10          | twofistedtales     | 2025-09-05 06:19:28 |
+| 30    | 🕶️ darksunglasses   | 1.95          | jeffbethyname69    | 2025-08-30 01:35:48 |
+| 30    | 🧸 teddybear       | 1.95          | jeffbethyname69    | 2025-03-21 21:47:38 |
+| 32    | 🐊 crocodile       | 1.55          | honeytonguedbee    | 2026-04-04 03:19:50 |
+| 33    | 🦠 plankton        | 1.48          | anyonebutfejjy     | 2026-11-10 04:53:07 |
 | 34    | ☘️ clover           | 1.46          | aaurie             | 2025-04-05 03:48:04 |
 | 35    | 🧊 icecube         | 1.45          | bluezebra17        | 2025-11-29 07:49:36 |
 | 36    | 🦆 duck            | 1.42          | herbemoji          | 2025-03-13 04:34:56 |
@@ -61,23 +61,23 @@
 | 56    | 🧽 sponge          | 0.16          | allspice_boatrace  | 2025-06-23 02:54:57 |
 | 58    | 🪳 cockroach       | 0.14          | 21mtd              | 2025-05-23 06:12:47 |
 | 59    | 🩴 thongsandal     | 0.13          | victorvondoom313   | 2025-06-23 02:10:17 |
-| 60    | 🥫 cannedfood      | 0.11          | allspice_boatrace  | 2025-03-29 02:36:56 |
-| 61    | 🐌 snail           | 0.06          | aaurie             | 2025-03-24 06:30:10 |
-| 61    | 🌷 tulip           | 0.06          | aaurie             | 2025-04-14 04:00:42 |
-| 63    | 🌿 seaweed         | 0.05          | darkbingus         | 2025-03-15 09:31:15 |
-| 63    | 🧦 socks           | 0.05          | yourdadscameraroll | 2025-04-21 06:31:34 |
-| 65    | 🥪 sandwich        | 0.04          | amatusz            | 2026-05-23 03:14:21 |
-| 65    | 🧵 wireline        | 0.04          | nalls              | 2025-03-22 04:41:42 |
-| 67    | 👢 boot            | 0.02          | amatusz            | 2026-02-02 03:31:51 |
-| 67    | 🪶 feather         | 0.02          | bluezebra17        | 2025-08-04 03:34:08 |
-| 67    | 💀 skull           | 0.02          | wildturky82        | 2025-10-14 03:42:07 |
-| 70    | 🌰 acorn           | 0.01          | aaurie             | 2025-10-04 06:13:57 |
-| 70    | 🦀 crab            | 0.01          | jeffbethyname69    | 2025-05-12 05:03:42 |
-| 70    | 🪝 hook            | 0.01          | mademooselle       | 2025-03-11 00:06:05 |
-| 70    | 🎏 lure            | 0.01          | boogie_310         | 2025-03-14 05:15:15 |
+| 60 ⬆  | 🐌 snail           | 0.06          | aaurie             | 2025-03-24 06:30:10 |
+| 60 ⬆  | 🌷 tulip           | 0.06          | aaurie             | 2025-04-14 04:00:42 |
+| 62 ⬆  | 🌿 seaweed         | 0.05          | darkbingus         | 2025-03-15 09:31:15 |
+| 62 ⬆  | 🧦 socks           | 0.05          | yourdadscameraroll | 2025-04-21 06:31:34 |
+| 64 ⬆  | 🥪 sandwich        | 0.04          | amatusz            | 2026-05-23 03:14:21 |
+| 64 ⬆  | 🧵 wireline        | 0.04          | nalls              | 2025-03-22 04:41:42 |
+| 66 ⬆  | 👢 boot            | 0.02          | amatusz            | 2026-02-02 03:31:51 |
+| 66 ⬆  | 🪶 feather         | 0.02          | bluezebra17        | 2025-08-04 03:34:08 |
+| 66 ⬆  | 💀 skull           | 0.02          | wildturky82        | 2025-10-14 03:42:07 |
+| 69 ⬆  | 🌰 acorn           | 0.01          | aaurie             | 2025-10-04 06:13:57 |
+| 69 ⬇  | 🥫 cannedfood      | 0.01 (-0.10)  | anyonebutfejjy     | 2026-11-28 02:41:41 |
+| 69 ⬆  | 🦀 crab            | 0.01          | jeffbethyname69    | 2025-05-12 05:03:42 |
+| 69 ⬆  | 🪝 hook            | 0.01          | mademooselle       | 2025-03-11 00:06:05 |
+| 69 ⬆  | 🎏 lure            | 0.01          | boogie_310         | 2025-03-14 05:15:15 |
 | 74    | 🐟 fish            | 0.00          | boogie_310         | 2026-01-31 06:48:50 |
 | 74    | 🐚 shell           | 0.00          | dolp_fin           | 2025-09-26 06:29:42 |
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-15 09:26:35 UTC_
+_Last updated at 2026-11-29 11:07:49 UTC_

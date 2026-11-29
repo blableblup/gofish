@@ -11,21 +11,21 @@
 		"fishid": 288906,
 		"chatid": 17790,
 		"date": "2026-09-19T22:53:37Z",
-		"rank": 79
+		"rank": 78
 	},
 	"acorn": {
-		"player": "zfk770",
-		"playerid": 4805,
-		"weight": 3.89,
+		"player": "vaiastol",
+		"playerid": 1135,
+		"weight": 1.68,
 		"bot": "gofishgame",
 		"fishtype": "🌰",
 		"fishname": "acorn",
 		"catchtype": "normal",
 		"chat": "vaiastol",
-		"fishid": 297716,
-		"chatid": 18656,
-		"date": "2026-11-20T08:49:39Z",
-		"rank": 116
+		"fishid": 298480,
+		"chatid": 18750,
+		"date": "2026-11-27T18:55:46Z",
+		"rank": 119
 	},
 	"ant": {
 		"player": "hahppyy",
@@ -39,7 +39,7 @@
 		"fishid": 283483,
 		"chatid": 17270,
 		"date": "2026-08-12T10:39:01Z",
-		"rank": 58
+		"rank": 57
 	},
 	"apple": {
 		"player": "hahppyy",
@@ -67,7 +67,7 @@
 		"fishid": 273996,
 		"chatid": 15925,
 		"date": "2026-07-06T18:38:09Z",
-		"rank": 42
+		"rank": 41
 	},
 	"bat": {
 		"player": "j4song",
@@ -81,7 +81,7 @@
 		"fishid": 248262,
 		"chatid": 12395,
 		"date": "2026-03-22T15:45:04Z",
-		"rank": 28
+		"rank": 27
 	},
 	"beaver": {
 		"player": "proswift",
@@ -95,7 +95,7 @@
 		"fishid": 294028,
 		"chatid": 18409,
 		"date": "2026-10-28T04:50:38Z",
-		"rank": 99
+		"rank": 96
 	},
 	"bee": {
 		"player": "divra__",
@@ -110,7 +110,7 @@
 		"fishid": 281806,
 		"chatid": 17074,
 		"date": "2026-08-02T21:08:22Z",
-		"rank": 50
+		"rank": 49
 	},
 	"bell": {
 		"player": "vaiastol",
@@ -137,7 +137,7 @@
 		"fishid": 285513,
 		"chatid": 17538,
 		"date": "2026-08-28T16:20:45Z",
-		"rank": 65
+		"rank": 64
 	},
 	"blackcat": {
 		"player": "hahppyy",
@@ -165,7 +165,7 @@
 		"fishid": 292637,
 		"chatid": 18246,
 		"date": "2026-10-17T01:07:53Z",
-		"rank": 93
+		"rank": 92
 	},
 	"bluewhale": {
 		"player": "itsthara",
@@ -179,7 +179,7 @@
 		"fishid": 277695,
 		"chatid": 16719,
 		"date": "2026-07-21T14:33:31Z",
-		"rank": 45
+		"rank": 44
 	},
 	"bobacup": {
 		"player": "garout",
@@ -196,17 +196,17 @@
 		"rank": 9
 	},
 	"bobber": {
-		"player": "zfk770",
-		"playerid": 4805,
+		"player": "vaiastol",
+		"playerid": 1135,
 		"bot": "gofishgame",
 		"fishtype": "🪀",
 		"fishname": "bobber",
 		"catchtype": "release",
 		"chat": "vaiastol",
-		"fishid": 297636,
-		"chatid": 18646,
-		"date": "2026-11-19T15:11:29Z",
-		"rank": 112
+		"fishid": 298542,
+		"chatid": 18753,
+		"date": "2026-11-28T07:00:00Z",
+		"rank": 121
 	},
 	"bone": {
 		"player": "divra__",
@@ -221,7 +221,7 @@
 		"fishid": 282048,
 		"chatid": 17085,
 		"date": "2026-08-03T20:27:51Z",
-		"rank": 52
+		"rank": 51
 	},
 	"boot": {
 		"player": "obama",
@@ -235,7 +235,7 @@
 		"fishid": 245065,
 		"chatid": 12209,
 		"date": "2026-03-07T01:15:43Z",
-		"rank": 27
+		"rank": 26
 	},
 	"briefs": {
 		"player": "louisemaxxing",
@@ -249,7 +249,7 @@
 		"fishid": 290406,
 		"chatid": 17972,
 		"date": "2026-09-29T14:30:55Z",
-		"rank": 87
+		"rank": 86
 	},
 	"butterfly": {
 		"player": "divra__",
@@ -264,7 +264,7 @@
 		"fishid": 281918,
 		"chatid": 17080,
 		"date": "2026-08-03T12:19:43Z",
-		"rank": 51
+		"rank": 50
 	},
 	"cactus": {
 		"player": "zfk770",
@@ -278,7 +278,7 @@
 		"fishid": 285556,
 		"chatid": 17545,
 		"date": "2026-08-28T23:38:24Z",
-		"rank": 69
+		"rank": 68
 	},
 	"candle": {
 		"player": "hahppyy",
@@ -294,17 +294,18 @@
 		"rank": 13
 	},
 	"candy": {
-		"player": "vaiastol",
-		"playerid": 1135,
+		"player": "zfk770",
+		"playerid": 4805,
+		"weight": 0.32,
 		"bot": "gofishgame",
 		"fishtype": "🍬",
 		"fishname": "candy",
-		"catchtype": "release",
+		"catchtype": "normal",
 		"chat": "vaiastol",
-		"fishid": 297095,
-		"chatid": 18596,
-		"date": "2026-11-15T02:17:33Z",
-		"rank": 110
+		"fishid": 298196,
+		"chatid": 18711,
+		"date": "2026-11-25T14:23:35Z",
+		"rank": 111
 	},
 	"cannedfood": {
 		"player": "thespecialone22",
@@ -318,7 +319,7 @@
 		"fishid": 249845,
 		"chatid": 12522,
 		"date": "2026-03-27T03:14:05Z",
-		"rank": 29
+		"rank": 28
 	},
 	"cardinal": {
 		"player": "zfk770",
@@ -332,7 +333,7 @@
 		"fishid": 295893,
 		"chatid": 18509,
 		"date": "2026-11-07T23:16:45Z",
-		"rank": 105
+		"rank": 102
 	},
 	"caterpillar": {
 		"player": "divra__",
@@ -347,21 +348,21 @@
 		"fishid": 285551,
 		"chatid": 17543,
 		"date": "2026-08-28T23:02:57Z",
-		"rank": 68
+		"rank": 67
 	},
 	"clover": {
-		"player": "vaiastol",
-		"playerid": 1135,
-		"weight": 0.27,
+		"player": "zfk770",
+		"playerid": 4805,
+		"weight": 0.76,
 		"bot": "gofishgame",
 		"fishtype": "☘️",
 		"fishname": "clover",
 		"catchtype": "normal",
 		"chat": "vaiastol",
-		"fishid": 297803,
-		"chatid": 18668,
-		"date": "2026-11-21T02:53:07Z",
-		"rank": 121
+		"fishid": 298466,
+		"chatid": 18748,
+		"date": "2026-11-27T17:02:52Z",
+		"rank": 118
 	},
 	"cockroach": {
 		"player": "jorpiter",
@@ -375,7 +376,7 @@
 		"fishid": 297677,
 		"chatid": 18653,
 		"date": "2026-11-20T01:58:38Z",
-		"rank": 115
+		"rank": 108
 	},
 	"compass": {
 		"player": "julialuxel",
@@ -417,7 +418,7 @@
 		"fishid": 286448,
 		"chatid": 17634,
 		"date": "2026-09-05T08:52:32Z",
-		"rank": 73
+		"rank": 72
 	},
 	"crab": {
 		"player": "louisemaxxing",
@@ -431,7 +432,7 @@
 		"fishid": 291836,
 		"chatid": 18135,
 		"date": "2026-10-10T10:40:42Z",
-		"rank": 92
+		"rank": 91
 	},
 	"crocodile": {
 		"player": "louisemaxxing",
@@ -445,7 +446,7 @@
 		"fishid": 297310,
 		"chatid": 18614,
 		"date": "2026-11-16T19:02:51Z",
-		"rank": 111
+		"rank": 107
 	},
 	"crowberries": {
 		"player": "proswift",
@@ -459,7 +460,7 @@
 		"fishid": 270135,
 		"chatid": 15349,
 		"date": "2026-06-23T23:59:10Z",
-		"rank": 39
+		"rank": 38
 	},
 	"crown": {
 		"player": "ayobl7",
@@ -473,7 +474,7 @@
 		"fishid": 271553,
 		"chatid": 15542,
 		"date": "2026-06-27T22:22:32Z",
-		"rank": 40
+		"rank": 39
 	},
 	"dagger": {
 		"player": "itsthara",
@@ -487,7 +488,7 @@
 		"fishid": 285759,
 		"chatid": 17577,
 		"date": "2026-08-30T21:20:26Z",
-		"rank": 70
+		"rank": 69
 	},
 	"darksunglasses": {
 		"player": "louisemaxxing",
@@ -501,7 +502,7 @@
 		"fishid": 283778,
 		"chatid": 17302,
 		"date": "2026-08-13T23:25:12Z",
-		"rank": 59
+		"rank": 58
 	},
 	"deadbody": {
 		"player": "proswift",
@@ -515,7 +516,7 @@
 		"fishid": 261907,
 		"chatid": 14129,
 		"date": "2026-05-13T03:16:51Z",
-		"rank": 36
+		"rank": 35
 	},
 	"deadleaves": {
 		"player": "proswift",
@@ -529,7 +530,7 @@
 		"fishid": 257673,
 		"chatid": 13384,
 		"date": "2026-04-24T17:33:14Z",
-		"rank": 32
+		"rank": 31
 	},
 	"dolphin": {
 		"player": "louisemaxxing",
@@ -543,7 +544,7 @@
 		"fishid": 290349,
 		"chatid": 17965,
 		"date": "2026-09-28T22:11:15Z",
-		"rank": 85
+		"rank": 84
 	},
 	"dragon": {
 		"player": "itsthara",
@@ -557,7 +558,7 @@
 		"fishid": 283101,
 		"chatid": 17208,
 		"date": "2026-08-09T22:13:50Z",
-		"rank": 55
+		"rank": 54
 	},
 	"duck": {
 		"player": "vaiastol",
@@ -571,20 +572,20 @@
 		"fishid": 294493,
 		"chatid": 18440,
 		"date": "2026-10-31T15:38:57Z",
-		"rank": 101
+		"rank": 98
 	},
 	"emptynest": {
 		"player": "vaiastol",
 		"playerid": 1135,
-		"weight": 3.46,
+		"weight": 1.3,
 		"bot": "gofishgame",
 		"fishtype": "🪹",
 		"fishname": "emptynest",
 		"catchtype": "normal",
 		"chat": "vaiastol",
-		"fishid": 297787,
-		"chatid": 18666,
-		"date": "2026-11-20T23:28:49Z",
+		"fishid": 298541,
+		"chatid": 18752,
+		"date": "2026-11-28T06:59:49Z",
 		"rank": 120
 	},
 	"feather": {
@@ -599,21 +600,21 @@
 		"fishid": 276022,
 		"chatid": 16390,
 		"date": "2026-07-15T00:37:55Z",
-		"rank": 44
+		"rank": 43
 	},
 	"fish": {
 		"player": "vaiastol",
 		"playerid": 1135,
-		"weight": 7.49,
+		"weight": 0.8,
 		"bot": "gofishgame",
 		"fishtype": "🐟",
 		"fishname": "fish",
 		"catchtype": "normal",
 		"chat": "vaiastol",
-		"fishid": 297874,
-		"chatid": 18671,
-		"date": "2026-11-21T22:54:05Z",
-		"rank": 123
+		"fishid": 298462,
+		"chatid": 18746,
+		"date": "2026-11-27T15:42:06Z",
+		"rank": 117
 	},
 	"fly": {
 		"player": "divra__",
@@ -628,20 +629,20 @@
 		"fishid": 283345,
 		"chatid": 17245,
 		"date": "2026-08-11T17:07:03Z",
-		"rank": 56
+		"rank": 55
 	},
 	"frog": {
-		"player": "vaiastol",
-		"playerid": 1135,
-		"weight": 0.88,
+		"player": "proswift",
+		"playerid": 4151,
+		"weight": 2.14,
 		"bot": "gofishgame",
 		"fishtype": "🐸",
 		"fishname": "frog",
 		"catchtype": "normal",
 		"chat": "vaiastol",
-		"fishid": 297806,
-		"chatid": 18669,
-		"date": "2026-11-21T04:22:12Z",
+		"fishid": 298618,
+		"chatid": 18755,
+		"date": "2026-11-28T23:50:30Z",
 		"rank": 122
 	},
 	"genie": {
@@ -684,7 +685,7 @@
 		"fishid": 240657,
 		"chatid": 11910,
 		"date": "2026-02-13T19:22:51Z",
-		"rank": 26
+		"rank": 25
 	},
 	"grass": {
 		"player": "hahppyy",
@@ -698,7 +699,7 @@
 		"fishid": 285443,
 		"chatid": 17534,
 		"date": "2026-08-27T17:50:45Z",
-		"rank": 64
+		"rank": 63
 	},
 	"hat": {
 		"player": "obama",
@@ -712,7 +713,7 @@
 		"fishid": 284024,
 		"chatid": 17330,
 		"date": "2026-08-15T02:56:09Z",
-		"rank": 60
+		"rank": 59
 	},
 	"hook": {
 		"player": "zfk770",
@@ -722,10 +723,10 @@
 		"fishname": "hook",
 		"catchtype": "release",
 		"chat": "vaiastol",
-		"fishid": 297664,
-		"chatid": 18651,
-		"date": "2026-11-19T22:19:52Z",
-		"rank": 113
+		"fishid": 298440,
+		"chatid": 18735,
+		"date": "2026-11-27T10:02:01Z",
+		"rank": 115
 	},
 	"icecube": {
 		"player": "jorpiter",
@@ -739,7 +740,7 @@
 		"fishid": 296573,
 		"chatid": 18562,
 		"date": "2026-11-11T00:40:06Z",
-		"rank": 109
+		"rank": 106
 	},
 	"icesaw": {
 		"player": "vaiastol",
@@ -781,7 +782,7 @@
 		"fishid": 288272,
 		"chatid": 17731,
 		"date": "2026-09-17T13:18:41Z",
-		"rank": 77
+		"rank": 76
 	},
 	"jar": {
 		"player": "divra__",
@@ -796,7 +797,7 @@
 		"fishid": 285537,
 		"chatid": 17540,
 		"date": "2026-08-28T20:51:16Z",
-		"rank": 66
+		"rank": 65
 	},
 	"jellyfish": {
 		"player": "itsthara",
@@ -810,7 +811,7 @@
 		"fishid": 285549,
 		"chatid": 17542,
 		"date": "2026-08-28T22:57:56Z",
-		"rank": 67
+		"rank": 66
 	},
 	"kite": {
 		"player": "zfk770",
@@ -824,7 +825,7 @@
 		"fishid": 284714,
 		"chatid": 17426,
 		"date": "2026-08-20T21:21:18Z",
-		"rank": 61
+		"rank": 60
 	},
 	"ladybug": {
 		"player": "divra__",
@@ -839,21 +840,21 @@
 		"fishid": 283445,
 		"chatid": 17265,
 		"date": "2026-08-12T05:46:53Z",
-		"rank": 57
+		"rank": 56
 	},
 	"leaf": {
-		"player": "proswift",
-		"playerid": 4151,
-		"weight": 0.55,
+		"player": "garout",
+		"playerid": 3555,
+		"weight": 0.35,
 		"bot": "gofishgame",
 		"fishtype": "🍁",
 		"fishname": "leaf",
 		"catchtype": "normal",
 		"chat": "vaiastol",
-		"fishid": 293239,
-		"chatid": 18313,
-		"date": "2026-10-21T20:05:40Z",
-		"rank": 96
+		"fishid": 298439,
+		"chatid": 18734,
+		"date": "2026-11-27T10:01:44Z",
+		"rank": 114
 	},
 	"letter": {
 		"player": "vaiastol",
@@ -869,18 +870,18 @@
 		"rank": 16
 	},
 	"lizard": {
-		"player": "zfk770",
-		"playerid": 4805,
-		"weight": 0.75,
+		"player": "vaiastol",
+		"playerid": 1135,
+		"weight": 1.48,
 		"bot": "gofishgame",
 		"fishtype": "🦎",
 		"fishname": "lizard",
 		"catchtype": "normal",
 		"chat": "vaiastol",
-		"fishid": 297724,
-		"chatid": 18657,
-		"date": "2026-11-20T09:45:26Z",
-		"rank": 117
+		"fishid": 298619,
+		"chatid": 18756,
+		"date": "2026-11-28T23:53:58Z",
+		"rank": 123
 	},
 	"lobster": {
 		"player": "notsatan13",
@@ -894,7 +895,7 @@
 		"fishid": 294072,
 		"chatid": 18420,
 		"date": "2026-10-28T17:53:16Z",
-		"rank": 100
+		"rank": 97
 	},
 	"log": {
 		"player": "zfk770",
@@ -908,7 +909,7 @@
 		"fishid": 261623,
 		"chatid": 14059,
 		"date": "2026-05-11T18:51:42Z",
-		"rank": 35
+		"rank": 34
 	},
 	"lupine": {
 		"player": "itsthara",
@@ -922,7 +923,7 @@
 		"fishid": 289884,
 		"chatid": 17902,
 		"date": "2026-09-25T19:30:41Z",
-		"rank": 82
+		"rank": 81
 	},
 	"lure": {
 		"player": "zfk770",
@@ -932,10 +933,10 @@
 		"fishname": "lure",
 		"catchtype": "release",
 		"chat": "vaiastol",
-		"fishid": 297665,
-		"chatid": 18652,
-		"date": "2026-11-19T22:19:57Z",
-		"rank": 114
+		"fishid": 298187,
+		"chatid": 18706,
+		"date": "2026-11-25T13:33:21Z",
+		"rank": 109
 	},
 	"mermaid": {
 		"player": "itsthara",
@@ -949,7 +950,7 @@
 		"fishid": 273052,
 		"chatid": 15775,
 		"date": "2026-07-03T15:18:07Z",
-		"rank": 41
+		"rank": 40
 	},
 	"moose": {
 		"player": "proswift",
@@ -963,7 +964,7 @@
 		"fishid": 256618,
 		"chatid": 13223,
 		"date": "2026-04-20T15:56:28Z",
-		"rank": 31
+		"rank": 30
 	},
 	"mosquito": {
 		"player": "zfk770",
@@ -977,7 +978,7 @@
 		"fishid": 285008,
 		"chatid": 17466,
 		"date": "2026-08-23T11:32:22Z",
-		"rank": 63
+		"rank": 62
 	},
 	"mushroom": {
 		"player": "proswift",
@@ -991,7 +992,7 @@
 		"fishid": 259517,
 		"chatid": 13640,
 		"date": "2026-04-29T22:54:24Z",
-		"rank": 33
+		"rank": 32
 	},
 	"nestwitheggs": {
 		"player": "zfk770",
@@ -1005,7 +1006,7 @@
 		"fishid": 296167,
 		"chatid": 18521,
 		"date": "2026-11-09T09:55:56Z",
-		"rank": 106
+		"rank": 103
 	},
 	"oceanplant": {
 		"player": "ryakarr",
@@ -1033,7 +1034,7 @@
 		"fishid": 290330,
 		"chatid": 17963,
 		"date": "2026-09-28T20:09:53Z",
-		"rank": 84
+		"rank": 83
 	},
 	"oildrum": {
 		"player": "julialuxel",
@@ -1062,7 +1063,7 @@
 		"fishid": 251055,
 		"chatid": 12629,
 		"date": "2026-03-31T10:12:47Z",
-		"rank": 30
+		"rank": 29
 	},
 	"owl": {
 		"player": "respirate_",
@@ -1090,7 +1091,7 @@
 		"fishid": 295643,
 		"chatid": 18496,
 		"date": "2026-11-06T23:49:45Z",
-		"rank": 104
+		"rank": 101
 	},
 	"penguin": {
 		"player": "hahppyy",
@@ -1173,7 +1174,7 @@
 		"fishid": 285965,
 		"chatid": 17602,
 		"date": "2026-09-01T12:30:55Z",
-		"rank": 71
+		"rank": 70
 	},
 	"rock": {
 		"player": "ichezero",
@@ -1187,7 +1188,7 @@
 		"fishid": 275541,
 		"chatid": 16296,
 		"date": "2026-07-13T01:16:04Z",
-		"rank": 43
+		"rank": 42
 	},
 	"rose": {
 		"player": "proswift",
@@ -1201,7 +1202,7 @@
 		"fishid": 294573,
 		"chatid": 18444,
 		"date": "2026-10-31T22:36:30Z",
-		"rank": 102
+		"rank": 99
 	},
 	"sandal": {
 		"player": "proswift",
@@ -1215,7 +1216,7 @@
 		"fishid": 259738,
 		"chatid": 13666,
 		"date": "2026-04-30T20:28:18Z",
-		"rank": 34
+		"rank": 33
 	},
 	"sanddollar": {
 		"player": "thespecialone22",
@@ -1229,7 +1230,7 @@
 		"fishid": 281315,
 		"chatid": 17047,
 		"date": "2026-07-31T21:10:53Z",
-		"rank": 49
+		"rank": 48
 	},
 	"sandwich": {
 		"player": "zfk770",
@@ -1243,7 +1244,7 @@
 		"fishid": 268146,
 		"chatid": 15088,
 		"date": "2026-06-16T16:22:02Z",
-		"rank": 38
+		"rank": 37
 	},
 	"sauropod": {
 		"player": "notsatan13",
@@ -1257,7 +1258,7 @@
 		"fishid": 289102,
 		"chatid": 17808,
 		"date": "2026-09-21T00:23:36Z",
-		"rank": 80
+		"rank": 79
 	},
 	"scorpion": {
 		"player": "proswift",
@@ -1271,7 +1272,7 @@
 		"fishid": 280175,
 		"chatid": 16947,
 		"date": "2026-07-27T18:28:19Z",
-		"rank": 47
+		"rank": 46
 	},
 	"seacucumber": {
 		"player": "louisemaxxing",
@@ -1285,21 +1286,21 @@
 		"fishid": 291465,
 		"chatid": 18098,
 		"date": "2026-10-07T09:58:30Z",
-		"rank": 91
+		"rank": 90
 	},
 	"seal": {
-		"player": "j4song",
-		"playerid": 4672,
-		"weight": 11.85,
+		"player": "jorpiter",
+		"playerid": 6987,
+		"weight": 60.79,
 		"bot": "gofishgame",
 		"fishtype": "🦭",
 		"fishname": "seal",
 		"catchtype": "normal",
 		"chat": "vaiastol",
-		"fishid": 238584,
-		"chatid": 11682,
-		"date": "2026-02-04T15:13:37Z",
-		"rank": 24
+		"fishid": 298255,
+		"chatid": 18718,
+		"date": "2026-11-25T23:53:06Z",
+		"rank": 112
 	},
 	"seaweed": {
 		"player": "jorpiter",
@@ -1313,7 +1314,7 @@
 		"fishid": 291329,
 		"chatid": 18082,
 		"date": "2026-10-06T03:03:46Z",
-		"rank": 90
+		"rank": 89
 	},
 	"shark": {
 		"player": "louisemaxxing",
@@ -1327,7 +1328,7 @@
 		"fishid": 290534,
 		"chatid": 17985,
 		"date": "2026-09-30T11:42:04Z",
-		"rank": 88
+		"rank": 87
 	},
 	"shell": {
 		"player": "escrimah",
@@ -1341,7 +1342,7 @@
 		"fishid": 293964,
 		"chatid": 18401,
 		"date": "2026-10-27T18:14:39Z",
-		"rank": 98
+		"rank": 95
 	},
 	"shoppingcart": {
 		"player": "louisemaxxing",
@@ -1355,21 +1356,21 @@
 		"fishid": 296303,
 		"chatid": 18535,
 		"date": "2026-11-09T18:02:13Z",
-		"rank": 108
+		"rank": 105
 	},
 	"shrimp": {
-		"player": "zfk770",
-		"playerid": 4805,
-		"weight": 3.12,
+		"player": "vaiastol",
+		"playerid": 1135,
+		"weight": 5.76,
 		"bot": "gofishgame",
 		"fishtype": "🦐",
 		"fishname": "shrimp",
 		"catchtype": "normal",
 		"chat": "vaiastol",
-		"fishid": 297767,
-		"chatid": 18663,
-		"date": "2026-11-20T16:36:29Z",
-		"rank": 118
+		"fishid": 298433,
+		"chatid": 18733,
+		"date": "2026-11-27T07:39:41Z",
+		"rank": 113
 	},
 	"skull": {
 		"player": "hahppyy",
@@ -1383,20 +1384,20 @@
 		"fishid": 287040,
 		"chatid": 17651,
 		"date": "2026-09-10T12:30:18Z",
-		"rank": 76
+		"rank": 75
 	},
 	"slotmachine": {
-		"player": "vaiastol",
-		"playerid": 1135,
+		"player": "zfk770",
+		"playerid": 4805,
 		"bot": "gofishgame",
 		"fishtype": "🎰",
 		"fishname": "slotmachine",
 		"catchtype": "release",
 		"chat": "vaiastol",
-		"fishid": 293011,
-		"chatid": 18295,
-		"date": "2026-10-20T09:18:14Z",
-		"rank": 94
+		"fishid": 298188,
+		"chatid": 18707,
+		"date": "2026-11-25T13:33:25Z",
+		"rank": 110
 	},
 	"snail": {
 		"player": "louisemaxxing",
@@ -1410,7 +1411,7 @@
 		"fishid": 293054,
 		"chatid": 18300,
 		"date": "2026-10-20T16:24:53Z",
-		"rank": 95
+		"rank": 93
 	},
 	"snake": {
 		"player": "itsthara",
@@ -1424,7 +1425,7 @@
 		"fishid": 289770,
 		"chatid": 17884,
 		"date": "2026-09-24T19:50:26Z",
-		"rank": 81
+		"rank": 80
 	},
 	"sneaker": {
 		"player": "luvwiiseat",
@@ -1452,7 +1453,7 @@
 		"fishid": 290743,
 		"chatid": 18010,
 		"date": "2026-10-02T00:54:53Z",
-		"rank": 89
+		"rank": 88
 	},
 	"spider": {
 		"player": "jorpiter",
@@ -1466,7 +1467,7 @@
 		"fishid": 286687,
 		"chatid": 17644,
 		"date": "2026-09-07T00:51:35Z",
-		"rank": 75
+		"rank": 74
 	},
 	"spiderweb": {
 		"player": "divra__",
@@ -1481,7 +1482,7 @@
 		"fishid": 284759,
 		"chatid": 17440,
 		"date": "2026-08-21T09:25:48Z",
-		"rank": 62
+		"rank": 61
 	},
 	"sponge": {
 		"player": "j0urin",
@@ -1495,7 +1496,7 @@
 		"fishid": 286326,
 		"chatid": 17627,
 		"date": "2026-09-04T02:14:58Z",
-		"rank": 72
+		"rank": 71
 	},
 	"squid": {
 		"player": "notsatan13",
@@ -1509,7 +1510,7 @@
 		"fishid": 296206,
 		"chatid": 18525,
 		"date": "2026-11-09T13:06:53Z",
-		"rank": 107
+		"rank": 104
 	},
 	"squirrel": {
 		"player": "zfk770",
@@ -1522,7 +1523,7 @@
 		"fishid": 293347,
 		"chatid": 18324,
 		"date": "2026-10-22T20:49:37Z",
-		"rank": 97
+		"rank": 94
 	},
 	"sunflower": {
 		"player": "zfk770",
@@ -1536,7 +1537,7 @@
 		"fishid": 282862,
 		"chatid": 17170,
 		"date": "2026-08-08T08:50:16Z",
-		"rank": 54
+		"rank": 53
 	},
 	"sunscreenbottle": {
 		"player": "itsthara",
@@ -1550,7 +1551,7 @@
 		"fishid": 278695,
 		"chatid": 16811,
 		"date": "2026-07-23T19:29:31Z",
-		"rank": 46
+		"rank": 45
 	},
 	"swan": {
 		"player": "zfk770",
@@ -1564,7 +1565,7 @@
 		"fishid": 280252,
 		"chatid": 16958,
 		"date": "2026-07-27T22:39:58Z",
-		"rank": 48
+		"rank": 47
 	},
 	"teddybear": {
 		"player": "ryakarr",
@@ -1592,7 +1593,7 @@
 		"fishid": 286498,
 		"chatid": 17636,
 		"date": "2026-09-05T18:06:42Z",
-		"rank": 74
+		"rank": 73
 	},
 	"tropicalfish": {
 		"player": "itsthara",
@@ -1606,7 +1607,7 @@
 		"fishid": 289893,
 		"chatid": 17907,
 		"date": "2026-09-25T22:57:13Z",
-		"rank": 83
+		"rank": 82
 	},
 	"tulip": {
 		"player": "garout",
@@ -1620,21 +1621,21 @@
 		"fishid": 265286,
 		"chatid": 14729,
 		"date": "2026-05-28T08:33:41Z",
-		"rank": 37
+		"rank": 36
 	},
 	"turtle": {
-		"player": "vaiastol",
-		"playerid": 1135,
-		"weight": 79.02,
+		"player": "zfk770",
+		"playerid": 4805,
+		"weight": 60.31,
 		"bot": "gofishgame",
 		"fishtype": "🐢",
 		"fishname": "turtle",
 		"catchtype": "normal",
 		"chat": "vaiastol",
-		"fishid": 297776,
-		"chatid": 18664,
-		"date": "2026-11-20T17:53:27Z",
-		"rank": 119
+		"fishid": 298451,
+		"chatid": 18742,
+		"date": "2026-11-27T13:32:42Z",
+		"rank": 116
 	},
 	"umbrella": {
 		"player": "louisemaxxing",
@@ -1648,7 +1649,7 @@
 		"fishid": 290361,
 		"chatid": 17969,
 		"date": "2026-09-29T00:24:22Z",
-		"rank": 86
+		"rank": 85
 	},
 	"whale": {
 		"player": "jorpiter",
@@ -1662,7 +1663,7 @@
 		"fishid": 295324,
 		"chatid": 18484,
 		"date": "2026-11-05T19:10:02Z",
-		"rank": 103
+		"rank": 100
 	},
 	"wiltedflower": {
 		"player": "garout",
@@ -1676,7 +1677,7 @@
 		"fishid": 240158,
 		"chatid": 11863,
 		"date": "2026-02-11T13:58:37Z",
-		"rank": 25
+		"rank": 24
 	},
 	"wireline": {
 		"player": "hahppyy",
@@ -1690,7 +1691,7 @@
 		"fishid": 288750,
 		"chatid": 17774,
 		"date": "2026-09-19T10:19:20Z",
-		"rank": 78
+		"rank": 77
 	},
 	"worm": {
 		"player": "hahppyy",
@@ -1704,7 +1705,7 @@
 		"fishid": 282170,
 		"chatid": 17093,
 		"date": "2026-08-04T11:40:57Z",
-		"rank": 53
+		"rank": 52
 	},
 	"wrappingpaper": {
 		"player": "vaiastol",

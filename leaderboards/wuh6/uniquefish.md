@@ -8,12 +8,12 @@
 | 3 🥉  | lobuhtomy                 | 112       |
 | 5     | bubinga                   | 111       |
 | 6     | ranctious                 | 106       |
-| 7     | nndiana*                  | 103 (+1)  |
+| 7     | nndiana*                  | 103       |
 | 8     | wowitsdub                 | 101       |
 | 9     | huuuuuuuuuuuuuuuuuuuuuurz | 96        |
 | 10    | gorillapark               | 90        |
 | 11    | veny2lbs                  | 82        |
-| 12    | feelsaceman               | 79 (+1)   |
+| 12    | feelsaceman               | 79        |
 | 13    | rancbot                   | 70        |
 | 14    | caprisen_*                | 63        |
 | 14    | riririririririririririkko | 63        |
@@ -28,7 +28,7 @@
 | 24    | sandwichsundays*          | 49        |
 | 24    | thetaxmen                 | 49        |
 | 26    | ewpert1                   | 48        |
-| 27    | flvx_flux*                | 45        |
+| 27    | flvx_flux*                | 47 (+2)   |
 | 28    | teddbearcs                | 44        |
 | 29    | glorianeq                 | 43        |
 | 30    | jr_mime                   | 40        |
@@ -52,14 +52,14 @@
 | 48    | magicbluesword            | 21        |
 | 48    | pspisafemboy              | 21        |
 | 48    | rottarded                 | 21        |
-| 48    | sillyfellow32             | 21        |
-| 48 ⬆  | xyqra                     | 21 (+1)   |
-| 53 ⬇  | ggmagician                | 20        |
-| 53 ⬇  | mrsmalvic                 | 20        |
-| 53 ⬇  | nightbot                  | 20        |
+| 48    | sillymeow32               | 21        |
+| 48    | xyqra                     | 21        |
+| 53    | ggmagician                | 20        |
+| 53    | mrsmalvic                 | 20        |
+| 53    | nightbot                  | 20        |
 
 _This does not include fish seen through gifting to another player during the winter events!_
 
 _Only showing fishers who have seen >= 20 fish_
 
-_Last updated at 2026-11-22 10:54:14 UTC_
+_Last updated at 2026-11-29 11:08:12 UTC_

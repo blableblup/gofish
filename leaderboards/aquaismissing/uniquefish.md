@@ -7,9 +7,9 @@
 | 3 🥉  | bubinga          | 28        |
 | 4     | elisworm         | 26        |
 | 5     | glorpiusbot      | 24        |
-| 6 ⬆   | cute_ducc        | 22 (+1)   |
-| 6     | desxyne          | 22        |
-| 6     | likedom_         | 22        |
+| 6     | cute_ducc        | 23 (+1)   |
+| 7 ⬇   | desxyne          | 22        |
+| 7 ⬇   | likedom_         | 22        |
 | 9     | aquaismissing    | 20        |
 | 10    | stofeyxd*        | 19        |
 | 11    | aistyrax3        | 18        |
@@ -32,4 +32,4 @@ _This does not include fish seen through gifting to another player during the wi
 
 _Only showing fishers who have seen >= 10 fish_
 
-_Last updated at 2026-11-22 10:54:15 UTC_
+_Last updated at 2026-11-29 11:08:11 UTC_

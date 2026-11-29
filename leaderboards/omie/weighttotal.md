@@ -3,7 +3,7 @@
 | Rank  | Player       | Total Weight in lbs |
 |:------|:-------------|:--------------------|
 | 1 🥇  | v6r_         | 98199.46            |
-| 2 🥈  | mangos4u     | 48334.89 (+71.35)   |
+| 2 🥈  | mangos4u     | 48460.67 (+125.78)  |
 | 3 🥉  | ritaaww      | 45162.86            |
 | 4     | solitahh     | 17237.17            |
 | 5     | gofishgamer  | 6138.52             |
@@ -18,4 +18,4 @@
 
 _Only showing fishers with a total weight of >= 200 lbs_
 
-_Last updated at 2026-11-22 10:54:18 UTC_
+_Last updated at 2026-11-29 11:08:11 UTC_

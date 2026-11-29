@@ -12,7 +12,7 @@
 | 8     | 🍱 tacklebox       | 2.41          | feelsaceman               | 2026-11-11 01:17:21 |
 | 9     | 🧟 deadbody        | 1.78          | em1ze                     | 2023-09-15 12:29:13 |
 | 10    | 👑 crown           | 1.43          | thasbe                    | 2023-08-24 12:58:02 |
-| 11    | 🪲 beetle          | 1.33          | sillyfellow32             | 2026-07-24 01:23:54 |
+| 11    | 🪲 beetle          | 1.33          | sillymeow32               | 2026-07-24 01:23:54 |
 | 12    | 🎰 slotmachine     | 1.17          | caprisen_                 | 2024-08-10 10:15:56 |
 | 13    | 🍇 crowberries     | 0.96          | lobuhtomy                 | 2026-06-22 20:37:54 |
 | 14    | 🐿️ squirrel         | 0.90          | iflya320                  | 2024-12-04 11:13:44 |
@@ -24,7 +24,7 @@
 | 20    | 🐦‍⬛ robin         | 0.59          | jayayseaohbee             | 2025-07-24 21:02:17 |
 | 20    | 🦈 shark           | 0.59          | ratot                     | 2026-01-13 19:39:17 |
 | 22    | 🪺 nestwitheggs    | 0.57          | feelsaceman               | 2025-09-19 15:10:24 |
-| 23    | 🌵 cactus          | 0.40          | sillyfellow32             | 2026-07-22 23:44:12 |
+| 23    | 🌵 cactus          | 0.40          | sillymeow32               | 2026-07-22 23:44:12 |
 | 24    | 🦕 sauropod        | 0.37          | bubinga                   | 2024-11-02 12:03:16 |
 | 25    | 🪵 log             | 0.32          | harnas_pro                | 2026-04-23 00:19:05 |
 | 25    | 🧴 sunscreenbottle | 0.32          | duykute                   | 2026-08-12 06:55:44 |
@@ -81,7 +81,7 @@
 | 69    | 🧊 icecube         | 0.01          | commanda_u                | 2024-01-27 16:18:00 |
 | 69    | 📱 iphone          | 0.01          | bubinga                   | 2026-06-23 00:55:35 |
 | 69    | 🫙 jar             | 0.01          | poons_u                   | 2026-07-21 12:45:16 |
-| 69    | 🐞 ladybug         | 0.01          | sillyfellow32             | 2026-07-14 23:27:34 |
+| 69    | 🐞 ladybug         | 0.01          | sillymeow32               | 2026-07-14 23:27:34 |
 | 69    | 🦞 lobster         | 0.01          | leyy_u                    | 2024-06-25 16:17:46 |
 | 69    | 🍄 oceanplant      | 0.01          | wisdom_frog               | 2024-01-15 23:16:58 |
 | 69    | 🦦 otter           | 0.01          | ratot                     | 2024-11-06 13:02:00 |
@@ -112,9 +112,9 @@
 | 93    | 🦎 lizard          | 0.00          | bcarw                     | 2024-08-16 11:04:52 |
 | 93    | 🪻 lupine          | 0.00          | luneckie                  | 2026-07-21 14:09:39 |
 | 93    | 🎏 lure            | 0.00          | thasbe                    | 2023-08-23 09:43:03 |
-| 93    | 🦟 mosquito        | 0.00          | sillyfellow32             | 2026-07-25 19:04:35 |
+| 93    | 🦟 mosquito        | 0.00          | sillymeow32               | 2026-07-25 19:04:35 |
 | 93    | 🌹 rose            | 0.00          | kitenbleh                 | 2026-09-15 22:21:11 |
-| 93    | 🦂 scorpion        | 0.00          | sillyfellow32             | 2026-07-21 12:50:45 |
+| 93    | 🦂 scorpion        | 0.00          | sillymeow32               | 2026-07-21 12:50:45 |
 | 93    | 🌿 seaweed         | 0.00          | justvib1ng*               | 2023-08-26 03:22:19 |
 | 93    | 🐚 shell           | 0.00          | majesticdonkeys_          | 2023-11-13 05:26:41 |
 | 93    | 🦐 shrimp          | 0.00          | boyykisser                | 2026-08-01 13:25:17 |
@@ -126,4 +126,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-22 10:52:03 UTC_
+_Last updated at 2026-11-29 11:06:27 UTC_

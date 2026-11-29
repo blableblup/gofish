@@ -4,7 +4,7 @@
 |:------|:-----------------|:--------------------|
 | 1 🥇  | respirate_       | 1681.68             |
 | 2 🥈  | rustezzz         | 1405.01             |
-| 3 🥉  | bubinga          | 1354.81 (+4.81)     |
+| 3 🥉  | bubinga          | 1354.81             |
 | 4     | elisworm         | 1310.16             |
 | 5     | glorpiusbot      | 963.95              |
 | 6     | velantix*        | 801.23              |
@@ -14,12 +14,12 @@
 | 10    | desxyne          | 607.21              |
 | 11    | likedom_         | 583.82              |
 | 12    | dom1torii        | 486.76              |
-| 13    | aistyrax3        | 423.39              |
-| 14    | ggmagician       | 410.11              |
-| 15    | kaitechpl        | 335.44              |
-| 16    | kargalay         | 329.74              |
-| 17    | ojack18          | 329.04              |
-| 18    | cute_ducc        | 328.95 (+11.79)     |
+| 13 ⬆  | cute_ducc        | 431.60 (+102.65)    |
+| 14 ⬇  | aistyrax3        | 423.39              |
+| 15 ⬇  | ggmagician       | 410.11              |
+| 16 ⬇  | kaitechpl        | 335.44              |
+| 17 ⬇  | kargalay         | 329.74              |
+| 18 ⬇  | ojack18          | 329.04              |
 | 19    | yyaaaaaaaas      | 254.07              |
 | 20    | underpaidchatter | 251.91              |
 | 21    | mir9_9           | 200.78              |
@@ -27,4 +27,4 @@
 
 _Only showing fishers with a total weight of >= 200 lbs_
 
-_Last updated at 2026-11-22 10:54:17 UTC_
+_Last updated at 2026-11-29 11:08:10 UTC_

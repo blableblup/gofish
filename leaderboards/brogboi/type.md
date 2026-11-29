@@ -29,36 +29,37 @@
 | 25    | 🐍 snake           | 15.94         | brogboi              | 2026-06-10 16:49:01 |
 | 26    | 🪳 cockroach       | 15.62         | icrownyi             | 2026-08-03 16:57:02 |
 | 27    | 🍄 oceanplant      | 14.32         | kleinheld04          | 2026-11-07 18:30:01 |
-| 28 ⬆  | 🐌 snail           | 11.54 (+1.14) | yarnji               | 2026-11-21 17:26:04 |
-| 29 ⬇  | 🧴 sunscreenbottle | 10.90         | whotookmamulukkikala | 2026-07-23 16:44:40 |
-| 30 ⬇  | 🕷️ spider           | 10.87         | nikkirowland         | 2026-07-19 16:56:43 |
-| 31 ⬇  | 🧋 bobacup         | 10.50         | littlemunnster       | 2026-07-27 14:45:30 |
-| 32    | 🕶️ darksunglasses   | 10.21         | xt1di                | 2026-07-15 14:50:34 |
-| 33    | 💀 skull           | 10.00         | xknownplayer         | 2026-07-06 14:08:50 |
-| 34    | 🩲 briefs          | 9.54          | venus2642            | 2026-06-18 17:33:46 |
-| 35    | 🧃 beveragebox     | 8.84          | ave0_                | 2026-06-18 14:17:59 |
-| 36    | 🦦 otter           | 8.66          | whotookmamulukkikala | 2026-10-30 21:22:05 |
-| 37    | 🦎 lizard          | 8.47          | whotookmamulukkikala | 2026-10-30 20:11:56 |
-| 38    | 🪱 worm            | 7.34          | nikkirowland         | 2026-11-10 19:13:48 |
-| 39    | 🐸 frog            | 4.99          | xknownplayer         | 2026-07-06 14:44:16 |
-| 40    | 🪝 hook            | 4.05          | supertauro           | 2026-07-14 13:35:09 |
-| 41    | 🐚 shell           | 3.89          | xt1di                | 2026-06-30 18:54:37 |
-| 42    | 🎏 lure            | 3.60          | xt1di                | 2026-08-03 15:36:00 |
-| 43    | 🦆 duck            | 3.49          | littlemunnster       | 2026-07-20 13:59:27 |
-| 44    | 🧦 socks           | 1.89          | rainbymoonrise       | 2026-08-10 16:26:28 |
-| 45    | 🩰 balletshoes     | 1.71          | ave0_                | 2026-07-14 13:26:16 |
-| 45    | 🩴 thongsandal     | 1.71          | xknownplayer         | 2026-07-01 17:55:49 |
-| 47    | 🥫 cannedfood      | 1.52          | dark336bunny         | 2026-11-14 17:47:17 |
-| 48    | 🦠 plankton        | 1.45          | comborl_             | 2026-11-07 17:54:12 |
-| 49    | 🌹 rose            | 1.40          | ne01g                | 2026-09-30 13:32:47 |
-| 50    | 🥪 sandwich        | 1.31          | thesleepycarrot      | 2026-07-16 13:12:44 |
-| 51    | 🌿 seaweed         | 0.95          | xknownplayer         | 2026-08-30 14:28:09 |
-| 52    | 🪶 feather         | 0.92          | lazy10k              | 2026-07-14 13:34:34 |
-| 53    | 👟 sneaker         | 0.63          | whotookmamulukkikala | 2026-10-30 17:36:57 |
-| 54    | 🧤 gloves          | 0.47          | draculvrita          | 2026-11-12 14:33:42 |
-| 55    | 👢 boot            | 0.22          | whotookmamulukkikala | 2026-11-14 17:11:46 |
-| 56    | 🍥 sanddollar      | 0.19          | whotookmamulukkikala | 2026-08-05 14:51:08 |
+| 28 🆕 | 🧸 teddybear       | 11.81         | dark336bunny         | 2026-11-24 18:14:17 |
+| 29 ⬇  | 🐌 snail           | 11.54         | yarnji               | 2026-11-21 17:26:04 |
+| 30 ⬇  | 🧴 sunscreenbottle | 10.90         | whotookmamulukkikala | 2026-07-23 16:44:40 |
+| 31 ⬇  | 🕷️ spider           | 10.87         | nikkirowland         | 2026-07-19 16:56:43 |
+| 32 ⬇  | 🧋 bobacup         | 10.50         | littlemunnster       | 2026-07-27 14:45:30 |
+| 33 ⬇  | 🕶️ darksunglasses   | 10.21         | xt1di                | 2026-07-15 14:50:34 |
+| 34 ⬆  | 🦠 plankton        | 10.06 (+8.61) | lunaluminee          | 2026-11-26 19:02:03 |
+| 35 ⬇  | 💀 skull           | 10.00         | xknownplayer         | 2026-07-06 14:08:50 |
+| 36 ⬇  | 🩲 briefs          | 9.54          | venus2642            | 2026-06-18 17:33:46 |
+| 37 ⬇  | 🧃 beveragebox     | 8.84          | ave0_                | 2026-06-18 14:17:59 |
+| 38 ⬇  | 🦦 otter           | 8.66          | whotookmamulukkikala | 2026-10-30 21:22:05 |
+| 39 ⬇  | 🦎 lizard          | 8.47          | whotookmamulukkikala | 2026-10-30 20:11:56 |
+| 40 ⬇  | 🪱 worm            | 7.34          | nikkirowland         | 2026-11-10 19:13:48 |
+| 41 ⬇  | 🐸 frog            | 4.99          | xknownplayer         | 2026-07-06 14:44:16 |
+| 42 ⬇  | 🪝 hook            | 4.05          | supertauro           | 2026-07-14 13:35:09 |
+| 43 ⬇  | 🐚 shell           | 3.89          | xt1di                | 2026-06-30 18:54:37 |
+| 44 ⬇  | 🎏 lure            | 3.60          | xt1di                | 2026-08-03 15:36:00 |
+| 45 ⬇  | 🦆 duck            | 3.49          | littlemunnster       | 2026-07-20 13:59:27 |
+| 46 ⬇  | 🧦 socks           | 1.89          | rainbymoonrise       | 2026-08-10 16:26:28 |
+| 47 ⬇  | 🩰 balletshoes     | 1.71          | ave0_                | 2026-07-14 13:26:16 |
+| 47 ⬇  | 🩴 thongsandal     | 1.71          | xknownplayer         | 2026-07-01 17:55:49 |
+| 49 ⬆  | 👢 boot            | 1.52 (+1.30)  | lanisye              | 2026-11-24 18:18:29 |
+| 49 ⬇  | 🥫 cannedfood      | 1.52          | dark336bunny         | 2026-11-14 17:47:17 |
+| 51 ⬇  | 🌹 rose            | 1.40          | sidit1g              | 2026-09-30 13:32:47 |
+| 52 ⬇  | 🥪 sandwich        | 1.31          | thesleepycarrot      | 2026-07-16 13:12:44 |
+| 53 ⬇  | 🌿 seaweed         | 0.95          | xknownplayer         | 2026-08-30 14:28:09 |
+| 54 ⬇  | 🪶 feather         | 0.92          | lazy10k              | 2026-07-14 13:34:34 |
+| 55 ⬇  | 👟 sneaker         | 0.63          | whotookmamulukkikala | 2026-10-30 17:36:57 |
+| 56 ⬇  | 🧤 gloves          | 0.47          | draculvrita          | 2026-11-12 14:33:42 |
+| 57 ⬇  | 🍥 sanddollar      | 0.19          | whotookmamulukkikala | 2026-08-05 14:51:08 |
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-22 10:53:29 UTC_
+_Last updated at 2026-11-29 11:09:33 UTC_

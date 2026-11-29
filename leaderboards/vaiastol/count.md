@@ -2,13 +2,13 @@
 
 | Rank  | Player                | Fish caught |
 |:------|:----------------------|:------------|
-| 1 🥇  | vaiastol              | 5550 (+38)  |
+| 1 🥇  | vaiastol              | 5599 (+49)  |
 | 2 🥈  | hahppyy               | 1943        |
 | 3 🥉  | eelacy                | 1458        |
-| 4     | proswift              | 1089 (+1)   |
-| 5 ⬆   | zfk770                | 933 (+36)   |
-| 6 ⬇   | garout                | 921         |
-| 7 ⬇   | divra__               | 914         |
+| 4     | proswift              | 1090 (+1)   |
+| 5     | zfk770                | 964 (+31)   |
+| 6     | garout                | 922 (+1)    |
+| 7     | divra__               | 914         |
 | 8     | leastsussyimposter    | 590         |
 | 9     | thespecialone22       | 570         |
 | 10    | ichezero              | 521         |
@@ -16,7 +16,7 @@
 | 12    | nicestnarwhal         | 484         |
 | 13    | ryakarr               | 402         |
 | 14    | itsthara              | 296         |
-| 15    | louisemaxxing         | 264 (+2)    |
+| 15    | louisemaxxing         | 264         |
 | 16    | dazedforevermore      | 255         |
 | 17    | pengeg                | 243         |
 | 18    | gstaman911            | 206         |
@@ -35,7 +35,7 @@
 | 31    | fvkdylan              | 42          |
 | 32    | esmeohmy              | 34          |
 | 33    | houseofleaves*        | 29          |
-| 34    | jorpiter              | 25 (+1)     |
+| 34    | jorpiter              | 26 (+1)     |
 | 35    | cyaniderx             | 23          |
 | 35    | lisa_bin              | 23          |
 | 37    | ash__meow             | 22          |
@@ -54,4 +54,4 @@
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-11-22 10:50:08 UTC_
+_Last updated at 2026-11-29 11:08:07 UTC_

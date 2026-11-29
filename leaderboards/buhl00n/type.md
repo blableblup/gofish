@@ -26,17 +26,17 @@
 | 22    | 🪳 cockroach    | 23.99         | vagdy          | 2026-01-16 01:36:48 |
 | 23    | 🪸 coral        | 22.07         | buhl00n        | 2026-10-24 14:04:50 |
 | 24    | 🦠 plankton     | 19.73         | vagdy          | 2026-01-01 15:31:21 |
-| 25 ⬆  | 🐠 tropicalfish | 19.16 (+0.78) | buhl00n        | 2026-11-20 19:44:10 |
-| 26 ⬇  | 🦦 otter        | 18.90         | buhl00n        | 2025-12-23 20:07:49 |
-| 27 ⬇  | 🍄‍🟫 mushroom   | 18.78         | gimmeschmoneys | 2025-12-30 16:59:15 |
+| 25    | 🐠 tropicalfish | 19.16         | buhl00n        | 2026-11-20 19:44:10 |
+| 26    | 🦦 otter        | 18.90         | buhl00n        | 2025-12-23 20:07:49 |
+| 27    | 🍄‍🟫 mushroom   | 18.78         | gimmeschmoneys | 2025-12-30 16:59:15 |
 | 28    | 🎃 pumpkin      | 16.88         | gimmeschmoneys | 2026-11-07 03:23:53 |
 | 29    | 🦴 bone         | 16.37         | glorp_fishing  | 2026-07-23 19:43:24 |
 | 30    | 🍄 oceanplant   | 16.17         | buhl00n        | 2026-01-20 17:00:04 |
 | 31    | 🧽 sponge       | 15.38         | buhl00n        | 2026-02-27 14:16:31 |
 | 32    | 🐧 penguin      | 11.00         | vagdy          | 2025-12-24 21:25:51 |
 | 33    | 🪺 nestwitheggs | 10.37         | buhl00n        | 2025-12-12 06:12:20 |
-| 34    | 🧊 icecube      | 9.98          | buhl00n        | 2025-12-24 08:30:53 |
-| 35    | 🐌 snail        | 9.97          | gimmeschmoneys | 2026-07-15 21:53:03 |
+| 34 ⬆  | 🐌 snail        | 10.16 (+0.19) | buhl00n        | 2026-11-24 23:57:26 |
+| 35 ⬇  | 🧊 icecube      | 9.98          | buhl00n        | 2025-12-24 08:30:53 |
 | 36    | 💀 skull        | 9.94          | buhl00n        | 2026-10-03 01:23:00 |
 | 37    | 🌵 cactus       | 9.11          | buhl00n        | 2026-07-29 01:47:20 |
 | 38    | 🦀 crab         | 8.95          | buhl00n        | 2026-08-21 08:27:44 |
@@ -56,13 +56,13 @@
 | 52    | 🕸️ spiderweb     | 2.48          | glorp_fishing  | 2026-11-07 19:58:45 |
 | 53    | 🫙 jar          | 2.07          | buhl00n        | 2026-07-22 18:19:42 |
 | 54    | ☂️ umbrella      | 1.99          | glorp_fishing  | 2026-01-17 08:57:47 |
-| 55 ⬆  | 🪻 lupine       | 1.95 (+0.54)  | buhl00n        | 2026-11-19 11:52:03 |
-| 56 ⬇  | 👢 boot         | 1.91          | buhl00n        | 2026-01-07 12:56:53 |
-| 57 ⬇  | 🍃 deadleaves   | 1.87          | buhl00n        | 2026-11-07 08:29:33 |
-| 58 ⬇  | 🪀 bobber       | 1.86          | vagdy          | 2025-12-23 19:32:00 |
-| 59 ⬇  | ☘️ clover        | 1.85          | buhl00n        | 2025-12-13 17:07:17 |
-| 60 ⬇  | 🥪 sandwich     | 1.84          | buhl00n        | 2026-02-27 16:32:31 |
-| 61 ⬇  | 🧦 socks        | 1.52          | buhl00n        | 2026-09-26 20:38:51 |
+| 55    | 🪻 lupine       | 1.95          | buhl00n        | 2026-11-19 11:52:03 |
+| 56    | 👢 boot         | 1.91          | buhl00n        | 2026-01-07 12:56:53 |
+| 57    | 🍃 deadleaves   | 1.87          | buhl00n        | 2026-11-07 08:29:33 |
+| 58    | 🪀 bobber       | 1.86          | vagdy          | 2025-12-23 19:32:00 |
+| 59    | ☘️ clover        | 1.85          | buhl00n        | 2025-12-13 17:07:17 |
+| 60    | 🥪 sandwich     | 1.84          | buhl00n        | 2026-02-27 16:32:31 |
+| 61    | 🧦 socks        | 1.52          | buhl00n        | 2026-09-26 20:38:51 |
 | 62    | 🩴 thongsandal  | 1.29          | buhl00n        | 2026-09-25 00:03:42 |
 | 63    | 📱 iphone       | 1.18          | gimmeschmoneys | 2026-11-11 19:43:49 |
 | 64    | 🐝 bee          | 1.03          | buhl00n        | 2026-07-21 19:09:32 |
@@ -89,4 +89,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-22 10:52:11 UTC_
+_Last updated at 2026-11-29 11:08:19 UTC_

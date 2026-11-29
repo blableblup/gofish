@@ -16,15 +16,15 @@
 | 12    | 🧭 compass         | 1.09          | crticly                   | 2024-12-23 16:27:50 |
 | 13    | 🐈‍⬛ blackcat      | 1.05          | ewpert1                   | 2025-12-14 15:56:18 |
 | 14    | 🎰 slotmachine     | 1.03          | bubinga                   | 2025-02-14 23:46:26 |
-| 15 ⬆  | 🦉 owl             | 0.89          | feelsaceman               | 2026-07-14 10:52:58 |
-| 16 ⬆  | 🗡️ dagger           | 0.86          | wowitsdub                 | 2025-03-02 12:20:28 |
-| 17 ⬆  | 🐀 rat             | 0.69          | nightbot                  | 2025-11-13 01:16:50 |
-| 18 ⬆  | 🐻‍❄️ polarbear      | 0.65          | bubinga                   | 2024-12-23 15:40:15 |
-| 19 ⬆  | 🍇 crowberries     | 0.64          | larvaew                   | 2025-06-22 19:00:17 |
-| 20 ⬆  | 🫐 bilberries      | 0.63          | veny2lbs                  | 2025-06-23 22:01:16 |
-| 21 ⬆  | 🦭 seal            | 0.58          | gorillapark               | 2025-11-08 14:48:00 |
-| 22 ⬆  | 🦆 duck            | 0.57          | ranctious                 | 2025-10-03 14:50:43 |
-| 23 ⬇  | 🐋 whale           | 0.55 (-0.37)  | theevirus                 | 2026-11-19 02:36:07 |
+| 15    | 🦉 owl             | 0.89          | feelsaceman               | 2026-07-14 10:52:58 |
+| 16    | 🗡️ dagger           | 0.86          | wowitsdub                 | 2025-03-02 12:20:28 |
+| 17    | 🐀 rat             | 0.69          | nightbot                  | 2025-11-13 01:16:50 |
+| 18    | 🐻‍❄️ polarbear      | 0.65          | bubinga                   | 2024-12-23 15:40:15 |
+| 19    | 🍇 crowberries     | 0.64          | larvaew                   | 2025-06-22 19:00:17 |
+| 20    | 🫐 bilberries      | 0.63          | veny2lbs                  | 2025-06-23 22:01:16 |
+| 21    | 🦭 seal            | 0.58          | gorillapark               | 2025-11-08 14:48:00 |
+| 22    | 🦆 duck            | 0.57          | ranctious                 | 2025-10-03 14:50:43 |
+| 23    | 🐋 whale           | 0.55          | theevirus                 | 2026-11-19 02:36:07 |
 | 24    | 🦈 shark           | 0.49          | ranctious                 | 2025-12-27 02:28:59 |
 | 25    | 🧋 bobacup         | 0.44          | wuh6                      | 2025-08-25 16:16:36 |
 | 26    | 🧃 beveragebox     | 0.36          | huuuuuuuuuuuuuuuuuuuuuurz | 2025-09-18 12:06:19 |
@@ -37,11 +37,11 @@
 | 33    | 🪲 beetle          | 0.28          | gorillapark               | 2026-07-23 19:41:01 |
 | 34    | 🐧 penguin         | 0.21          | zwockel01                 | 2024-12-27 15:14:19 |
 | 35    | 🌵 cactus          | 0.19          | veny2lbs                  | 2025-08-29 09:30:58 |
-| 35    | 🧸 teddybear       | 0.19          | bubinga                   | 2025-02-19 12:45:58 |
-| 37    | 🐉 dragon          | 0.18          | ranctious                 | 2026-04-12 19:36:35 |
-| 38    | 🪼 jellyfish       | 0.15          | wowitsdub                 | 2025-10-04 12:18:18 |
-| 38    | 🥒 seacucumber     | 0.15          | eeziiii                   | 2026-06-07 18:01:05 |
-| 40    | 🦞 lobster         | 0.13          | theevirus                 | 2025-02-04 12:24:59 |
+| 36 ⬆  | 🐉 dragon          | 0.18          | ranctious                 | 2026-04-12 19:36:35 |
+| 37 ⬆  | 🪼 jellyfish       | 0.15          | wowitsdub                 | 2025-10-04 12:18:18 |
+| 37 ⬆  | 🥒 seacucumber     | 0.15          | eeziiii                   | 2026-06-07 18:01:05 |
+| 39 ⬆  | 🦞 lobster         | 0.13          | theevirus                 | 2025-02-04 12:24:59 |
+| 39 ⬇  | 🧸 teddybear       | 0.13 (-0.06)  | ranctious                 | 2026-11-25 21:59:15 |
 | 41    | 🦫 beaver          | 0.12          | iflya320                  | 2024-12-27 20:44:27 |
 | 42    | 🕶️ darksunglasses   | 0.11          | bubinga                   | 2025-07-15 16:35:28 |
 | 42    | 🦠 plankton        | 0.11          | theevirus                 | 2026-01-20 19:56:44 |
@@ -128,4 +128,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-22 10:51:48 UTC_
+_Last updated at 2026-11-29 11:06:36 UTC_

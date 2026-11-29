@@ -5,13 +5,13 @@
 | 1 🥇  | glorpiusbot      | 97          |
 | 2 🥈  | respirate_       | 95          |
 | 3 🥉  | rustezzz         | 67          |
-| 4     | bubinga          | 65 (+1)     |
+| 4     | bubinga          | 65          |
 | 5     | elisworm         | 56          |
 | 6     | aquaismissing    | 41          |
 | 7     | desxyne          | 39          |
 | 8     | likedom_         | 37          |
-| 9 ⬆   | cute_ducc        | 32 (+1)     |
-| 9     | stofeyxd*        | 32          |
+| 9     | cute_ducc        | 33 (+1)     |
+| 10 ⬇  | stofeyxd*        | 32          |
 | 11    | aistyrax3        | 27          |
 | 11    | yyaaaaaaaas      | 27          |
 | 13    | kaitechpl        | 26          |
@@ -34,4 +34,4 @@
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-11-22 10:50:07 UTC_
+_Last updated at 2026-11-29 11:08:07 UTC_
