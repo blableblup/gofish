@@ -1553,6 +1553,29 @@
 			"checkfdata": true,
 			"board_enabled": true
 		},
+		"xtlos": {
+			"twitchid": "1075901009",
+			"logs_instances": [
+				{
+					"url": "https://logs.spanix.team",
+					"logs_added": "2026/12"
+				},
+				{
+					"url": "https://logs.twitchmetrics.xyz",
+					"logs_added": "2026/12"
+				},
+				{
+					"url": "https://logs.jimmyboy.dev",
+					"logs_added": "2026/12"
+				},
+				{
+					"url": "https://logs.cyex.app",
+					"logs_added": "2026/12"
+				}
+			],
+			"checkfdata": true,
+			"board_enabled": false
+		},
 		"yanny": {
 			"twitchid": "113059139",
 			"logs_instances": [
