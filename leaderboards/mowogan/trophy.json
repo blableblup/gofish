@@ -56,7 +56,7 @@
 		"date": "0001-01-01T00:00:00Z",
 		"silver": 1,
 		"bronze": 2,
-		"rank": 8
+		"rank": 9
 	},
 	"4652": {
 		"player": "xtlos",
@@ -65,7 +65,7 @@
 		"date": "0001-01-01T00:00:00Z",
 		"silver": 5,
 		"bronze": 4,
-		"rank": 7
+		"rank": 8
 	},
 	"6866": {
 		"player": "maangooss",
@@ -75,5 +75,13 @@
 		"trophies": 3,
 		"silver": 3,
 		"rank": 6
+	},
+	"7175": {
+		"player": "crazy__ape",
+		"playerid": 7175,
+		"weight": 9,
+		"date": "0001-01-01T00:00:00Z",
+		"trophies": 3,
+		"rank": 7
 	}
 }
