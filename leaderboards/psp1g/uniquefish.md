@@ -22,33 +22,33 @@
 | 16    | jr_mime                   | 71        |
 | 19    | kevinlukejager            | 70        |
 | 19    | sandwichsundays*          | 70        |
-| 21    | sillymeow32               | 69        |
-| 21 ⬆  | sklortch                  | 69 (+4)   |
-| 21    | zwockel01                 | 69        |
-| 24 ⬇  | gorillapark               | 67        |
-| 24 ⬇  | pengeg                    | 67        |
-| 24 ⬇  | theevirus                 | 67        |
-| 27 ⬇  | ratot                     | 66        |
-| 28 ⬇  | rottarded                 | 65        |
+| 19 ⬆  | sklortch                  | 70 (+1)   |
+| 22 ⬇  | sillymeow32               | 69        |
+| 22 ⬇  | zwockel01                 | 69        |
+| 24    | gorillapark               | 67        |
+| 24    | pengeg                    | 67        |
+| 24    | theevirus                 | 67        |
+| 27    | ratot                     | 66        |
+| 28    | rottarded                 | 65        |
 | 29    | divra__                   | 63        |
 | 30    | angus_lpc                 | 62        |
 | 30    | inders                    | 62        |
 | 30    | jem_mp3                   | 62        |
 | 30    | maplegif                  | 62        |
 | 34    | commanda_u                | 61        |
-| 35 ⬆  | bamfzi                    | 60 (+3)   |
-| 36 ⬇  | disappointingtrash        | 58        |
-| 36 ⬇  | eeziiii                   | 58        |
-| 36 ⬇  | flovrek                   | 58        |
-| 36 ⬇  | markenzy01                | 58        |
-| 36 ⬇  | veny2lbs                  | 58        |
-| 41 ⬇  | iflya320                  | 57        |
-| 41 ⬆  | kitenbleh                 | 57 (+1)   |
-| 41 ⬇  | riririririririririririkko | 57        |
-| 44 ⬇  | benciee                   | 56        |
-| 44 ⬇  | creepycode*               | 56        |
-| 44 ⬇  | deo7gen                   | 56        |
-| 44 ⬇  | elusiin                   | 56        |
+| 35    | bamfzi                    | 60        |
+| 36    | disappointingtrash        | 58        |
+| 36    | eeziiii                   | 58        |
+| 36    | flovrek                   | 58        |
+| 36    | markenzy01                | 58        |
+| 36    | veny2lbs                  | 58        |
+| 41    | iflya320                  | 57        |
+| 41    | kitenbleh                 | 57        |
+| 41    | riririririririririririkko | 57        |
+| 44    | benciee                   | 56        |
+| 44    | creepycode*               | 56        |
+| 44    | deo7gen                   | 56        |
+| 44    | elusiin                   | 56        |
 | 48    | r1cz4rd                   | 55        |
 | 49    | maksmusz*                 | 54        |
 | 50    | euxoa                     | 53        |
@@ -67,4 +67,4 @@ _This does not include fish seen through gifting to another player during the wi
 
 _Only showing fishers who have seen >= 50 fish_
 
-_Last updated at 2026-11-29 11:08:12 UTC_
+_Last updated at 2026-12-06 11:51:43 UTC_

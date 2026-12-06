@@ -13,7 +13,7 @@
 | 9     | huuuuuuuuuuuuuuuuuuuuuurz | 96        |
 | 10    | gorillapark               | 90        |
 | 11    | veny2lbs                  | 82        |
-| 12    | feelsaceman               | 79        |
+| 12    | feelsaceman               | 80 (+1)   |
 | 13    | rancbot                   | 70        |
 | 14    | caprisen_*                | 63        |
 | 14    | riririririririririririkko | 63        |
@@ -28,7 +28,7 @@
 | 24    | sandwichsundays*          | 49        |
 | 24    | thetaxmen                 | 49        |
 | 26    | ewpert1                   | 48        |
-| 27    | flvx_flux*                | 47 (+2)   |
+| 26 ⬆  | flvx_flux*                | 48 (+1)   |
 | 28    | teddbearcs                | 44        |
 | 29    | glorianeq                 | 43        |
 | 30    | jr_mime                   | 40        |
@@ -62,4 +62,4 @@ _This does not include fish seen through gifting to another player during the wi
 
 _Only showing fishers who have seen >= 20 fish_
 
-_Last updated at 2026-11-29 11:08:12 UTC_
+_Last updated at 2026-12-06 11:51:43 UTC_

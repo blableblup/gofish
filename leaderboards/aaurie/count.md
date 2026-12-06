@@ -2,17 +2,17 @@
 
 | Rank  | Player                 | Fish caught |
 |:------|:-----------------------|:------------|
-| 1 🥇  | amatusz                | 284 (+6)    |
+| 1 🥇  | amatusz                | 288 (+4)    |
 | 2 🥈  | jeffbethyname69        | 233         |
 | 3 🥉  | dolp_fin               | 198         |
-| 4     | boogie_310             | 162 (+2)    |
+| 4     | boogie_310             | 162         |
 | 5     | aaurie                 | 125         |
-| 6     | guy_farting420         | 75          |
+| 6     | guy_farting420         | 76 (+1)     |
 | 7     | allspice_boatrace      | 73          |
 | 8     | gofishgamer            | 71          |
 | 9     | abelito75              | 70          |
 | 10    | victorvondoom313       | 57          |
-| 11    | rustnroll              | 55          |
+| 11    | rustnroll              | 56 (+1)     |
 | 12    | slimdoggiedog          | 42          |
 | 13    | curiouscorvidae        | 41          |
 | 14    | jimmybooger            | 39          |
@@ -23,12 +23,12 @@
 | 19    | brody5020              | 29          |
 | 20    | dwaynepounder          | 28          |
 | 20    | onetriforce            | 28          |
-| 22    | anyonebutfejjy         | 25 (+2)     |
+| 22    | anyonebutfejjy         | 27 (+2)     |
 | 23    | meanmestar             | 22          |
 | 24    | eldiabloskillet        | 21          |
 | 24    | one_guy_123            | 21          |
-| 26    | forceghostleia         | 15          |
-| 26    | norstargik             | 15          |
+| 26    | norstargik             | 16 (+1)     |
+| 27 ⬇  | forceghostleia         | 15          |
 | 28    | goodtubbaa             | 13          |
 | 29    | blackberryking00       | 12          |
 | 29    | ratlover2244           | 12          |
@@ -43,4 +43,4 @@
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-11-29 11:08:07 UTC_
+_Last updated at 2026-12-06 11:49:36 UTC_

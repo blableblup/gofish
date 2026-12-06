@@ -2,14 +2,14 @@
 
 | Rank  | Player                | Total Weight in lbs |
 |:------|:----------------------|:--------------------|
-| 1 🥇  | vaiastol              | 59361.70 (+356.13)  |
+| 1 🥇  | vaiastol              | 59864.71 (+503.01)  |
 | 2 🥈  | hahppyy               | 36131.39            |
 | 3 🥉  | eelacy                | 16302.36            |
-| 4     | proswift              | 13587.41 (+2.14)    |
+| 4     | proswift              | 13587.41            |
 | 5     | divra__               | 12549.83            |
-| 6     | garout                | 12474.94 (+0.35)    |
+| 6     | garout                | 12474.94            |
 | 7     | ichezero              | 11210.20            |
-| 8     | zfk770                | 10322.83 (+353.11)  |
+| 8     | zfk770                | 10688.05 (+365.22)  |
 | 9     | nicestnarwhal         | 9929.13             |
 | 10    | leastsussyimposter    | 9791.51             |
 | 11    | leanmeister           | 9660.42             |
@@ -39,10 +39,10 @@
 | 35    | esmeohmy              | 445.30              |
 | 36    | houseofleaves*        | 439.90              |
 | 37    | creepycode*           | 434.45              |
-| 38 ⬆  | jorpiter              | 357.72 (+60.79)     |
-| 39 ⬇  | ermnest               | 352.56              |
-| 40 ⬇  | v6r_                  | 325.01              |
-| 41 ⬇  | j4song                | 321.68              |
+| 38    | jorpiter              | 357.72              |
+| 39    | ermnest               | 352.56              |
+| 40    | v6r_                  | 325.01              |
+| 41    | j4song                | 321.68              |
 | 42    | lisa_bin              | 286.41              |
 | 43    | respirate_            | 268.58              |
 | 44    | sandwichsundays*      | 254.32              |
@@ -54,4 +54,4 @@
 
 _Only showing fishers with a total weight of >= 200 lbs_
 
-_Last updated at 2026-11-29 11:08:10 UTC_
+_Last updated at 2026-12-06 11:51:42 UTC_

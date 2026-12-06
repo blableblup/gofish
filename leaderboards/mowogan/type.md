@@ -2,10 +2,10 @@
 
 | Rank   | Fish             | Weight in lbs   | Player      | Date in UTC         |
 |:-------|:-----------------|:----------------|:------------|:--------------------|
-| 1 🥇   | 🐉 dragon        | 262.91          | konsminator | 2025-07-28 17:27:35 |
-| 2 🥈   | 🦕 sauropod      | 247.80          | mowogan     | 2025-08-04 12:30:58 |
-| 3 🥉 ⬆ | 🐳 bluewhale     | 242.20 (+31.41) | crazy__ape  | 2026-11-15 19:18:22 |
-| 4 ⬇    | 🦈 shark         | 215.94          | crazy__ape  | 2026-11-11 06:36:30 |
+| 1 🥇 ⬆ | 🐳 bluewhale     | 285.17 (+42.97) | crazy__ape  | 2026-12-01 08:52:32 |
+| 2 🥈 ⬇ | 🐉 dragon        | 262.91          | konsminator | 2025-07-28 17:27:35 |
+| 3 🥉 ⬇ | 🦕 sauropod      | 247.80          | mowogan     | 2025-08-04 12:30:58 |
+| 4      | 🦈 shark         | 215.94          | crazy__ape  | 2026-11-11 06:36:30 |
 | 5      | 🐢 turtle        | 179.08          | lolspers    | 2025-08-27 21:08:42 |
 | 6      | 🦑 squid         | 164.47          | mowogan     | 2026-03-16 10:45:08 |
 | 7      | 🐊 crocodile     | 145.89          | mangos4u    | 2026-10-08 03:06:22 |
@@ -33,10 +33,10 @@
 | 29     | 🦠 plankton      | 21.91           | konsminator | 2026-02-13 13:13:05 |
 | 30     | 🐠 tropicalfish  | 21.51           | konsminator | 2025-08-13 20:09:15 |
 | 31     | 🐸 frog          | 19.23           | crazy__ape  | 2026-11-10 20:55:52 |
-| 32     | 🎃 pumpkin       | 17.92           | maangooss   | 2026-11-10 00:28:38 |
-| 33     | 🦦 otter         | 17.00           | gibbbons    | 2026-01-03 22:14:26 |
-| 34     | 🛢️ oildrum        | 12.81           | lolspers    | 2026-09-18 05:48:20 |
-| 35     | 🍄‍🟫 mushroom    | 11.88           | gofishgamer | 2026-01-03 04:18:02 |
+| 32 ⬆   | 🍄‍🟫 mushroom    | 18.37 (+6.49)   | v6r_        | 2026-12-02 23:52:47 |
+| 33 ⬇   | 🎃 pumpkin       | 17.92           | maangooss   | 2026-11-10 00:28:38 |
+| 34 ⬇   | 🦦 otter         | 17.00           | gibbbons    | 2026-01-03 22:14:26 |
+| 35 ⬇   | 🛢️ oildrum        | 12.81           | lolspers    | 2026-09-18 05:48:20 |
 | 36     | 🪵 log           | 11.34           | konsminator | 2026-02-09 12:57:57 |
 | 37     | 🧭 compass       | 11.08           | gofishgamer | 2025-12-24 04:22:06 |
 | 37     | 🎰 slotmachine   | 11.08           | konsminator | 2025-08-13 19:17:45 |
@@ -49,10 +49,10 @@
 | 45     | 🪁 kite          | 10.29           | mowogan     | 2025-08-24 06:08:37 |
 | 46     | 💀 skull         | 9.73            | konsminator | 2025-08-27 17:00:44 |
 | 47     | 🩲 briefs        | 8.75            | gibbbons    | 2026-09-15 22:44:02 |
-| 48 ⬆   | 🧸 teddybear     | 7.97 (+2.36)    | crazy__ape  | 2026-11-18 02:33:45 |
-| 49 ⬇   | 🦎 lizard        | 7.75            | mowogan     | 2026-09-27 23:45:36 |
-| 50 ⬇   | 🧋 bobacup       | 6.08            | konsminator | 2025-08-29 12:17:31 |
-| 51 ⬇   | ☘️ clover         | 5.93            | mowogan     | 2025-10-01 00:55:54 |
+| 48     | 🧸 teddybear     | 7.97            | crazy__ape  | 2026-11-18 02:33:45 |
+| 49     | 🦎 lizard        | 7.75            | mowogan     | 2026-09-27 23:45:36 |
+| 50     | 🧋 bobacup       | 6.08            | konsminator | 2025-08-29 12:17:31 |
+| 51     | ☘️ clover         | 5.93            | mowogan     | 2025-10-01 00:55:54 |
 | 52     | 🍄 oceanplant    | 5.54            | crazy__ape  | 2026-11-10 00:09:11 |
 | 53     | 🦇 bat           | 5.48            | lolspers    | 2026-09-16 22:43:24 |
 | 54     | 🥫 cannedfood    | 5.34            | respirate_  | 2026-01-03 04:17:57 |
@@ -93,4 +93,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-22 10:52:26 UTC_
+_Last updated at 2026-12-06 11:50:03 UTC_
