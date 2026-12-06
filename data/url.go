@@ -4,8 +4,10 @@ import (
 	"fmt"
 	"gofish/logs"
 	"gofish/utils"
+	"regexp"
 	"strconv"
 	"strings"
+	"sync"
 	"time"
 )
 
@@ -149,4 +151,21 @@ func CreateURL(chatName string, chat utils.ChatInfo, numMonths int, monthYear st
 	}
 
 	return urls
+}
+
+// limit urls checked per instances to not get rate limited
+var urlPattern = regexp.MustCompile(`https://([A-Za-z0-9]+(\.[A-Za-z0-9]+)+)/channelid/[0-9]+/userid/([0-9]+(/[0-9]+)+)`)
+var checkingInstances = make(map[string]chan struct{})
+var checkingInstancesMu sync.Mutex
+
+func checkingInstance(instance string) chan struct{} {
+	checkingInstancesMu.Lock()
+	defer checkingInstancesMu.Unlock()
+
+	sem := checkingInstances[instance]
+	if sem == nil {
+		sem = make(chan struct{}, 10)
+		checkingInstances[instance] = sem
+	}
+	return sem
 }

@@ -148,19 +148,35 @@ func ProcessFishDataForChat(urls []string, chatName string, fishCatches []FishCa
 	}
 
 	for _, url := range urls {
+		matches := urlPattern.FindStringSubmatch(url)
+		if len(matches) == 0 {
+			continue
+		}
+
+		instance := matches[1]
+		sem := checkingInstance(instance)
+
+		sem <- struct{}{}
 		wg.Add(1)
-		go func(url string) {
+
+		go func(url string, sem chan struct{}) {
 			defer wg.Done()
-			fishData, err := GetFishDataFromURL(url, chatName, fishCatches, pool, latestCatchDate, latestBagDate, latestTournamentDate, latestAmbienceDate)
+			defer func() { <-sem }()
+
+			fishData, err := GetFishDataFromURL(
+				url, chatName, fishCatches, pool, latestCatchDate,
+				latestBagDate, latestTournamentDate, latestAmbienceDate,
+			)
 			if err != nil {
 				logs.Logs().Error().Err(err).
 					Msg("Error fetching data")
 				return
 			}
+
 			mu.Lock()
-			defer mu.Unlock()
 			allFish = append(allFish, fishData...)
-		}(url)
+			mu.Unlock()
+		}(url, sem)
 	}
 
 	go func() {
