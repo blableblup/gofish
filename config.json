@@ -68,12 +68,12 @@
 			"twitchid": "782127507",
 			"logs_instances": [
 				{
-					"url": "https://logs.potat.app",
-					"logs_added": "2024/11"
-				},
-				{
 					"url": "https://logs.spanix.team",
 					"logs_added": "2024/12"
+				},
+				{
+					"url": "https://logs.potat.app",
+					"logs_added": "2024/11"
 				},
 				{
 					"url": "https://logs.cyex.app",
@@ -179,12 +179,12 @@
 			"twitchid": "428208278",
 			"logs_instances": [
 				{
-					"url": "https://logs.potat.app",
-					"logs_added": "2025/12"
-				},
-				{
 					"url": "https://logs.twitchmetrics.xyz",
 					"logs_added": "2026/1"
+				},
+				{
+					"url": "https://logs.potat.app",
+					"logs_added": "2025/12"
 				},
 				{
 					"url": "https://logs.cyex.app",
@@ -300,12 +300,12 @@
 			"twitchid": "232948059",
 			"logs_instances": [
 				{
-					"url": "https://logs.potat.app",
-					"logs_added": "2026/1"
-				},
-				{
 					"url": "https://logs.twitchmetrics.xyz",
 					"logs_added": "2026/2"
+				},
+				{
+					"url": "https://logs.potat.app",
+					"logs_added": "2026/1"
 				},
 				{
 					"url": "https://logs.cyex.app",
@@ -504,11 +504,11 @@
 			"twitchid": "173120776",
 			"logs_instances": [
 				{
-					"url": "https://logs.potat.app",
+					"url": "https://logs.twitchmetrics.xyz",
 					"logs_added": "2026/1"
 				},
 				{
-					"url": "https://logs.twitchmetrics.xyz",
+					"url": "https://logs.potat.app",
 					"logs_added": "2026/1"
 				},
 				{
@@ -1034,12 +1034,12 @@
 			"twitchid": "514679460",
 			"logs_instances": [
 				{
-					"url": "https://logs.potat.app",
-					"logs_added": "2026/6"
-				},
-				{
 					"url": "https://logs.cyex.app",
 					"logs_added": "2026/8"
+				},
+				{
+					"url": "https://logs.potat.app",
+					"logs_added": "2026/6"
 				},
 				{
 					"url": "https://logs.twitchmetrics.xyz",
@@ -1333,12 +1333,12 @@
 			"twitchid": "929354209",
 			"logs_instances": [
 				{
-					"url": "https://logs.potat.app",
-					"logs_added": "2024/7"
-				},
-				{
 					"url": "https://logs.spanix.team",
 					"logs_added": "2024/8"
+				},
+				{
+					"url": "https://logs.potat.app",
+					"logs_added": "2024/7"
 				},
 				{
 					"url": "https://logs.cyex.app",
@@ -1430,6 +1430,10 @@
 			"twitchid": "1022625575",
 			"logs_instances": [
 				{
+					"url": "https://logs.cyex.app",
+					"logs_added": "2024/12"
+				},
+				{
 					"url": "https://logs.potat.app",
 					"logs_added": "2024/12"
 				},
@@ -1440,10 +1444,6 @@
 				{
 					"url": "https://logs.susgee.dev",
 					"logs_added": "2025/7"
-				},
-				{
-					"url": "https://logs.cyex.app",
-					"logs_added": "2024/12"
 				},
 				{
 					"url": "https://logs.twitchmetrics.xyz",
@@ -1520,11 +1520,11 @@
 			"twitchid": "113059139",
 			"logs_instances": [
 				{
-					"url": "https://logs.potat.app",
+					"url": "https://logs.spanix.team",
 					"logs_added": "2026/9"
 				},
 				{
-					"url": "https://logs.spanix.team",
+					"url": "https://logs.potat.app",
 					"logs_added": "2026/9"
 				},
 				{
