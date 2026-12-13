@@ -2,14 +2,14 @@
 
 | Rank  | Player      | Total Weight in lbs |
 |:------|:------------|:--------------------|
-| 1 🥇  | mowogan     | 11221.85 (+27.93)   |
+| 1 🥇  | mowogan     | 11304.28 (+82.43)   |
 | 2 🥈  | konsminator | 6409.32             |
-| 3 🥉  | lolspers    | 4958.95 (+90.68)    |
-| 4     | crazy__ape  | 2931.78 (+369.75)   |
+| 3 🥉  | lolspers    | 5021.06 (+62.11)    |
+| 4     | crazy__ape  | 3301.21 (+369.43)   |
 | 5     | xtlos       | 1245.50             |
 | 6     | mangos4u    | 1128.71             |
-| 7 ⬆   | v6r_        | 1079.57 (+101.67)   |
-| 8 ⬇   | gofishgamer | 1015.52             |
+| 7     | v6r_        | 1120.40 (+40.83)    |
+| 8     | gofishgamer | 1015.52             |
 | 9     | maangooss   | 704.50              |
 | 10    | gibbbons    | 654.60              |
 | 11    | respirate_  | 567.11              |
@@ -17,4 +17,4 @@
 
 _Only showing fishers with a total weight of >= 200 lbs_
 
-_Last updated at 2026-12-06 11:51:42 UTC_
+_Last updated at 2026-12-13 09:57:08 UTC_

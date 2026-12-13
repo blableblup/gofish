@@ -2,7 +2,7 @@
 
 | Rank  | Player           | Fish caught |
 |:------|:-----------------|:------------|
-| 1 🥇  | glorpiusbot      | 97          |
+| 1 🥇  | glorpiusbot      | 98 (+1)     |
 | 2 🥈  | respirate_       | 95          |
 | 3 🥉  | rustezzz         | 67          |
 | 4     | bubinga          | 65          |
@@ -10,8 +10,8 @@
 | 6     | aquaismissing    | 41          |
 | 7     | desxyne          | 39          |
 | 8     | likedom_         | 37          |
-| 9     | cute_ducc        | 33 (+1)     |
-| 10 ⬇  | stofeyxd*        | 32          |
+| 9     | cute_ducc        | 34 (+1)     |
+| 10    | stofeyxd*        | 32          |
 | 11    | aistyrax3        | 27          |
 | 11    | yyaaaaaaaas      | 27          |
 | 13    | kaitechpl        | 26          |
@@ -34,4 +34,4 @@
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-11-29 11:08:07 UTC_
+_Last updated at 2026-12-13 09:57:03 UTC_

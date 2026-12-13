@@ -5,26 +5,26 @@
 | 78   | 🧴 sunscreenbottle | 6.17          | jeffbethyname69        | 2026-07-06 06:03:58 |
 | 77   | 🧟 deadbody        | 32.64         | guy_farting420         | 2026-06-16 03:36:57 |
 | 76   | 🍄 oceanplant      | 17.09         | preemalone             | 2026-02-21 04:28:43 |
-| 75   | 🍄‍🟫 mushroom        | 15.75         | respirate_             | 2026-01-02 16:35:14 |
+| 75   | 🍄‍🟫 mushroom      | 15.75         | respirate_             | 2026-01-02 16:35:14 |
 | 74   | 🛒 shoppingcart    | 68.75         | metalxml               | 2025-12-08 04:30:22 |
 | 73   | 🎰 slotmachine     | 0.00          | jeffbethyname69        | 2025-12-06 01:55:20 |
 | 72   | 🧊 icecube         | 1.45          | bluezebra17            | 2025-11-29 07:49:36 |
 | 71   | 🦠 plankton        | 14.46         | gofishgamer            | 2025-11-28 07:15:42 |
-| 70   | 🕯️ candle          | 0.00          | gofishgamer            | 2025-11-26 07:42:13 |
+| 70   | 🕯️ candle           | 0.00          | gofishgamer            | 2025-11-26 07:42:13 |
 | 69   | 🎃 pumpkin         | 2.12          | gofishgamer            | 2025-11-26 07:36:18 |
 | 68   | 🌹 rose            | 0.36          | mademooselle           | 2025-10-11 03:06:44 |
 | 67   | 🍁 leaf            | 0.82          | mademooselle           | 2025-10-06 07:00:34 |
 | 66   | 🌰 acorn           | 0.01          | aaurie                 | 2025-10-04 06:13:57 |
-| 65   | 🛢️ oildrum         | 59.51         | jeffbethyname69        | 2025-08-11 03:23:15 |
+| 65   | 🛢️ oildrum          | 59.51         | jeffbethyname69        | 2025-08-11 03:23:15 |
 | 64   | 🪵 log             | 11.18         | abelito75              | 2025-08-04 03:34:44 |
 | 63   | 🧃 beveragebox     | 2.48          | dolp_fin               | 2025-07-11 22:58:52 |
-| 62   | 🕶️ darksunglasses  | 4.65          | dolp_fin               | 2025-07-11 01:58:28 |
-| 61   | 👒 hat             | 5.69          | amatusz                | 2025-07-07 03:54:58 |
-| 60   | 🧜‍♀️ mermaid         | 80.38         | dolp_fin               | 2025-06-10 05:18:43 |
+| 62   | 🕶️ darksunglasses   | 4.65          | dolp_fin               | 2025-07-11 01:58:28 |
+| 61   | 👒 hat             | 5.69          | amatuhs                | 2025-07-07 03:54:58 |
+| 60   | 🧜‍♀️ mermaid        | 80.38         | dolp_fin               | 2025-06-10 05:18:43 |
 | 59   | 🌻 sunflower       | 0.79          | aaurie                 | 2025-06-03 03:11:27 |
-| 58   | 🧞‍♂️ genie           | 104.01        | dolp_fin               | 2025-05-27 01:57:20 |
+| 58   | 🧞‍♂️ genie          | 104.01        | dolp_fin               | 2025-05-27 01:57:20 |
 | 57   | 🍬 candy           | 0.00          | aaurie                 | 2025-05-26 10:50:53 |
-| 56   | ☂️ umbrella        | 1.89          | hashmeer_              | 2025-05-17 23:55:55 |
+| 56   | ☂️ umbrella         | 1.89          | hashmeer_              | 2025-05-17 23:55:55 |
 | 55   | 🩴 thongsandal     | 1.28          | yourdadscameraroll     | 2025-05-10 06:38:16 |
 | 54   | 🥒 seacucumber     | 0.51          | preemalone             | 2025-05-09 02:55:03 |
 | 53   | 🩲 briefs          | 4.90          | darkbingus             | 2025-05-06 06:56:33 |
@@ -34,13 +34,13 @@
 | 49   | 🥪 sandwich        | 1.59          | guy_farting420         | 2025-04-16 13:29:07 |
 | 48   | 🐳 bluewhale       | 208.86        | boogie_310             | 2025-04-15 05:22:19 |
 | 47   | 👑 crown           | 38.17         | allspice_boatrace      | 2025-04-08 01:50:15 |
-| 46   | ☘️ clover          | 1.46          | aaurie                 | 2025-04-05 03:48:04 |
+| 46   | ☘️ clover           | 1.46          | aaurie                 | 2025-04-05 03:48:04 |
 | 45   | 🦫 beaver          | 15.30         | slimdoggiedog          | 2025-03-29 03:22:14 |
 | 44   | 🦎 lizard          | 7.66          | aaurie                 | 2025-03-29 01:03:36 |
 | 43   | 🦈 shark           | 24.47         | theevilassvampire_vahd | 2025-03-28 00:24:36 |
 | 42   | 🪨 rock            | 46.44         | rustnroll              | 2025-03-25 04:38:24 |
 | 41   | 🦦 otter           | 13.21         | sanfordthegrey         | 2025-03-22 00:58:25 |
-| 40   | 🗡️ dagger          | 15.21         | rustnroll              | 2025-03-17 01:57:14 |
+| 40   | 🗡️ dagger           | 15.21         | rustnroll              | 2025-03-17 01:57:14 |
 | 39   | 🌷 tulip           | 2.63          | slimdoggiedog          | 2025-03-15 09:26:32 |
 | 38   | 🐌 snail           | 7.31          | jeffbethyname69        | 2025-03-15 04:12:41 |
 | 37   | 🐉 dragon          | 76.78         | jeffbethyname69        | 2025-03-15 03:22:09 |
@@ -62,7 +62,7 @@
 | 21   | 🦪 oyster          | 32.23         | slimdoggiedog          | 2025-03-11 04:27:08 |
 | 20   | 👢 boot            | 1.99          | allspice_boatrace      | 2025-03-11 03:04:55 |
 | 19   | 🧤 gloves          | 0.63          | herbemoji              | 2025-03-11 00:55:22 |
-| 18   | 🕷️ spider          | 23.17         | boogie_310             | 2025-03-10 04:27:22 |
+| 18   | 🕷️ spider           | 23.17         | boogie_310             | 2025-03-10 04:27:22 |
 | 17   | 🐢 turtle          | 43.35         | slimdoggiedog          | 2025-03-10 02:38:28 |
 | 16   | 🦭 seal            | 51.66         | victorvondoom313       | 2025-03-10 01:06:09 |
 | 15   | 🧸 teddybear       | 6.20          | aaurie                 | 2025-03-10 00:33:21 |
@@ -81,4 +81,4 @@
 | 2    | 🪝 hook            | 1.12          | aaurie                 | 2025-03-07 01:01:14 |
 | 1    | 🐠 tropicalfish    | 21.11         | dwaynepounder          | 2025-03-06 08:02:47 |
 
-_Last updated at 2026-07-12 12:55:52 UTC_
+_Last updated at 2026-12-13 09:57:09 UTC_

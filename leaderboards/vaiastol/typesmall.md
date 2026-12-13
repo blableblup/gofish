@@ -35,8 +35,8 @@
 | 31    | 👒 hat             | 0.89          | milesdotcom        | 2024-09-13 22:05:28 |
 | 32    | 🦉 owl             | 0.85          | eelacy             | 2025-07-21 13:58:54 |
 | 33    | ☂️ umbrella         | 0.72          | hahppyy            | 2025-10-26 20:33:49 |
-| 34    | 🪿 goose           | 0.69          | eelacy             | 2026-02-06 06:39:22 |
-| 35    | 🦴 bone            | 0.68          | divra__            | 2026-07-26 19:06:01 |
+| 34 ⬆  | 🦴 bone            | 0.68          | divra__            | 2026-07-26 19:06:01 |
+| 35 ⬇  | 🪿 goose           | 0.56 (-0.13)  | vaiastol           | 2026-12-12 00:30:30 |
 | 36    | 🩲 briefs          | 0.49          | hahppyy            | 2024-09-16 22:40:24 |
 | 37    | 🦂 scorpion        | 0.47          | proswift           | 2026-07-27 18:28:19 |
 | 38    | 🥀 wiltedflower    | 0.44          | hahppyy            | 2024-12-19 22:38:17 |
@@ -95,18 +95,18 @@
 | 87    | 🦟 mosquito        | 0.02          | proswift           | 2026-07-22 21:48:31 |
 | 87    | 🪨 rock            | 0.02          | louisemaxxing      | 2025-04-14 05:02:31 |
 | 87    | 🐌 snail           | 0.02          | vaiastol           | 2025-12-25 03:49:18 |
-| 94 ⬇  | 🌰 acorn           | 0.01 (-0.01)  | zfk770             | 2026-11-17 00:30:17 |
-| 94 ⬆  | 🐜 ant             | 0.01          | notsatan13         | 2026-07-27 21:59:21 |
-| 94 ⬆  | 🐛 caterpillar     | 0.01          | proswift           | 2026-07-16 16:47:14 |
-| 94 ⬆  | ☘️ clover           | 0.01          | eelacy             | 2025-03-22 09:54:23 |
-| 94 ⬆  | 🦀 crab            | 0.01          | eelacy             | 2025-02-24 14:56:28 |
-| 94 ⬆  | 🌾 grass           | 0.01          | hahppyy            | 2026-07-13 19:00:34 |
-| 94 ⬆  | 🪚 icesaw          | 0.01          | vaiastol           | 2025-01-21 23:39:41 |
-| 94 ⬆  | 🫙 jar             | 0.01          | divra__            | 2026-07-24 17:51:58 |
-| 94 ⬆  | 🪻 lupine          | 0.01          | divra__            | 2026-07-21 03:22:49 |
-| 94 ⬆  | 🎏 lure            | 0.01          | hahppyy            | 2024-11-20 09:09:11 |
-| 94 ⬆  | 🐍 snake           | 0.01          | vaiastol           | 2025-07-13 17:43:09 |
-| 94 ⬆  | 🕸️ spiderweb        | 0.01          | thespecialone22    | 2026-07-06 18:28:14 |
+| 94    | 🌰 acorn           | 0.01          | zfk770             | 2026-11-17 00:30:17 |
+| 94    | 🐜 ant             | 0.01          | notsatan13         | 2026-07-27 21:59:21 |
+| 94    | 🐛 caterpillar     | 0.01          | proswift           | 2026-07-16 16:47:14 |
+| 94    | ☘️ clover           | 0.01          | eelacy             | 2025-03-22 09:54:23 |
+| 94    | 🦀 crab            | 0.01          | eelacy             | 2025-02-24 14:56:28 |
+| 94    | 🌾 grass           | 0.01          | hahppyy            | 2026-07-13 19:00:34 |
+| 94    | 🪚 icesaw          | 0.01          | vaiastol           | 2025-01-21 23:39:41 |
+| 94    | 🫙 jar             | 0.01          | divra__            | 2026-07-24 17:51:58 |
+| 94    | 🪻 lupine          | 0.01          | divra__            | 2026-07-21 03:22:49 |
+| 94    | 🎏 lure            | 0.01          | hahppyy            | 2024-11-20 09:09:11 |
+| 94    | 🐍 snake           | 0.01          | vaiastol           | 2025-07-13 17:43:09 |
+| 94    | 🕸️ spiderweb        | 0.01          | thespecialone22    | 2026-07-06 18:28:14 |
 | 106   | 🩰 balletshoes     | 0.00          | proswift           | 2026-05-10 13:53:06 |
 | 106   | 🪹 emptynest       | 0.00          | vaiastol           | 2025-07-02 18:53:36 |
 | 106   | 🐟 fish            | 0.00          | vaiastol           | 2025-08-28 15:38:36 |
@@ -122,4 +122,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-22 10:51:27 UTC_
+_Last updated at 2026-12-13 10:00:38 UTC_

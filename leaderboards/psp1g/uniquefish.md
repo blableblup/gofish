@@ -20,23 +20,23 @@
 | 16    | caprisen_*                | 71        |
 | 16    | flunke_                   | 71        |
 | 16    | jr_mime                   | 71        |
-| 19    | kevinlukejager            | 70        |
-| 19    | sandwichsundays*          | 70        |
-| 19 ⬆  | sklortch                  | 70 (+1)   |
-| 22 ⬇  | sillymeow32               | 69        |
-| 22 ⬇  | zwockel01                 | 69        |
+| 16 ⬆  | sklortch                  | 71 (+1)   |
+| 20 ⬇  | kevinlukejager            | 70        |
+| 20 ⬇  | sandwichsundays*          | 70        |
+| 22    | sillymeow32               | 69        |
+| 22    | zwockel01                 | 69        |
 | 24    | gorillapark               | 67        |
 | 24    | pengeg                    | 67        |
 | 24    | theevirus                 | 67        |
 | 27    | ratot                     | 66        |
+| 28 ⬆  | maplegif                  | 65 (+3)   |
 | 28    | rottarded                 | 65        |
-| 29    | divra__                   | 63        |
-| 30    | angus_lpc                 | 62        |
-| 30    | inders                    | 62        |
-| 30    | jem_mp3                   | 62        |
-| 30    | maplegif                  | 62        |
+| 30 ⬇  | divra__                   | 63        |
+| 31 ⬇  | angus_lpc                 | 62        |
+| 31 ⬇  | inders                    | 62        |
+| 31 ⬇  | jem_mp3                   | 62        |
+| 34 ⬆  | bamfzi                    | 61 (+1)   |
 | 34    | commanda_u                | 61        |
-| 35    | bamfzi                    | 60        |
 | 36    | disappointingtrash        | 58        |
 | 36    | eeziiii                   | 58        |
 | 36    | flovrek                   | 58        |
@@ -67,4 +67,4 @@ _This does not include fish seen through gifting to another player during the wi
 
 _Only showing fishers who have seen >= 50 fish_
 
-_Last updated at 2026-12-06 11:51:43 UTC_
+_Last updated at 2026-12-13 09:57:07 UTC_

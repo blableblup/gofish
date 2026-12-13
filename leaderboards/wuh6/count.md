@@ -2,20 +2,20 @@
 
 | Rank  | Player                    | Fish caught |
 |:------|:--------------------------|:------------|
-| 1 🥇  | ranctious                 | 5602 (+80)  |
+| 1 🥇  | ranctious                 | 5667 (+65)  |
 | 2 🥈  | iflya320                  | 5263        |
-| 3 🥉  | bubinga                   | 4632 (+14)  |
-| 4 ⬆   | theevirus                 | 4396 (+43)  |
-| 5 ⬇   | eeziiii                   | 4393 (+13)  |
-| 6     | lobuhtomy                 | 3333 (+12)  |
-| 7 ⬆   | wowitsdub                 | 2793 (+22)  |
-| 8 ⬇   | huuuuuuuuuuuuuuuuuuuuuurz | 2772        |
-| 9     | nndiana*                  | 2040 (+1)   |
-| 10    | gorillapark               | 1571        |
+| 3 🥉  | bubinga                   | 4641 (+9)   |
+| 4     | theevirus                 | 4421 (+25)  |
+| 5     | eeziiii                   | 4401 (+8)   |
+| 6     | lobuhtomy                 | 3378 (+45)  |
+| 7     | wowitsdub                 | 2798 (+5)   |
+| 8     | huuuuuuuuuuuuuuuuuuuuuurz | 2772        |
+| 9     | nndiana*                  | 2042 (+2)   |
+| 10    | gorillapark               | 1572 (+1)   |
 | 11    | veny2lbs                  | 954         |
-| 12    | rancbot                   | 919         |
+| 12    | rancbot                   | 920 (+1)    |
 | 13    | creepycode*               | 873         |
-| 14    | feelsaceman               | 594 (+4)    |
+| 14    | feelsaceman               | 599 (+5)    |
 | 15    | mazzo_tv                  | 567         |
 | 16    | caprisen_*                | 470         |
 | 17    | sandwichsundays*          | 400         |
@@ -28,7 +28,7 @@
 | 24    | flovrek                   | 257         |
 | 25    | supibot                   | 230         |
 | 26    | ewpert1                   | 215         |
-| 27    | flvx_flux*                | 204 (+1)    |
+| 27    | flvx_flux*                | 205 (+1)    |
 | 28    | poons_u                   | 151         |
 | 29    | ceriise__                 | 150         |
 | 30    | thetaxmen                 | 148         |
@@ -62,7 +62,7 @@
 | 58    | iflyb737                  | 33          |
 | 59    | pikausha                  | 32          |
 | 60    | llikotesnecil             | 31          |
-| 61    | wiihxhx                   | 30 (+1)     |
+| 61    | wiihxhx                   | 30          |
 | 62    | kalechap                  | 25          |
 | 63    | ggmagician                | 23          |
 | 64    | luneckie                  | 21          |
@@ -79,4 +79,4 @@
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-12-06 11:49:36 UTC_
+_Last updated at 2026-12-13 09:57:03 UTC_

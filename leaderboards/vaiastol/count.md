@@ -2,11 +2,11 @@
 
 | Rank  | Player                | Fish caught |
 |:------|:----------------------|:------------|
-| 1 🥇  | vaiastol              | 5650 (+51)  |
+| 1 🥇  | vaiastol              | 5686 (+36)  |
 | 2 🥈  | hahppyy               | 1943        |
 | 3 🥉  | eelacy                | 1458        |
 | 4     | proswift              | 1090        |
-| 5     | zfk770                | 987 (+23)   |
+| 5     | zfk770                | 1032 (+45)  |
 | 6     | garout                | 922         |
 | 7     | divra__               | 914         |
 | 8     | leastsussyimposter    | 590         |
@@ -19,7 +19,7 @@
 | 15    | louisemaxxing         | 264         |
 | 16    | dazedforevermore      | 255         |
 | 17    | pengeg                | 243         |
-| 18    | gstaman911            | 206         |
+| 18    | gstaman911            | 207 (+1)    |
 | 19    | milesdotcom           | 137         |
 | 20    | notsatan13            | 121         |
 | 21    | brontiiide            | 120         |
@@ -51,8 +51,8 @@
 | 47    | nightmare_jpg         | 12          |
 | 47    | v6r_                  | 12          |
 | 49    | j0urin                | 11          |
-| 50 🆕 | sebasbp28             | 10          |
+| 50    | sebasbp28             | 10          |
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-12-06 11:49:37 UTC_
+_Last updated at 2026-12-13 09:57:03 UTC_

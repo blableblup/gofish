@@ -32,9 +32,9 @@
 | 28    | 🪱 worm          | 1.23          | aistyrax3     | 2025-02-16 15:30:05 |
 | 29    | 🍄 oceanplant    | 1.20          | de_helly      | 2024-12-10 06:29:31 |
 | 30    | 🎃 pumpkin       | 1.16          | respirate_    | 2025-11-26 08:12:21 |
-| 30    | 🐍 snake         | 1.16          | ohmunchy_     | 2026-07-18 20:47:27 |
-| 32    | 🐡 blowfish      | 1.13          | stofeyxd      | 2025-06-06 14:14:23 |
-| 32    | 🐌 snail         | 1.13          | likedom_      | 2024-11-26 16:48:58 |
+| 31 ⬆  | 🐡 blowfish      | 1.13          | stofeyxd      | 2025-06-06 14:14:23 |
+| 31 ⬆  | 🐌 snail         | 1.13          | likedom_      | 2024-11-26 16:48:58 |
+| 33 ⬇  | 🐍 snake         | 0.76 (-0.40)  | glorpiusbot   | 2026-12-08 11:14:38 |
 | 34    | 🥪 sandwich      | 0.71          | aquaismissing | 2024-12-02 05:35:34 |
 | 35    | 🦫 beaver        | 0.62          | glorpiusbot   | 2026-01-07 22:36:19 |
 | 36    | 🗡️ dagger         | 0.60          | ojack18       | 2026-05-23 18:32:32 |
@@ -72,4 +72,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-22 10:50:24 UTC_
+_Last updated at 2026-12-13 10:00:21 UTC_

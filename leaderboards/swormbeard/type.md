@@ -36,12 +36,12 @@
 | 32    | 🪼 jellyfish       | 11.13         | ytp_dl           | 2026-05-19 23:33:53 |
 | 33    | 🪺 nestwitheggs    | 10.58         | dazedforevermore | 2024-10-14 19:42:06 |
 | 34    | 💀 skull           | 9.63          | derintu          | 2026-10-25 17:59:35 |
-| 35    | 🦎 lizard          | 7.92          | derintu          | 2025-10-17 18:26:30 |
-| 36    | 🐌 snail           | 7.79          | respirate_       | 2024-08-24 06:22:05 |
-| 37    | 🪹 emptynest       | 6.80          | lluuucy          | 2024-11-07 15:57:21 |
-| 38    | 🦴 bone            | 6.60          | kishma9          | 2026-07-21 02:33:34 |
-| 39    | 🩲 briefs          | 6.30          | dazedforevermore | 2024-08-02 22:34:26 |
-| 40    | 🧊 icecube         | 6.16          | lluuucy          | 2026-02-20 19:46:45 |
+| 35 ⬆  | 🧊 icecube         | 8.72 (+2.56)  | uumgi            | 2026-12-09 18:58:43 |
+| 36 ⬇  | 🦎 lizard          | 7.92          | derintu          | 2025-10-17 18:26:30 |
+| 37 ⬇  | 🐌 snail           | 7.79          | respirate_       | 2024-08-24 06:22:05 |
+| 38 ⬇  | 🪹 emptynest       | 6.80          | lluuucy          | 2024-11-07 15:57:21 |
+| 39 ⬇  | 🦴 bone            | 6.60          | kishma9          | 2026-07-21 02:33:34 |
+| 40 ⬇  | 🩲 briefs          | 6.30          | dazedforevermore | 2024-08-02 22:34:26 |
 | 41    | 🧴 sunscreenbottle | 5.96          | wceol            | 2026-08-04 20:12:06 |
 | 42    | ☘️ clover           | 5.85          | derintu          | 2025-10-14 18:12:22 |
 | 43    | 📱 iphone          | 5.21          | fvkdylan         | 2025-03-18 23:17:58 |
@@ -53,21 +53,21 @@
 | 49    | 🪝 hook            | 3.96          | derintu          | 2026-10-25 20:38:19 |
 | 50    | 🎏 lure            | 3.94          | pinksynthesis29  | 2026-01-16 20:07:33 |
 | 51    | 🌰 acorn           | 3.76          | derintu          | 2025-10-30 19:55:16 |
-| 52 ⬆  | 🍁 leaf            | 3.53 (+2.57)  | derinturitierutz | 2026-11-09 17:35:18 |
-| 53 ⬇  | 🪱 worm            | 3.36          | lluuucy          | 2026-02-23 18:04:52 |
-| 54 ⬇  | 🐦 cardinal        | 2.81          | lluuucy          | 2024-10-26 03:04:44 |
-| 55 ⬇  | 🦀 crab            | 2.76          | julialuxel       | 2025-03-12 22:09:40 |
-| 56 ⬇  | 👡 sandal          | 2.63          | leanmeister      | 2025-03-18 21:15:42 |
-| 57 ⬇  | 🍎 apple           | 2.35          | derinturitierutz | 2025-10-30 18:11:25 |
-| 58 ⬇  | 🌹 rose            | 1.96          | derintu          | 2025-10-08 21:32:24 |
-| 59 ⬇  | 🍃 deadleaves      | 1.87          | derintu          | 2025-03-17 18:45:36 |
-| 60 ⬇  | 👢 boot            | 1.78          | leanmeister      | 2024-11-25 23:27:07 |
-| 61 ⬇  | 🫙 jar             | 1.53          | derintu          | 2025-08-29 19:43:05 |
-| 62 ⬇  | 🧦 socks           | 1.52          | ytp_dl           | 2026-09-01 15:25:44 |
-| 63 ⬇  | 🌻 sunflower       | 1.39          | ytp_dl           | 2026-07-07 22:37:16 |
-| 64 ⬇  | ☂️ umbrella         | 1.09          | pinksynthesis29  | 2026-01-24 22:59:13 |
-| 65 ⬇  | 🕸️ spiderweb        | 1.04          | esvelles         | 2026-11-06 21:38:27 |
-| 66 ⬇  | 🌿 seaweed         | 0.98          | respirate_       | 2024-09-02 19:38:53 |
+| 52    | 🍁 leaf            | 3.53          | derinturitierutz | 2026-11-09 17:35:18 |
+| 53    | 🪱 worm            | 3.36          | lluuucy          | 2026-02-23 18:04:52 |
+| 54    | 🐦 cardinal        | 2.81          | lluuucy          | 2024-10-26 03:04:44 |
+| 55    | 🦀 crab            | 2.76          | julialuxel       | 2025-03-12 22:09:40 |
+| 56    | 👡 sandal          | 2.63          | leanmeister      | 2025-03-18 21:15:42 |
+| 57    | 🍎 apple           | 2.35          | derinturitierutz | 2025-10-30 18:11:25 |
+| 58    | 🌹 rose            | 1.96          | derintu          | 2025-10-08 21:32:24 |
+| 59    | 🍃 deadleaves      | 1.87          | derintu          | 2025-03-17 18:45:36 |
+| 60    | 👢 boot            | 1.78          | leanmeister      | 2024-11-25 23:27:07 |
+| 61    | 🫙 jar             | 1.53          | derintu          | 2025-08-29 19:43:05 |
+| 62    | 🧦 socks           | 1.52          | ytp_dl           | 2026-09-01 15:25:44 |
+| 63    | 🌻 sunflower       | 1.39          | ytp_dl           | 2026-07-07 22:37:16 |
+| 64    | ☂️ umbrella         | 1.09          | pinksynthesis29  | 2026-01-24 22:59:13 |
+| 65    | 🕸️ spiderweb        | 1.04          | esvelles         | 2026-11-06 21:38:27 |
+| 66    | 🌿 seaweed         | 0.98          | respirate_       | 2024-09-02 19:38:53 |
 | 67    | 👟 sneaker         | 0.91          | respirate_       | 2024-09-08 17:15:35 |
 | 68    | 🐛 caterpillar     | 0.90          | derinturitierutz | 2026-07-14 19:21:09 |
 | 69    | ⛸️ iceskate         | 0.84          | derintu          | 2025-03-17 16:11:43 |
@@ -85,4 +85,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-15 09:25:34 UTC_
+_Last updated at 2026-12-13 09:57:44 UTC_
