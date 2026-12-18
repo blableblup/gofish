@@ -2,11 +2,11 @@
 
 | Rank  | Player                    | Trophies 🏆 | Silver Medals 🥈 | Bronze Medals 🥉 | Points       |
 |:------|:--------------------------|:------------|:-----------------|:-----------------|:-------------|
-| 1 🥇  | nndiana                   | 89          | 81               | 42               | 369.0        |
-| 2 🥈  | luneckie                  | 52 (+2)     | 16               | 21 (+1)          | 182.5 (+6.5) |
+| 1 🥇  | nndiana                   | 91 (+2)     | 82 (+1)          | 42               | 376.0 (+7.0) |
+| 2 🥈  | luneckie                  | 52          | 16               | 21               | 182.5        |
 | 3 🥉  | jayayseaohbee             | 34          | 24               | 13               | 132.5        |
 | 4     | bubinga                   | 28          | 21               | 17               | 113.5        |
-| 5     | sklortch                  | 16          | 13               | 3                | 62.5         |
+| 5     | sklortch                  | 17 (+1)     | 14 (+1)          | 3                | 66.5 (+4.0)  |
 | 6     | blu_inx                   | 9           | 12               | 11               | 44.5         |
 | 7     | mazzo_tv                  | 6           | 12               | 18               | 39.0         |
 | 8     | huuuuuuuuuuuuuuuuuuuuuurz | 8           | 10               | 9                | 38.5         |
@@ -53,15 +53,16 @@
 | 49    | harnas_pro                | 0           | 2                | 0                | 2.0          |
 | 49    | yopego                    | 0           | 2                | 0                | 2.0          |
 | 51    | crunch_sack               | 0           | 0                | 3                | 1.5          |
+| 52 🆕 | danser1g                  | 0           | 1                | 0                | 1.0          |
 | 52    | deatron                   | 0           | 1                | 0                | 1.0          |
 | 52    | feelsaceman               | 0           | 1                | 0                | 1.0          |
 | 52    | miagooper                 | 0           | 0                | 2                | 1.0          |
 | 52    | ranctious                 | 0           | 1                | 0                | 1.0          |
 | 52    | xd_2k                     | 0           | 1                | 0                | 1.0          |
-| 57    | ducksleazzy               | 0           | 0                | 1                | 0.5          |
-| 57    | eeziiii                   | 0           | 0                | 1                | 0.5          |
-| 57    | llikotesnecil             | 0           | 0                | 1                | 0.5          |
-| 57    | somefeimi                 | 0           | 0                | 1                | 0.5          |
-| 57    | starducc                  | 0           | 0                | 1                | 0.5          |
+| 58 ⬇  | ducksleazzy               | 0           | 0                | 1                | 0.5          |
+| 58 ⬇  | eeziiii                   | 0           | 0                | 1                | 0.5          |
+| 58 ⬇  | llikotesnecil             | 0           | 0                | 1                | 0.5          |
+| 58 ⬇  | somefeimi                 | 0           | 0                | 1                | 0.5          |
+| 58 ⬇  | starducc                  | 0           | 0                | 1                | 0.5          |
 
-_Last updated at 2026-12-09 18:42:03 UTC_
+_Last updated at 2026-12-18 11:10:53 UTC_

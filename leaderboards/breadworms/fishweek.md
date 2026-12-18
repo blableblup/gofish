@@ -44,8 +44,8 @@
 | 40    | ninjaross             | 44          |
 | 41    | ouacewi               | 43          |
 | 42    | houseofleaves         | 42          |
+| 43    | chudceo               | 40          |
 | 43    | ommcyrene             | 40          |
-| 43    | uumgi                 | 40          |
 | 45    | fvkdylan              | 39          |
 | 46    | idini                 | 36          |
 | 47    | elisworm              | 34          |
@@ -64,4 +64,4 @@
 
 _Only showing fishers who caught >= 20 fish_
 
-_Last updated at 2026-11-03 18:07:46 UTC_
+_Last updated at 2026-12-18 11:10:53 UTC_
