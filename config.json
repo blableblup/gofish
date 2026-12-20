@@ -1027,7 +1027,13 @@
 		},
 		"ommcyrene": {
 			"twitchid": "114067547",
-			"checkfdata": false,
+			"logs_instances": [
+				{
+					"url": "https://logs.ivr.fi",
+					"logs_added": "2026/12"
+				}
+			],
+			"checkfdata": true,
 			"board_enabled": false
 		},
 		"ovrhtcd": {
@@ -1271,7 +1277,7 @@
 			"checkfdata": true,
 			"board_enabled": false
 		},
-		"sukoxi": {
+		"theyvno": {
 			"twitchid": "504059939",
 			"logs_instances": [
 				{
