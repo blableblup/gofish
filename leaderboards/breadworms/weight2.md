@@ -6,7 +6,7 @@
 | 2 🥈  | dazedforevermore | 🦑 squid     | 307.60        | 2023-12-31 16:04:05 |
 | 3 🥉  | sicklymaidrobot  | 🦑 squid     | 306.97        | 2023-12-28 00:11:01 |
 | 4     | qu4ttromila      | 🐳 bluewhale | 303.81        | 2023-03-17 23:18:19 |
-| 5     | uumgi            | 🐳 bluewhale | 303.56        | 2025-02-09 04:29:50 |
+| 5     | chudceo          | 🐳 bluewhale | 303.56        | 2025-02-09 04:29:50 |
 | 6     | osnyatsky        | 🐳 bluewhale | 302.88        | 2023-11-18 02:05:57 |
 | 7     | derinturitierutz | 🐳 bluewhale | 301.87        | 2023-11-22 19:42:11 |
 | 8     | sicklymaidrobot  | 🐳 bluewhale | 301.02        | 2023-10-21 07:01:36 |
@@ -21,7 +21,7 @@
 | 17    | fishingalt       | 🐳 bluewhale | 297.27        | 2023-12-27 08:06:07 |
 | 18    | dazedforevermore | 🐳 bluewhale | 296.62        | 2024-01-19 06:02:32 |
 | 19    | islcfc*          | 🐳 bluewhale | 296.57        | 2023-02-25 05:52:30 |
-| 20    | wceol            | 🐳 bluewhale | 295.37        | 2025-10-04 18:09:08 |
+| 20    | esvelles2        | 🐳 bluewhale | 295.37        | 2025-10-04 18:09:08 |
 | 21    | leanmeister      | 🦑 squid     | 294.63        | 2024-12-24 09:47:20 |
 | 22    | destin357        | 🐳 bluewhale | 294.45        | 2025-06-07 07:36:41 |
 | 23    | osnyisdead       | 🐳 bluewhale | 293.63        | 2024-11-01 13:14:23 |
@@ -62,45 +62,45 @@
 | 58    | miiiiisho        | 🐳 bluewhale | 285.53        | 2025-03-05 11:50:22 |
 | 59    | dazedforevermore | 🐳 bluewhale | 284.98        | 2023-11-03 17:24:00 |
 | 60    | osnyisdead       | 🐳 bluewhale | 284.77        | 2026-05-05 19:18:31 |
-| 61 🆕 | larvaew          | 🦕 sauropod  | 284.51        | 2026-11-03 23:17:50 |
-| 62 ⬇  | uumgi            | 🐉 dragon    | 284.43        | 2024-12-10 21:13:14 |
-| 63 ⬇  | esvelles         | 🐉 dragon    | 284.34        | 2026-05-03 19:58:12 |
-| 64 ⬇  | leanmeister      | 🐉 dragon    | 284.27        | 2025-05-25 02:30:04 |
-| 65 ⬇  | puzzlow          | 🐉 dragon    | 284.24        | 2023-12-22 05:04:13 |
-| 66 ⬇  | derinturitierutz | 🦑 squid     | 283.49        | 2024-12-24 14:23:59 |
-| 67 ⬇  | dougiefresh_83   | 🐳 bluewhale | 283.40        | 2024-07-24 04:02:39 |
-| 68 ⬇  | dougiefresh_83   | 🐳 bluewhale | 283.22        | 2025-05-08 02:23:46 |
-| 69 ⬇  | puzzlow          | 🐳 bluewhale | 283.20        | 2024-04-06 00:46:32 |
-| 70 ⬇  | miiiiisho        | 🐉 dragon    | 283.17        | 2024-03-09 18:10:41 |
-| 71 ⬇  | leanmeister      | 🐳 bluewhale | 283.12        | 2025-03-30 17:16:59 |
-| 72 ⬇  | breadworms       | 🐳 bluewhale | 282.85        | 2023-09-26 01:07:47 |
-| 72 ⬇  | osnyisdead       | 🦈 shark     | 282.85        | 2025-12-25 11:15:39 |
-| 74 ⬇  | lluuucy          | 🐳 bluewhale | 282.59        | 2024-06-29 11:14:15 |
-| 75 ⬇  | jr_mime          | 🦑 squid     | 282.46        | 2023-12-25 15:56:15 |
-| 76 ⬇  | osnyisdead       | 🦑 squid     | 282.40        | 2025-02-28 14:45:01 |
-| 77 ⬇  | dazedforevermore | 🐉 dragon    | 282.18        | 2026-08-14 10:03:53 |
-| 78 ⬇  | nan4s3*          | 🐉 dragon    | 281.63        | 2023-02-15 13:14:09 |
-| 79 ⬇  | osnyatsky*       | 🐉 dragon    | 279.63        | 2023-08-07 09:16:07 |
-| 80 ⬇  | islcfc*          | 🐳 bluewhale | 279.56        | 2023-02-18 05:14:03 |
-| 81 ⬇  | miiiiisho        | 🐳 bluewhale | 279.47        | 2024-02-04 02:32:47 |
-| 82 ⬇  | lluuucy          | 🦕 sauropod  | 279.39        | 2025-06-29 15:31:02 |
-| 83 ⬇  | qu4ttromila      | 🐳 bluewhale | 279.01        | 2023-07-13 11:05:04 |
-| 84 ⬇  | sicklymaidrobot  | 🐳 bluewhale | 279.00        | 2023-03-09 09:41:01 |
-| 85 ⬇  | osnyisdead       | 🐳 bluewhale | 278.78        | 2026-03-26 12:34:39 |
-| 86 ⬇  | sussy_amonge     | 🐉 dragon    | 278.70        | 2023-08-19 07:18:50 |
-| 87 ⬇  | osnyisdead       | 🐉 dragon    | 278.61        | 2026-04-05 13:03:50 |
-| 88 ⬇  | osnyatsky*       | 🐉 dragon    | 278.46        | 2023-05-07 01:45:59 |
-| 89 ⬇  | fvkdylan         | 🫎 moose     | 278.16        | 2025-04-27 13:58:41 |
-| 90 ⬇  | ytp_dl           | 🐳 bluewhale | 278.01        | 2026-02-04 14:07:56 |
-| 91 ⬇  | leanmeister      | 🐳 bluewhale | 277.98        | 2025-07-04 14:37:39 |
-| 92 ⬇  | lluuucy          | 🐳 bluewhale | 277.87        | 2025-12-25 15:55:15 |
-| 93 ⬇  | miiiiisho        | 🐳 bluewhale | 277.73        | 2025-03-09 10:24:36 |
-| 94 🆕 | uumgi            | 🦕 sauropod  | 277.62        | 2026-11-03 03:26:53 |
-| 95 ⬇  | respirate_       | 🐳 bluewhale | 277.53        | 2024-09-01 04:28:56 |
-| 96 ⬇  | miiiiisho        | 🐳 bluewhale | 277.34        | 2026-09-18 19:57:43 |
-| 97 ⬇  | gawblemachine    | 🐳 bluewhale | 276.87        | 2025-05-03 09:09:09 |
-| 98 ⬇  | derintu          | 🦑 squid     | 276.65        | 2026-01-01 14:22:18 |
-| 99 ⬇  | dazedforevermore | 🦕 sauropod  | 276.61        | 2023-05-29 11:37:16 |
-| 100 ⬇ | dazedforevermore | 🐉 dragon    | 276.52        | 2024-09-21 20:01:56 |
+| 61    | larvaew          | 🦕 sauropod  | 284.51        | 2026-11-03 23:17:50 |
+| 62    | chudceo          | 🐉 dragon    | 284.43        | 2024-12-10 21:13:14 |
+| 63    | esvelles         | 🐉 dragon    | 284.34        | 2026-05-03 19:58:12 |
+| 64    | leanmeister      | 🐉 dragon    | 284.27        | 2025-05-25 02:30:04 |
+| 65    | puzzlow          | 🐉 dragon    | 284.24        | 2023-12-22 05:04:13 |
+| 66    | derinturitierutz | 🦑 squid     | 283.49        | 2024-12-24 14:23:59 |
+| 67    | dougiefresh_83   | 🐳 bluewhale | 283.40        | 2024-07-24 04:02:39 |
+| 68    | dougiefresh_83   | 🐳 bluewhale | 283.22        | 2025-05-08 02:23:46 |
+| 69    | puzzlow          | 🐳 bluewhale | 283.20        | 2024-04-06 00:46:32 |
+| 70    | miiiiisho        | 🐉 dragon    | 283.17        | 2024-03-09 18:10:41 |
+| 71    | leanmeister      | 🐳 bluewhale | 283.12        | 2025-03-30 17:16:59 |
+| 72    | breadworms       | 🐳 bluewhale | 282.85        | 2023-09-26 01:07:47 |
+| 72    | osnyisdead       | 🦈 shark     | 282.85        | 2025-12-25 11:15:39 |
+| 74    | lluuucy          | 🐳 bluewhale | 282.59        | 2024-06-29 11:14:15 |
+| 75    | jr_mime          | 🦑 squid     | 282.46        | 2023-12-25 15:56:15 |
+| 76    | osnyisdead       | 🦑 squid     | 282.40        | 2025-02-28 14:45:01 |
+| 77    | dazedforevermore | 🐉 dragon    | 282.18        | 2026-08-14 10:03:53 |
+| 78    | nan4s3*          | 🐉 dragon    | 281.63        | 2023-02-15 13:14:09 |
+| 79    | osnyatsky*       | 🐉 dragon    | 279.63        | 2023-08-07 09:16:07 |
+| 80    | islcfc*          | 🐳 bluewhale | 279.56        | 2023-02-18 05:14:03 |
+| 81    | miiiiisho        | 🐳 bluewhale | 279.47        | 2024-02-04 02:32:47 |
+| 82    | lluuucy          | 🦕 sauropod  | 279.39        | 2025-06-29 15:31:02 |
+| 83    | qu4ttromila      | 🐳 bluewhale | 279.01        | 2023-07-13 11:05:04 |
+| 84    | sicklymaidrobot  | 🐳 bluewhale | 279.00        | 2023-03-09 09:41:01 |
+| 85    | osnyisdead       | 🐳 bluewhale | 278.78        | 2026-03-26 12:34:39 |
+| 86    | sussy_amonge     | 🐉 dragon    | 278.70        | 2023-08-19 07:18:50 |
+| 87    | osnyisdead       | 🐉 dragon    | 278.61        | 2026-04-05 13:03:50 |
+| 88    | osnyatsky*       | 🐉 dragon    | 278.46        | 2023-05-07 01:45:59 |
+| 89    | fvkdylan         | 🫎 moose     | 278.16        | 2025-04-27 13:58:41 |
+| 90    | ytp_dl           | 🐳 bluewhale | 278.01        | 2026-02-04 14:07:56 |
+| 91    | leanmeister      | 🐳 bluewhale | 277.98        | 2025-07-04 14:37:39 |
+| 92    | lluuucy          | 🐳 bluewhale | 277.87        | 2025-12-25 15:55:15 |
+| 93    | miiiiisho        | 🐳 bluewhale | 277.73        | 2025-03-09 10:24:36 |
+| 94    | chudceo          | 🦕 sauropod  | 277.62        | 2026-11-03 03:26:53 |
+| 95    | respirate_       | 🐳 bluewhale | 277.53        | 2024-09-01 04:28:56 |
+| 96    | miiiiisho        | 🐳 bluewhale | 277.34        | 2026-09-18 19:57:43 |
+| 97    | gawblemachine    | 🐳 bluewhale | 276.87        | 2025-05-03 09:09:09 |
+| 98    | derintu          | 🦑 squid     | 276.65        | 2026-01-01 14:22:18 |
+| 99    | dazedforevermore | 🦕 sauropod  | 276.61        | 2023-05-29 11:37:16 |
+| 100   | dazedforevermore | 🐉 dragon    | 276.52        | 2024-09-21 20:01:56 |
 
-_Last updated at 2026-11-08 09:29:48 UTC_
+_Last updated at 2026-12-20 11:06:23 UTC_

@@ -35,8 +35,8 @@
 | 31    | 👒 hat             | 0.89          | milesdotcom        | 2024-09-13 22:05:28 |
 | 32    | 🦉 owl             | 0.85          | eelacy             | 2025-07-21 13:58:54 |
 | 33    | ☂️ umbrella         | 0.72          | hahppyy            | 2025-10-26 20:33:49 |
-| 34 ⬆  | 🦴 bone            | 0.68          | divra__            | 2026-07-26 19:06:01 |
-| 35 ⬇  | 🪿 goose           | 0.56 (-0.13)  | vaiastol           | 2026-12-12 00:30:30 |
+| 34    | 🦴 bone            | 0.68          | divra__            | 2026-07-26 19:06:01 |
+| 35    | 🪿 goose           | 0.56          | vaiastol           | 2026-12-12 00:30:30 |
 | 36    | 🩲 briefs          | 0.49          | hahppyy            | 2024-09-16 22:40:24 |
 | 37    | 🦂 scorpion        | 0.47          | proswift           | 2026-07-27 18:28:19 |
 | 38    | 🥀 wiltedflower    | 0.44          | hahppyy            | 2024-12-19 22:38:17 |
@@ -105,21 +105,21 @@
 | 94    | 🫙 jar             | 0.01          | divra__            | 2026-07-24 17:51:58 |
 | 94    | 🪻 lupine          | 0.01          | divra__            | 2026-07-21 03:22:49 |
 | 94    | 🎏 lure            | 0.01          | hahppyy            | 2024-11-20 09:09:11 |
-| 94    | 🐍 snake           | 0.01          | vaiastol           | 2025-07-13 17:43:09 |
 | 94    | 🕸️ spiderweb        | 0.01          | thespecialone22    | 2026-07-06 18:28:14 |
-| 106   | 🩰 balletshoes     | 0.00          | proswift           | 2026-05-10 13:53:06 |
-| 106   | 🪹 emptynest       | 0.00          | vaiastol           | 2025-07-02 18:53:36 |
-| 106   | 🐟 fish            | 0.00          | vaiastol           | 2025-08-28 15:38:36 |
-| 106   | 🪰 fly             | 0.00          | divra__            | 2026-07-21 21:46:27 |
-| 106   | 🐸 frog            | 0.00          | vaiastol           | 2026-05-12 15:52:42 |
-| 106   | 🧤 gloves          | 0.00          | vaiastol           | 2025-02-28 22:53:41 |
-| 106   | 🪝 hook            | 0.00          | hahppyy            | 2025-10-01 14:33:27 |
-| 106   | 🍁 leaf            | 0.00          | garout             | 2025-10-13 19:50:38 |
-| 106   | 🌿 seaweed         | 0.00          | proswift           | 2026-03-28 13:16:48 |
-| 106   | 🐚 shell           | 0.00          | ryakarr            | 2025-12-18 18:40:03 |
-| 106   | 🦐 shrimp          | 0.00          | zfk770             | 2026-10-02 12:30:20 |
-| 106   | 🧦 socks           | 0.00          | lisa_bin           | 2026-07-01 14:58:42 |
+| 105 ⬆ | 🩰 balletshoes     | 0.00          | proswift           | 2026-05-10 13:53:06 |
+| 105 ⬆ | 🪹 emptynest       | 0.00          | vaiastol           | 2025-07-02 18:53:36 |
+| 105 ⬆ | 🐟 fish            | 0.00          | vaiastol           | 2025-08-28 15:38:36 |
+| 105 ⬆ | 🪰 fly             | 0.00          | divra__            | 2026-07-21 21:46:27 |
+| 105 ⬆ | 🐸 frog            | 0.00          | vaiastol           | 2026-05-12 15:52:42 |
+| 105 ⬆ | 🧤 gloves          | 0.00          | vaiastol           | 2025-02-28 22:53:41 |
+| 105 ⬆ | 🪝 hook            | 0.00          | hahppyy            | 2025-10-01 14:33:27 |
+| 105 ⬆ | 🍁 leaf            | 0.00          | garout             | 2025-10-13 19:50:38 |
+| 105 ⬆ | 🌿 seaweed         | 0.00          | proswift           | 2026-03-28 13:16:48 |
+| 105 ⬆ | 🐚 shell           | 0.00          | ryakarr            | 2025-12-18 18:40:03 |
+| 105 ⬆ | 🦐 shrimp          | 0.00          | zfk770             | 2026-10-02 12:30:20 |
+| 105 ⬇ | 🐍 snake           | 0.00 (-0.01)  | vaiastol           | 2026-12-16 21:39:27 |
+| 105 ⬆ | 🧦 socks           | 0.00          | lisa_bin           | 2026-07-01 14:58:42 |
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-12-13 10:00:38 UTC_
+_Last updated at 2026-12-20 11:03:43 UTC_

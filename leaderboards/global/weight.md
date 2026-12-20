@@ -14,7 +14,7 @@
 | 10    | qu4ttromila               | 🐳 bluewhale  | 303.81        | 2023-03-17 23:18:19 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png)           |
 | 11    | vagdy                     | 🐳 bluewhale  | 303.68        | 2026-01-09 18:48:49 | ![buhl00n](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/buhl00n.png)                 |
 | 12    | disappointingtrash        | 🐳 bluewhale  | 303.67        | 2026-02-12 06:24:53 | ![psp1g](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/psp1g.png)                     |
-| 13    | uumgi                     | 🐳 bluewhale  | 303.56        | 2025-02-09 04:29:50 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png)           |
+| 13    | chudceo                   | 🐳 bluewhale  | 303.56        | 2025-02-09 04:29:50 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png)           |
 | 14    | huuuuuuuuuuuuuuuuuuuuuurz | 🐳 bluewhale  | 303.51        | 2024-01-05 01:43:59 | ![psp1g](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/psp1g.png)                     |
 | 15    | ranctious                 | 🐳 bluewhale  | 303.43        | 2026-01-28 22:32:30 | ![wuh6](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/wuh6.png)                       |
 | 16    | jayayseaohbee             | 🐳 bluewhale  | 303.07        | 2026-08-19 23:07:40 | ![psp1g](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/psp1g.png)                     |
@@ -33,7 +33,7 @@
 | 29    | islcfc*                   | 🐳 bluewhale  | 296.57        | 2023-02-25 05:52:30 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png)           |
 | 30    | bubinga                   | 🐳 bluewhale  | 295.52        | 2025-04-23 00:43:50 | ![wuh6](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/wuh6.png)                       |
 | 31    | benciee                   | 🐳 bluewhale  | 295.43        | 2024-09-07 13:08:06 | ![psp1g](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/psp1g.png)                     |
-| 32    | wceol                     | 🐳 bluewhale  | 295.37        | 2025-10-04 18:09:08 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png)           |
+| 32    | esvelles2                 | 🐳 bluewhale  | 295.37        | 2025-10-04 18:09:08 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png)           |
 | 33    | leanmeister               | 🦑 squid      | 294.63        | 2024-12-24 09:47:20 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png)           |
 | 34    | respirate_                | 🐳 bluewhale  | 294.49        | 2025-12-02 04:57:18 | ![aquaismissing](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/aquaismissing.png)     |
 | 35    | mangos4u                  | 🐻‍❄️ polarbear | 294.19        | 2025-03-25 15:07:02 | ![omie](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/omie.png)                       |
@@ -105,4 +105,4 @@
 
 _Only showing fish weighing >= 270 lbs_
 
-_Last updated at 2026-12-13 10:01:18 UTC_
+_Last updated at 2026-12-20 11:04:09 UTC_

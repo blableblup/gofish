@@ -2,14 +2,14 @@
 
 | Rank  | Player                | Total Weight in lbs |
 |:------|:----------------------|:--------------------|
-| 1 🥇  | vaiastol              | 60188.83 (+324.12)  |
+| 1 🥇  | vaiastol              | 60604.41 (+415.58)  |
 | 2 🥈  | hahppyy               | 36131.39            |
 | 3 🥉  | eelacy                | 16302.36            |
 | 4     | proswift              | 13587.41            |
 | 5     | divra__               | 12549.83            |
 | 6     | garout                | 12474.94            |
-| 7     | ichezero              | 11210.20            |
-| 8     | zfk770                | 11139.81 (+451.76)  |
+| 7 ⬆   | zfk770                | 11455.50 (+315.69)  |
+| 8 ⬇   | ichezero              | 11210.20            |
 | 9     | nicestnarwhal         | 9929.13             |
 | 10    | leastsussyimposter    | 9791.51             |
 | 11    | leanmeister           | 9660.42             |
@@ -24,7 +24,7 @@
 | 20    | tiaguitos97           | 2319.20             |
 | 21    | notsatan13            | 2087.92             |
 | 22    | brontiiide            | 1966.17             |
-| 23    | gstaman911            | 1745.63 (+0.33)     |
+| 23    | gstaman911            | 1745.63             |
 | 24    | crustymilk            | 1587.56             |
 | 25    | bubinga               | 1215.75             |
 | 26    | ayobl7                | 1068.24             |
@@ -39,7 +39,7 @@
 | 35    | esmeohmy              | 445.30              |
 | 36    | houseofleaves*        | 439.90              |
 | 37    | creepycode*           | 434.45              |
-| 38    | jorpiter              | 357.72              |
+| 38    | jorpiter              | 381.82 (+24.10)     |
 | 39    | ermnest               | 352.56              |
 | 40    | v6r_                  | 325.01              |
 | 41    | j4song                | 321.68              |
@@ -54,4 +54,4 @@
 
 _Only showing fishers with a total weight of >= 200 lbs_
 
-_Last updated at 2026-12-13 09:57:08 UTC_
+_Last updated at 2026-12-20 11:02:04 UTC_

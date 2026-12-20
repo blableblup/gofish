@@ -6,7 +6,7 @@
 | 2 🥈  | miyabwah            | 6448.28             |
 | 3 🥉  | pompadourdelinquent | 4585.09             |
 | 4     | jakthejanitor       | 3489.85             |
-| 5     | goopy777            | 3301.21             |
+| 5     | goopy777            | 3314.25 (+13.04)    |
 | 6     | teeto               | 2302.28             |
 | 7     | poioce              | 2120.57             |
 | 8     | hello0d             | 2112.97             |
@@ -27,4 +27,4 @@
 
 _Only showing fishers with a total weight of >= 200 lbs_
 
-_Last updated at 2026-12-13 09:57:08 UTC_
+_Last updated at 2026-12-20 11:02:04 UTC_

@@ -13,11 +13,11 @@
 | 9     | dazedforevermore | 28          |
 | 10    | elisworm         | 25          |
 | 11    | kishma9          | 23          |
-| 12    | uumgi            | 15 (+1)     |
-| 13 ⬇  | larvaew          | 14          |
+| 12    | chudceo          | 15          |
+| 13    | larvaew          | 14          |
 | 14    | fvkdylan         | 13          |
 | 15    | esvelles         | 11          |
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-12-13 09:57:03 UTC_
+_Last updated at 2026-12-20 11:04:10 UTC_

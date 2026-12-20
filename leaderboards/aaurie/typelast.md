@@ -2,24 +2,24 @@
 
 | Rank | Fish               | Weight in lbs | Player            | Date in UTC         |
 |:-----|:-------------------|:--------------|:------------------|:--------------------|
-| 78   | 🎏 lure            | 1.43          | amatuhs           | 2026-12-12 07:41:10 |
-| 77   | 🦠 plankton        | 3.80          | ellie_is_random   | 2026-12-12 07:24:48 |
-| 76   | 🪝 hook            | 0.12          | amatuhs           | 2026-12-12 02:24:27 |
-| 75   | 🐍 snake           | 200.21        | amatuhs           | 2026-12-11 02:17:15 |
-| 74   | 🐚 shell           | 3.98          | rustnroll         | 2026-12-08 03:47:32 |
-| 73   | 🐢 turtle          | 30.08         | amatuhs           | 2026-12-08 03:24:48 |
-| 72   | 🦞 lobster         | 60.93         | anyonebutfejjy    | 2026-12-08 02:23:33 |
-| 71   | 🦪 oyster          | 31.75         | guy_farting420    | 2026-12-07 02:33:21 |
-| 70   | 🐌 snail           | 3.83          | anyonebutfejjy    | 2026-12-05 05:28:12 |
-| 69   | 🐟 fish            | 4.38          | amatuhs           | 2026-12-05 04:24:17 |
-| 68   | 🐊 crocodile       | 40.96         | guy_farting420    | 2026-12-05 02:28:58 |
-| 67   | 🦐 shrimp          | 23.25         | tongxxing         | 2026-12-04 05:21:33 |
-| 66   | 🐙 octopus         | 31.54         | amatuhs           | 2026-12-04 02:46:03 |
-| 65   | 🪱 worm            | 2.07          | tongxxing         | 2026-12-04 02:45:45 |
-| 64   | 🥫 cannedfood      | 0.18          | anyonebutfejjy    | 2026-12-01 03:26:16 |
-| 63   | 🦭 seal            | 46.51         | amatuhs           | 2026-12-01 02:03:26 |
-| 62   | 🪳 cockroach       | 22.03         | amatuhs           | 2026-11-30 03:35:00 |
-| 61   | 🦀 crab            | 0.87          | boogie_310        | 2026-11-27 05:15:07 |
+| 78   | 🪝 hook            | 3.48          | tbeanstv          | 2026-12-19 03:52:15 |
+| 77   | 🦀 crab            | 0.10          | tbeanstv          | 2026-12-19 03:04:43 |
+| 76   | 🐟 fish            | 9.42          | itsgraciie        | 2026-12-18 04:09:14 |
+| 75   | 🦪 oyster          | 37.13         | amatuhs           | 2026-12-14 04:41:38 |
+| 74   | 🎏 lure            | 1.43          | amatuhs           | 2026-12-12 07:41:10 |
+| 73   | 🦠 plankton        | 3.80          | ellie_is_random   | 2026-12-12 07:24:48 |
+| 72   | 🐍 snake           | 200.21        | amatuhs           | 2026-12-11 02:17:15 |
+| 71   | 🐚 shell           | 3.98          | rustnroll         | 2026-12-08 03:47:32 |
+| 70   | 🐢 turtle          | 30.08         | amatuhs           | 2026-12-08 03:24:48 |
+| 69   | 🦞 lobster         | 60.93         | anyonebutfejjy    | 2026-12-08 02:23:33 |
+| 68   | 🐌 snail           | 3.83          | anyonebutfejjy    | 2026-12-05 05:28:12 |
+| 67   | 🐊 crocodile       | 40.96         | guy_farting420    | 2026-12-05 02:28:58 |
+| 66   | 🦐 shrimp          | 23.25         | tongxxing         | 2026-12-04 05:21:33 |
+| 65   | 🐙 octopus         | 31.54         | amatuhs           | 2026-12-04 02:46:03 |
+| 64   | 🪱 worm            | 2.07          | tongxxing         | 2026-12-04 02:45:45 |
+| 63   | 🥫 cannedfood      | 0.18          | anyonebutfejjy    | 2026-12-01 03:26:16 |
+| 62   | 🦭 seal            | 46.51         | amatuhs           | 2026-12-01 02:03:26 |
+| 61   | 🪳 cockroach       | 22.03         | amatuhs           | 2026-11-30 03:35:00 |
 | 60   | 🧊 icecube         | 9.20          | amatuhs           | 2026-11-24 05:24:36 |
 | 59   | 🦕 sauropod        | 103.20        | amatuhs           | 2026-11-24 02:25:05 |
 | 58   | 🦑 squid           | 12.63         | anyonebutfejjy    | 2026-11-21 02:34:01 |
@@ -81,4 +81,4 @@
 | 2    | 🎱 8ball           | 2.22          | mademooselle      | 2025-04-01 04:29:50 |
 | 1    | 🧵 wireline        | 0.04          | nalls             | 2025-03-22 04:41:42 |
 
-_Last updated at 2026-12-13 09:57:04 UTC_
+_Last updated at 2026-12-20 11:04:13 UTC_

@@ -55,12 +55,12 @@
 | 48    | 🪼 jellyfish       | 0.05          | jem_mp3                   | 2024-05-12 20:51:45 |
 | 48    | 🍥 sanddollar      | 0.05          | poons_u                   | 2026-08-11 16:46:13 |
 | 48    | 🧣 scarf           | 0.05          | caprisen_                 | 2024-01-22 10:29:39 |
-| 48    | 🧸 teddybear       | 0.05          | huuuuuuuuuuuuuuuuuuuuuurz | 2024-11-15 07:52:38 |
 | 48    | 🪱 worm            | 0.05          | luneckie                  | 2026-08-12 16:02:45 |
-| 56    | 🐡 blowfish        | 0.04          | buzztv*                   | 2023-09-03 00:43:12 |
-| 56    | 🦋 butterfly       | 0.04          | boyykisser                | 2026-07-25 16:59:30 |
-| 56    | 🪳 cockroach       | 0.04          | milchfunky                | 2023-10-09 13:54:42 |
-| 56    | 🐬 dolphin         | 0.04          | r1cz4rd                   | 2025-08-25 20:26:53 |
+| 55 ⬆  | 🐡 blowfish        | 0.04          | buzztv*                   | 2023-09-03 00:43:12 |
+| 55 ⬆  | 🦋 butterfly       | 0.04          | boyykisser                | 2026-07-25 16:59:30 |
+| 55 ⬆  | 🪳 cockroach       | 0.04          | milchfunky                | 2023-10-09 13:54:42 |
+| 55 ⬆  | 🐬 dolphin         | 0.04          | r1cz4rd                   | 2025-08-25 20:26:53 |
+| 55 ⬇  | 🧸 teddybear       | 0.04 (-0.01)  | sidit1g                   | 2026-12-16 14:19:13 |
 | 60    | 🐝 bee             | 0.03          | boyykisser                | 2026-07-20 17:20:01 |
 | 60    | 🌾 grass           | 0.03          | nndiana                   | 2026-03-05 01:08:02 |
 | 60    | ⛸️ iceskate         | 0.03          | satic____                 | 2024-01-15 09:25:16 |
@@ -126,4 +126,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-29 11:06:27 UTC_
+_Last updated at 2026-12-20 11:02:25 UTC_

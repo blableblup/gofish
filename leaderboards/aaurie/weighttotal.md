@@ -2,15 +2,15 @@
 
 | Rank  | Player            | Total Weight in lbs |
 |:------|:------------------|:--------------------|
-| 1 🥇  | amatuhs           | 6544.98 (+235.66)   |
+| 1 🥇  | amatuhs           | 6582.11 (+37.13)    |
 | 2 🥈  | jeffbethyname69   | 5635.69             |
 | 3 🥉  | dolp_fin          | 3830.56             |
 | 4     | boogie_310        | 2369.30             |
 | 5     | gofishgamer       | 1843.60             |
 | 6     | allspice_boatrace | 1692.63             |
-| 7     | abelito75         | 1525.37 (+1.36)     |
-| 8 ⬆   | guy_farting420    | 1281.21 (+62.76)    |
-| 9 ⬇   | rustnroll         | 1235.89 (+3.98)     |
+| 7     | abelito75         | 1525.37             |
+| 8     | guy_farting420    | 1281.21             |
+| 9     | rustnroll         | 1235.89             |
 | 10    | aaurie            | 1203.83             |
 | 11    | victorvondoom313  | 1122.71             |
 | 12    | curiouscorvidae   | 763.40              |
@@ -22,9 +22,9 @@
 | 18    | one_guy_123       | 446.76              |
 | 19    | dwaynepounder     | 438.31              |
 | 20    | slimdoggiedog     | 438.27              |
-| 21 ⬆  | anyonebutfejjy    | 415.72 (+60.93)     |
-| 22 ⬇  | eldiabloskillet   | 379.29              |
-| 23 ⬇  | brody5020         | 369.60              |
+| 21    | anyonebutfejjy    | 416.68 (+0.96)      |
+| 22    | eldiabloskillet   | 379.29              |
+| 23    | brody5020         | 369.60              |
 | 24    | mademooselle      | 313.87              |
 | 25    | meanmestar        | 308.22              |
 | 26    | ratlover2244      | 282.57              |
@@ -35,4 +35,4 @@
 
 _Only showing fishers with a total weight of >= 200 lbs_
 
-_Last updated at 2026-12-13 09:57:08 UTC_
+_Last updated at 2026-12-20 11:02:04 UTC_

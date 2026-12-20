@@ -6,7 +6,7 @@
 | 2 🥈  | dazedforevermore          | 🦑 squid     | 307.60        | 2023-12-31 16:04:05 |
 | 3 🥉  | sicklymaidrobot           | 🦑 squid     | 306.97        | 2023-12-28 00:11:01 |
 | 4     | qu4ttromila               | 🐳 bluewhale | 303.81        | 2023-03-17 23:18:19 |
-| 5     | uumgi                     | 🐳 bluewhale | 303.56        | 2025-02-09 04:29:50 |
+| 5     | chudceo                   | 🐳 bluewhale | 303.56        | 2025-02-09 04:29:50 |
 | 6     | osnyatsky                 | 🐳 bluewhale | 302.88        | 2023-11-18 02:05:57 |
 | 7     | derinturitierutz          | 🐳 bluewhale | 301.87        | 2023-11-22 19:42:11 |
 | 8     | fishingalt                | 🦕 sauropod  | 300.31        | 2025-10-31 08:38:14 |
@@ -15,7 +15,7 @@
 | 11    | esvelles                  | 🐳 bluewhale | 297.77        | 2026-09-27 18:05:52 |
 | 12    | kishma9                   | 🐳 bluewhale | 297.37        | 2023-06-01 11:12:39 |
 | 13    | islcfc*                   | 🐳 bluewhale | 296.57        | 2023-02-25 05:52:30 |
-| 14    | wceol                     | 🐳 bluewhale | 295.37        | 2025-10-04 18:09:08 |
+| 14    | esvelles2                 | 🐳 bluewhale | 295.37        | 2025-10-04 18:09:08 |
 | 15    | leanmeister               | 🦑 squid     | 294.63        | 2024-12-24 09:47:20 |
 | 16    | dougiefresh_83            | 🐳 bluewhale | 293.11        | 2026-08-13 04:51:34 |
 | 17    | puzzlow                   | 🐳 bluewhale | 292.04        | 2023-12-08 05:04:14 |
@@ -64,15 +64,15 @@
 | 60    | konsminator               | 🐍 snake     | 229.00        | 2024-11-05 14:28:25 |
 | 61    | mochi_uygqzidbjizjkbehuiw | 🐳 bluewhale | 222.73        | 2024-01-07 13:54:46 |
 | 62    | hansworthelias            | 🦕 sauropod  | 221.23        | 2024-10-18 08:54:02 |
-| 63 🆕 | gimmeschmoneys            | 🐳 bluewhale | 221.04        | 2026-11-12 18:03:40 |
-| 64 ⬇  | death_nd_decay            | 🐳 bluewhale | 219.76        | 2024-02-24 12:26:34 |
-| 65 ⬇  | mitgliederversammlung     | 🦕 sauropod  | 219.52        | 2024-11-08 15:07:01 |
-| 66 ⬇  | lazuli672*                | 🦈 shark     | 215.97        | 2023-07-09 23:11:02 |
-| 67 ⬇  | realtechnine              | 🦕 sauropod  | 214.11        | 2023-02-14 20:12:23 |
-| 68 ⬇  | divra__                   | 🐳 bluewhale | 213.23        | 2024-04-16 16:17:28 |
-| 69 ⬇  | basedredactedgang*        | 🐉 dragon    | 207.18        | 2023-06-05 03:16:42 |
-| 70 ⬇  | veggesh                   | 🦈 shark     | 206.22        | 2024-02-25 22:40:19 |
+| 63    | gimmeschmoneys            | 🐳 bluewhale | 221.04        | 2026-11-12 18:03:40 |
+| 64    | death_nd_decay            | 🐳 bluewhale | 219.76        | 2024-02-24 12:26:34 |
+| 65    | mitgliederversammlung     | 🦕 sauropod  | 219.52        | 2024-11-08 15:07:01 |
+| 66    | lazuli672*                | 🦈 shark     | 215.97        | 2023-07-09 23:11:02 |
+| 67    | realtechnine              | 🦕 sauropod  | 214.11        | 2023-02-14 20:12:23 |
+| 68    | divra__                   | 🐳 bluewhale | 213.23        | 2024-04-16 16:17:28 |
+| 69    | basedredactedgang*        | 🐉 dragon    | 207.18        | 2023-06-05 03:16:42 |
+| 70    | veggesh                   | 🦈 shark     | 206.22        | 2024-02-25 22:40:19 |
 
 _Only showing fish weighing >= 200 lbs_
 
-_Last updated at 2026-11-15 09:25:58 UTC_
+_Last updated at 2026-12-20 11:04:09 UTC_

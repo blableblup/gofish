@@ -44,23 +44,23 @@
 | 39    | 🧸 teddybear       | 0.13          | ranctious                 | 2026-11-25 21:59:15 |
 | 41    | 🦫 beaver          | 0.12          | iflya320                  | 2024-12-27 20:44:27 |
 | 42    | 🕶️ darksunglasses   | 0.11          | bubinga                   | 2025-07-15 16:35:28 |
-| 42    | 🦠 plankton        | 0.11          | theevirus                 | 2026-01-20 19:56:44 |
 | 42    | 🧽 sponge          | 0.11          | ranctious                 | 2026-05-20 10:47:53 |
 | 42    | 🐠 tropicalfish    | 0.11          | theevirus                 | 2025-04-09 12:45:59 |
-| 46    | 🪳 cockroach       | 0.09          | nndiana                   | 2026-11-05 16:51:34 |
-| 46    | 🐦‍⬛ robin         | 0.09          | theevirus                 | 2026-04-09 14:39:45 |
-| 48    | 🐙 octopus         | 0.08          | caprisen_                 | 2025-09-16 11:51:37 |
-| 48    | 👡 sandal          | 0.08          | theevirus                 | 2025-04-17 15:11:02 |
-| 48    | 🍥 sanddollar      | 0.08          | iflya320                  | 2025-08-25 15:38:48 |
-| 48    | 👟 sneaker         | 0.08          | bubinga                   | 2026-04-24 13:13:05 |
-| 52 ⬆  | 🐞 ladybug         | 0.07          | iflya320                  | 2026-08-05 09:56:40 |
-| 52 ⬆  | 🪺 nestwitheggs    | 0.07          | lobuhtomy                 | 2026-10-08 11:12:50 |
-| 52 ⬆  | 🪨 rock            | 0.07          | nndiana                   | 2025-11-02 19:49:10 |
-| 52 ⬆  | ☂️ umbrella         | 0.07          | bluberry                  | 2025-04-29 14:20:33 |
-| 56 ⬆  | 🐊 crocodile       | 0.06          | xyqra                     | 2026-05-03 09:10:32 |
-| 56 ⬆  | 🍄 oceanplant      | 0.06          | huuuuuuuuuuuuuuuuuuuuuurz | 2026-01-29 11:12:29 |
-| 56 ⬆  | 🧣 scarf           | 0.06          | bubinga                   | 2024-12-29 00:47:04 |
-| 59 ⬇  | 👒 hat             | 0.05 (-0.03)  | feelsaceman               | 2026-12-06 18:21:36 |
+| 45 ⬆  | 🪳 cockroach       | 0.09          | nndiana                   | 2026-11-05 16:51:34 |
+| 45 ⬆  | 🐦‍⬛ robin         | 0.09          | theevirus                 | 2026-04-09 14:39:45 |
+| 47 ⬆  | 🐙 octopus         | 0.08          | caprisen_                 | 2025-09-16 11:51:37 |
+| 47 ⬆  | 👡 sandal          | 0.08          | theevirus                 | 2025-04-17 15:11:02 |
+| 47 ⬆  | 🍥 sanddollar      | 0.08          | iflya320                  | 2025-08-25 15:38:48 |
+| 47 ⬆  | 👟 sneaker         | 0.08          | bubinga                   | 2026-04-24 13:13:05 |
+| 51 ⬆  | 🐞 ladybug         | 0.07          | iflya320                  | 2026-08-05 09:56:40 |
+| 51 ⬆  | 🪺 nestwitheggs    | 0.07          | lobuhtomy                 | 2026-10-08 11:12:50 |
+| 51 ⬆  | 🪨 rock            | 0.07          | nndiana                   | 2025-11-02 19:49:10 |
+| 51 ⬆  | ☂️ umbrella         | 0.07          | bluberry                  | 2025-04-29 14:20:33 |
+| 55 ⬆  | 🐊 crocodile       | 0.06          | xyqra                     | 2026-05-03 09:10:32 |
+| 55 ⬆  | 🍄 oceanplant      | 0.06          | huuuuuuuuuuuuuuuuuuuuuurz | 2026-01-29 11:12:29 |
+| 55 ⬆  | 🧣 scarf           | 0.06          | bubinga                   | 2024-12-29 00:47:04 |
+| 58 ⬆  | 👒 hat             | 0.05          | feelsaceman               | 2026-12-06 18:21:36 |
+| 58 ⬇  | 🦠 plankton        | 0.05 (-0.06)  | ranctious                 | 2026-12-18 20:42:15 |
 | 60    | 🩰 balletshoes     | 0.04          | wowitsdub                 | 2026-07-20 16:53:47 |
 | 60    | 🪶 feather         | 0.04          | bubinga                   | 2024-12-15 20:15:50 |
 | 60    | 🪁 kite            | 0.04          | eeziiii                   | 2025-06-29 14:46:14 |
@@ -128,4 +128,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-12-13 09:59:39 UTC_
+_Last updated at 2026-12-20 11:03:59 UTC_

@@ -2,7 +2,7 @@
 
 | Rank  | Player         | Fish caught |
 |:------|:---------------|:------------|
-| 1 🥇  | buhl00n        | 942 (+8)    |
+| 1 🥇  | buhl00n        | 949 (+7)    |
 | 2 🥈  | gimmeschmoneys | 330         |
 | 3 🥉  | vagdy          | 153         |
 | 4     | glorp_fishing  | 111         |
@@ -10,4 +10,4 @@
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-12-13 09:57:03 UTC_
+_Last updated at 2026-12-20 11:04:10 UTC_

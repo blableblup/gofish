@@ -6,7 +6,7 @@
 | 2 🥈  | miyabwah            | 46        |
 | 3 🥉  | jakthejanitor       | 43        |
 | 3 🥉  | pompadourdelinquent | 43        |
-| 5     | goopy777            | 41 (+1)   |
+| 5     | goopy777            | 42 (+1)   |
 | 6     | hello0d             | 39        |
 | 7     | poioce              | 38        |
 | 8     | teeto               | 31        |
@@ -29,4 +29,4 @@ _This does not include fish seen through gifting to another player during the wi
 
 _Only showing fishers who have seen >= 10 fish_
 
-_Last updated at 2026-06-28 08:41:03 UTC_
+_Last updated at 2026-12-20 11:02:06 UTC_

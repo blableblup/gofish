@@ -4,22 +4,22 @@
 |:------|:--------------------------|:----------|
 | 1 🥇  | eeziiii                   | 116       |
 | 2 🥈  | theevirus                 | 115       |
-| 3 🥉  | lobuhtomy                 | 113 (+1)  |
-| 4 ⬇   | iflya320                  | 112       |
+| 3 🥉  | lobuhtomy                 | 114 (+1)  |
+| 4     | iflya320                  | 112       |
 | 5     | bubinga                   | 111       |
 | 6     | ranctious                 | 106       |
 | 7     | nndiana*                  | 103       |
 | 8     | wowitsdub                 | 101       |
 | 9     | huuuuuuuuuuuuuuuuuuuuuurz | 96        |
 | 10    | gorillapark               | 90        |
+| 11 ⬆  | feelsaceman               | 82 (+1)   |
 | 11    | veny2lbs                  | 82        |
-| 12    | feelsaceman               | 81 (+1)   |
 | 13    | rancbot                   | 70        |
 | 14    | caprisen_*                | 63        |
 | 14    | riririririririririririkko | 63        |
 | 16    | mazzo_tv                  | 62        |
 | 17    | bcarw                     | 60        |
-| 18    | supibot                   | 59        |
+| 17 ⬆  | supibot                   | 60 (+1)   |
 | 19    | commanda_u                | 58        |
 | 20    | ocrw                      | 55        |
 | 21    | bluberry                  | 54        |
@@ -62,4 +62,4 @@ _This does not include fish seen through gifting to another player during the wi
 
 _Only showing fishers who have seen >= 20 fish_
 
-_Last updated at 2026-12-13 09:57:07 UTC_
+_Last updated at 2026-12-20 11:02:06 UTC_

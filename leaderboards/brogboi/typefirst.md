@@ -2,6 +2,7 @@
 
 | Rank | Fish               | Weight in lbs | Player               | Date in UTC         |
 |:-----|:-------------------|:--------------|:---------------------|:--------------------|
+| 62   | ☂️ umbrella         | 2.78          | mokamp6500           | 2026-12-13 16:08:08 |
 | 61   | 🧊 icecube         | 9.93          | francosbestie        | 2026-12-05 18:58:55 |
 | 60   | 🧸 teddybear       | 11.81         | dark336bunny         | 2026-11-24 18:14:17 |
 | 59   | 🥫 cannedfood      | 1.52          | dark336bunny         | 2026-11-14 17:47:17 |
@@ -64,4 +65,4 @@
 | 2    | 🐢 turtle          | 42.95         | brogboi              | 2026-06-06 19:48:35 |
 | 1    | 💀 skull           | 3.85          | brogboi              | 2026-06-05 17:07:40 |
 
-_Last updated at 2026-12-06 11:51:46 UTC_
+_Last updated at 2026-12-20 11:04:11 UTC_

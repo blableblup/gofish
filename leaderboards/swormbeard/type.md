@@ -36,13 +36,13 @@
 | 32    | 🪼 jellyfish       | 11.13         | ytp_dl           | 2026-05-19 23:33:53 |
 | 33    | 🪺 nestwitheggs    | 10.58         | dazedforevermore | 2024-10-14 19:42:06 |
 | 34    | 💀 skull           | 9.63          | derintu          | 2026-10-25 17:59:35 |
-| 35 ⬆  | 🧊 icecube         | 8.72 (+2.56)  | uumgi            | 2026-12-09 18:58:43 |
-| 36 ⬇  | 🦎 lizard          | 7.92          | derintu          | 2025-10-17 18:26:30 |
-| 37 ⬇  | 🐌 snail           | 7.79          | respirate_       | 2024-08-24 06:22:05 |
-| 38 ⬇  | 🪹 emptynest       | 6.80          | lluuucy          | 2024-11-07 15:57:21 |
-| 39 ⬇  | 🦴 bone            | 6.60          | kishma9          | 2026-07-21 02:33:34 |
-| 40 ⬇  | 🩲 briefs          | 6.30          | dazedforevermore | 2024-08-02 22:34:26 |
-| 41    | 🧴 sunscreenbottle | 5.96          | wceol            | 2026-08-04 20:12:06 |
+| 35    | 🧊 icecube         | 8.72          | chudceo          | 2026-12-09 18:58:43 |
+| 36    | 🦎 lizard          | 7.92          | derintu          | 2025-10-17 18:26:30 |
+| 37    | 🐌 snail           | 7.79          | respirate_       | 2024-08-24 06:22:05 |
+| 38    | 🪹 emptynest       | 6.80          | lluuucy          | 2024-11-07 15:57:21 |
+| 39    | 🦴 bone            | 6.60          | kishma9          | 2026-07-21 02:33:34 |
+| 40    | 🩲 briefs          | 6.30          | dazedforevermore | 2024-08-02 22:34:26 |
+| 41    | 🧴 sunscreenbottle | 5.96          | esvelles2        | 2026-08-04 20:12:06 |
 | 42    | ☘️ clover           | 5.85          | derintu          | 2025-10-14 18:12:22 |
 | 43    | 📱 iphone          | 5.21          | fvkdylan         | 2025-03-18 23:17:58 |
 | 44    | 🪀 bobber          | 4.99          | kishma9          | 2025-03-15 00:18:52 |
@@ -85,4 +85,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-12-13 09:57:44 UTC_
+_Last updated at 2026-12-20 11:05:59 UTC_

@@ -5,8 +5,8 @@
 | 1 🥇  | rainedparade        | 366         |
 | 2 🥈  | miyabwah            | 286         |
 | 3 🥉  | jakthejanitor       | 190         |
-| 4     | goopy777            | 152         |
-| 5     | pompadourdelinquent | 145 (+1)    |
+| 4     | goopy777            | 153 (+1)    |
+| 5     | pompadourdelinquent | 145         |
 | 6     | poioce              | 132         |
 | 7     | cptblack_           | 91          |
 | 8     | teeto               | 90          |
@@ -29,4 +29,4 @@
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-10-04 08:04:05 UTC_
+_Last updated at 2026-12-20 11:04:10 UTC_

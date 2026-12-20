@@ -2,7 +2,7 @@
 
 | Rank | Fish               | Weight in lbs | Player           | Date in UTC         |
 |:-----|:-------------------|:--------------|:-----------------|:--------------------|
-| 82   | 🧊 icecube         | 8.72          | uumgi            | 2026-12-09 18:58:43 |
+| 82   | 🧊 icecube         | 8.72          | chudceo          | 2026-12-09 18:58:43 |
 | 81   | 🐍 snake           | 1.53          | derinturitierutz | 2026-11-10 16:00:45 |
 | 80   | 📱 iphone          | 1.01          | derinturitierutz | 2026-11-09 21:29:36 |
 | 79   | 🍁 leaf            | 1.46          | derinturitierutz | 2026-11-09 20:00:28 |
@@ -22,22 +22,22 @@
 | 65   | 🪝 hook            | 0.99          | derintu          | 2026-10-25 22:01:59 |
 | 64   | 🌿 seaweed         | 0.67          | derintu          | 2026-10-25 18:50:33 |
 | 63   | 💀 skull           | 9.63          | derintu          | 2026-10-25 17:59:35 |
-| 62   | 🌰 acorn           | 1.89          | uumgi            | 2026-09-17 22:00:00 |
+| 62   | 🌰 acorn           | 1.89          | chudceo          | 2026-09-17 22:00:00 |
 | 61   | 🦎 lizard          | 1.35          | esvelles         | 2026-09-15 20:25:30 |
 | 60   | 🍬 candy           | 0.00          | fishingalt       | 2026-09-15 18:37:35 |
 | 59   | 🧵 wireline        | 0.19          | derinturitierutz | 2026-09-14 08:51:28 |
 | 58   | 🎱 8ball           | 0.22          | derintu          | 2026-09-14 08:49:29 |
 | 57   | 🧽 sponge          | 12.76         | ytp_dl           | 2026-09-10 16:06:53 |
 | 56   | 🧦 socks           | 1.52          | ytp_dl           | 2026-09-01 15:25:44 |
-| 55   | 🐡 blowfish        | 9.89          | wceol            | 2026-08-29 21:11:47 |
+| 55   | 🐡 blowfish        | 9.89          | esvelles2        | 2026-08-29 21:11:47 |
 | 54   | 🐊 crocodile       | 83.77         | ytp_dl           | 2026-08-28 16:06:52 |
 | 53   | 🐚 shell           | 1.01          | ytp_dl           | 2026-08-26 18:24:09 |
 | 52   | 🎏 lure            | 1.93          | ytp_dl           | 2026-08-19 21:06:21 |
 | 51   | 🐸 frog            | 1.37          | ytp_dl           | 2026-08-19 16:24:33 |
 | 50   | 🐬 dolphin         | 39.99         | ytp_dl           | 2026-08-07 16:21:41 |
 | 49   | 🫙 jar             | 0.49          | ytp_dl           | 2026-08-05 16:06:33 |
-| 48   | 🧴 sunscreenbottle | 5.96          | wceol            | 2026-08-04 20:12:06 |
-| 47   | 🪳 cockroach       | 16.74         | wceol            | 2026-07-30 20:13:37 |
+| 48   | 🧴 sunscreenbottle | 5.96          | esvelles2        | 2026-08-04 20:12:06 |
+| 47   | 🪳 cockroach       | 16.74         | esvelles2        | 2026-07-30 20:13:37 |
 | 46   | 🦐 shrimp          | 4.11          | fvkdylan         | 2026-07-21 03:19:52 |
 | 45   | 🦴 bone            | 6.60          | kishma9          | 2026-07-21 02:33:34 |
 | 44   | 🐜 ant             | 0.49          | derinturitierutz | 2026-07-19 20:56:05 |
@@ -61,7 +61,7 @@
 | 26   | 🦈 shark           | 11.96         | ytp_dl           | 2026-03-18 19:21:09 |
 | 25   | 🦦 otter           | 18.91         | pinksynthesis29  | 2026-02-20 20:14:49 |
 | 24   | 🦭 seal            | 27.64         | pinksynthesis29  | 2026-02-13 17:21:23 |
-| 23   | 🥫 cannedfood      | 1.60          | uumgi            | 2026-01-27 01:12:45 |
+| 23   | 🥫 cannedfood      | 1.60          | chudceo          | 2026-01-27 01:12:45 |
 | 22   | ☂️ umbrella         | 1.09          | pinksynthesis29  | 2026-01-24 22:59:13 |
 | 21   | 🐳 bluewhale       | 212.18        | derintu          | 2025-12-25 21:49:45 |
 | 20   | 🔔 bell            | 0.00          | gawblemachine    | 2025-12-13 13:14:15 |
@@ -85,4 +85,4 @@
 | 2    | 🩴 thongsandal     | 0.65          | dazedforevermore | 2024-08-03 15:29:46 |
 | 1    | 🕶️ darksunglasses   | 11.39         | respirate_       | 2024-07-29 07:01:49 |
 
-_Last updated at 2026-12-13 09:57:04 UTC_
+_Last updated at 2026-12-20 11:04:13 UTC_

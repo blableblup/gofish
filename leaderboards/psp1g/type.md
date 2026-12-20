@@ -75,7 +75,7 @@
 | 71    | ☘️ clover           | 6.00          | rottarded                 | 2026-10-10 08:28:21 |
 | 71    | 🧵 wireline        | 6.00          | ocrw                      | 2024-06-20 15:30:46 |
 | 73    | 🐚 shell           | 5.92          | mazzo_tv                  | 2025-05-25 17:38:47 |
-| 74    | 🥫 cannedfood      | 5.54          | blu_inx                   | 2026-01-03 09:24:11 |
+| 74    | 🥫 cannedfood      | 5.65 (+0.11)  | maplegif                  | 2026-12-16 21:47:53 |
 | 75    | 🕸️ spiderweb        | 5.03          | sidit1g                   | 2026-11-09 19:44:58 |
 | 76    | 🎏 lure            | 5.00          | flovrek                   | 2025-05-31 14:12:56 |
 | 77    | 🪝 hook            | 4.99          | thedraingangceo*          | 2023-08-24 20:19:25 |
@@ -126,4 +126,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-29 11:08:33 UTC_
+_Last updated at 2026-12-20 11:05:30 UTC_

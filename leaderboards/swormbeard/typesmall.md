@@ -5,7 +5,7 @@
 | 1 🥇  | 🫎 moose           | 238.43        | derintu          | 2025-03-23 20:14:40 |
 | 2 🥈  | 🐉 dragon          | 207.10        | ytp_dl           | 2026-03-19 22:39:49 |
 | 3 🥉  | 🐳 bluewhale       | 203.07        | derintu          | 2025-12-25 18:25:30 |
-| 4     | 🦕 sauropod        | 88.39         | uumgi            | 2026-09-09 00:43:33 |
+| 4     | 🦕 sauropod        | 88.39         | chudceo          | 2026-09-09 00:43:33 |
 | 5     | 🐙 octopus         | 20.42         | pinksynthesis29  | 2026-02-20 18:13:22 |
 | 6     | 🦭 seal            | 16.96         | leanmeister      | 2024-11-28 20:27:17 |
 | 7     | 🦈 shark           | 11.96         | ytp_dl           | 2026-03-18 19:21:09 |
@@ -14,24 +14,24 @@
 | 10    | 🕶️ darksunglasses   | 11.39         | respirate_       | 2024-07-29 07:01:49 |
 | 11    | 🪼 jellyfish       | 11.13         | ytp_dl           | 2026-05-19 23:33:53 |
 | 12    | 🦇 bat             | 10.96         | gawblemachine    | 2025-09-19 19:35:47 |
-| 13    | 🐡 blowfish        | 9.89          | wceol            | 2026-08-29 21:11:47 |
-| 14 ⬆  | 🧊 icecube         | 6.16          | lluuucy          | 2026-02-20 19:46:45 |
-| 15 ⬆  | 🧴 sunscreenbottle | 5.96          | wceol            | 2026-08-04 20:12:06 |
-| 16 ⬆  | 🦑 squid           | 5.88          | derintu          | 2025-03-18 20:06:31 |
-| 17 ⬆  | 🩲 briefs          | 5.43          | dazedforevermore | 2024-08-03 17:16:23 |
-| 18 ⬆  | 🐋 whale           | 4.91          | gawblemachine    | 2024-08-07 18:36:53 |
-| 19 ⬆  | 🦆 duck            | 3.99          | uumgi            | 2024-10-07 02:07:17 |
-| 20 ⬆  | 🪀 bobber          | 3.83          | kishma9          | 2025-03-15 01:09:13 |
-| 21 ⬆  | 🐠 tropicalfish    | 3.54          | respirate_       | 2024-08-24 21:55:40 |
-| 22 ⬆  | 🪨 rock            | 3.39          | esvelles         | 2026-11-07 21:20:47 |
-| 23 ⬆  | 🐊 crocodile       | 3.11          | pinksynthesis29  | 2026-01-27 19:54:54 |
-| 24 ⬆  | 🦞 lobster         | 2.82          | respirate_       | 2024-08-31 23:03:24 |
-| 25 ⬆  | 🦫 beaver          | 2.50          | lluuucy          | 2024-10-17 18:00:12 |
-| 26 ⬆  | 🧽 sponge          | 2.43          | dazedforevermore | 2024-08-04 18:57:12 |
-| 27 ⬆  | 🍎 apple           | 2.35          | derinturitierutz | 2025-10-30 18:11:25 |
-| 28 ⬆  | 🍄‍🟫 mushroom      | 2.18          | derintu          | 2025-03-15 20:43:28 |
-| 29 ⬆  | 🪳 cockroach       | 2.15          | sicklymaidrobot  | 2024-08-02 21:50:26 |
-| 30 ⬇  | 🦪 oyster          | 2.13 (-5.36)  | derintu          | 2026-11-09 18:29:49 |
+| 13    | 🐡 blowfish        | 9.89          | esvelles2        | 2026-08-29 21:11:47 |
+| 14    | 🧊 icecube         | 6.16          | lluuucy          | 2026-02-20 19:46:45 |
+| 15    | 🧴 sunscreenbottle | 5.96          | esvelles2        | 2026-08-04 20:12:06 |
+| 16    | 🦑 squid           | 5.88          | derintu          | 2025-03-18 20:06:31 |
+| 17    | 🩲 briefs          | 5.43          | dazedforevermore | 2024-08-03 17:16:23 |
+| 18    | 🐋 whale           | 4.91          | gawblemachine    | 2024-08-07 18:36:53 |
+| 19    | 🦆 duck            | 3.99          | chudceo          | 2024-10-07 02:07:17 |
+| 20    | 🪀 bobber          | 3.83          | kishma9          | 2025-03-15 01:09:13 |
+| 21    | 🐠 tropicalfish    | 3.54          | respirate_       | 2024-08-24 21:55:40 |
+| 22    | 🪨 rock            | 3.39          | esvelles         | 2026-11-07 21:20:47 |
+| 23    | 🐊 crocodile       | 3.11          | pinksynthesis29  | 2026-01-27 19:54:54 |
+| 24    | 🦞 lobster         | 2.82          | respirate_       | 2024-08-31 23:03:24 |
+| 25    | 🦫 beaver          | 2.50          | lluuucy          | 2024-10-17 18:00:12 |
+| 26    | 🧽 sponge          | 2.43          | dazedforevermore | 2024-08-04 18:57:12 |
+| 27    | 🍎 apple           | 2.35          | derinturitierutz | 2025-10-30 18:11:25 |
+| 28    | 🍄‍🟫 mushroom      | 2.18          | derintu          | 2025-03-15 20:43:28 |
+| 29    | 🪳 cockroach       | 2.15          | sicklymaidrobot  | 2024-08-02 21:50:26 |
+| 30    | 🦪 oyster          | 2.13          | derintu          | 2026-11-09 18:29:49 |
 | 31    | 🎃 pumpkin         | 2.06          | derintu          | 2026-11-07 21:44:39 |
 | 32    | 🌻 sunflower       | 1.39          | ytp_dl           | 2026-07-07 22:37:16 |
 | 33    | ☂️ umbrella         | 1.09          | pinksynthesis29  | 2026-01-24 22:59:13 |
@@ -80,9 +80,9 @@
 | 75    | ☘️ clover           | 0.01          | leanmeister      | 2024-11-15 22:59:26 |
 | 75    | 🌿 seaweed         | 0.01          | derintu          | 2026-03-25 20:58:44 |
 | 75    | 🐚 shell           | 0.01          | respirate_       | 2024-09-02 20:16:01 |
-| 75    | 🕸️ spiderweb        | 0.01          | uumgi            | 2026-07-20 21:55:08 |
+| 75    | 🕸️ spiderweb        | 0.01          | chudceo          | 2026-07-20 21:55:08 |
 | 75    | 🌷 tulip           | 0.01          | derinturitierutz | 2025-03-16 16:56:15 |
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-15 09:27:16 UTC_
+_Last updated at 2026-12-20 11:02:53 UTC_

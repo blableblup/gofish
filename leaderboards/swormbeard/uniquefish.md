@@ -12,12 +12,12 @@
 | 8     | dazedforevermore | 18        |
 | 9     | elisworm         | 17        |
 | 10    | kishma9          | 15        |
+| 11    | chudceo          | 14        |
 | 11    | ninjaross*       | 14        |
-| 11 ⬆  | uumgi            | 14 (+1)   |
 | 13    | larvaew          | 11        |
 
 _This does not include fish seen through gifting to another player during the winter events!_
 
 _Only showing fishers who have seen >= 10 fish_
 
-_Last updated at 2026-12-13 09:57:07 UTC_
+_Last updated at 2026-12-20 11:02:05 UTC_

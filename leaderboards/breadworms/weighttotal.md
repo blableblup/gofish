@@ -2,38 +2,38 @@
 
 | Rank  | Player                  | Total Weight in lbs |
 |:------|:------------------------|:--------------------|
-| 1 🥇  | osnyisdead              | 103299.82 (+118.16) |
+| 1 🥇  | osnyisdead              | 103716.54 (+416.72) |
 | 2 🥈  | lluuucy                 | 101004.27           |
 | 3 🥉  | osnyatsky*              | 91106.82            |
 | 4     | puzzlow                 | 78733.57            |
 | 5     | sicklymaidrobot         | 76674.96            |
-| 6     | qu4ttromila             | 70318.17            |
+| 6     | qu4ttromila             | 70350.50 (+32.33)   |
 | 7     | leanmeister             | 67767.20            |
-| 8     | miiiiisho               | 67292.62 (+59.00)   |
+| 8     | miiiiisho               | 67601.76 (+309.14)  |
 | 9     | destin357               | 63895.32            |
 | 10    | dazedforevermore        | 60207.82            |
 | 11    | derinturitierutz        | 58831.58            |
 | 12    | kishma9                 | 55139.33            |
 | 13    | sussy_amonge            | 52098.34            |
-| 14    | esvelles                | 47747.51 (+433.72)  |
+| 14    | esvelles                | 48370.69 (+623.18)  |
 | 15    | booty_bread             | 42993.60            |
-| 16    | derintu                 | 36896.22 (+18.97)   |
+| 16    | derintu                 | 36896.22            |
 | 17    | fishingalt              | 32206.45            |
 | 18    | ninjaross*              | 32171.42            |
-| 19    | dougiefresh_83*         | 31218.93 (+288.52)  |
+| 19    | dougiefresh_83*         | 31314.08 (+95.15)   |
 | 20    | ytp_dl*                 | 30636.76            |
-| 21    | uumgi                   | 27750.51 (+38.76)   |
+| 21    | chudceo                 | 27761.19 (+10.68)   |
 | 22    | larvaew                 | 25937.33            |
 | 23    | comiqq                  | 20900.39            |
 | 24    | paras220                | 20261.98            |
 | 25    | ryebreadward            | 19103.99            |
 | 26    | crazytown_bananapants   | 18176.45            |
-| 27    | breadworms              | 17257.72 (+88.39)   |
-| 28    | gstaman911              | 17101.15 (+22.92)   |
+| 27    | breadworms              | 17295.50 (+37.78)   |
+| 28    | gstaman911              | 17101.15            |
 | 29    | bussinongnocap          | 16404.64            |
 | 30    | respirate_              | 14595.42            |
 | 31    | julialuxel              | 14122.69            |
-| 32    | wceol                   | 13880.32 (+0.38)    |
+| 32    | esvelles2               | 13961.48 (+81.16)   |
 | 33    | xth49*                  | 13595.84            |
 | 34    | trident1011             | 13141.95            |
 | 35    | xz_xz                   | 12457.40            |
@@ -41,7 +41,7 @@
 | 37    | michael_bay65           | 11754.04            |
 | 38    | idini                   | 11044.84            |
 | 39    | mitgliederversammlung   | 9718.17             |
-| 40    | orldofwarcraft          | 9597.94 (+15.08)    |
+| 40    | orldofwarcraft          | 9597.94             |
 | 41    | lazuli672*              | 8789.78             |
 | 42    | osnyatsky*              | 7723.42             |
 | 43    | doublehelicalstructure* | 7292.83             |
@@ -80,4 +80,4 @@
 
 _Only showing fishers with a total weight of >= 1800 lbs_
 
-_Last updated at 2026-12-13 09:57:08 UTC_
+_Last updated at 2026-12-20 11:02:04 UTC_

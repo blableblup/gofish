@@ -6,7 +6,7 @@
 | 2 🥈  | 🐳 bluewhale       | 303.81        | qu4ttromila           | 2023-03-17 23:18:19 |
 | 3 🥉  | 🦕 sauropod        | 300.31        | fishingalt            | 2025-10-31 08:38:14 |
 | 4     | 🦈 shark           | 288.27        | miiiiisho             | 2024-02-01 22:00:13 |
-| 5     | 🐉 dragon          | 284.43        | uumgi                 | 2024-12-10 21:13:14 |
+| 5     | 🐉 dragon          | 284.43        | chudceo               | 2024-12-10 21:13:14 |
 | 6     | 🫎 moose           | 278.16        | fvkdylan              | 2025-04-27 13:58:41 |
 | 7     | 🐻‍❄️ polarbear      | 272.28        | larvaew               | 2025-01-02 19:01:21 |
 | 8     | 🐍 snake           | 271.95        | miiiiisho             | 2024-01-09 01:20:50 |
@@ -43,7 +43,7 @@
 | 39    | 🥒 seacucumber     | 31.92         | destin357             | 2025-06-09 10:41:23 |
 | 40    | 🧽 sponge          | 29.73         | dazedforevermore      | 2023-08-24 08:42:37 |
 | 41    | 🧊 icecube         | 29.34         | dougiefresh_83        | 2024-12-31 21:24:39 |
-| 42    | 🐠 tropicalfish    | 28.79         | uumgi                 | 2025-03-28 16:25:42 |
+| 42    | 🐠 tropicalfish    | 28.79         | chudceo               | 2025-03-28 16:25:42 |
 | 43    | 🪳 cockroach       | 26.79         | fishingalt            | 2025-03-02 15:50:28 |
 | 44    | 🎃 pumpkin         | 23.53         | larvaew               | 2025-11-04 09:29:12 |
 | 45    | 🦠 plankton        | 22.00         | osnyatsky             | 2024-01-03 09:00:25 |
@@ -78,8 +78,8 @@
 | 74    | 🍬 candy           | 5.97          | fishingalt            | 2025-11-04 09:33:33 |
 | 75    | 🧵 wireline        | 5.95          | ninjaross             | 2025-03-15 11:04:57 |
 | 76    | ☘️ clover           | 5.93          | ytp_dl                | 2026-09-19 12:30:22 |
-| 77    | 🐚 shell           | 5.92          | uumgi                 | 2025-04-01 04:02:00 |
-| 78    | 🦉 owl             | 5.90          | uumgi                 | 2024-10-20 16:28:24 |
+| 77    | 🐚 shell           | 5.92          | chudceo               | 2025-04-01 04:02:00 |
+| 78    | 🦉 owl             | 5.90          | chudceo               | 2024-10-20 16:28:24 |
 | 79    | 🎏 lure            | 5.76          | fishingalt            | 2024-01-13 13:04:30 |
 | 80    | 🕸️ spiderweb        | 5.23          | derinturitierutz      | 2026-11-06 13:23:25 |
 | 81    | 🪝 hook            | 4.98          | sussy_amonge          | 2022-12-15 17:37:01 |
@@ -93,7 +93,7 @@
 | 88    | ☂️ umbrella         | 2.99          | vaiastol              | 2024-07-14 15:25:04 |
 | 90    | 🍃 deadleaves      | 2.98          | ytp_dl                | 2025-11-05 19:05:46 |
 | 91    | 👡 sandal          | 2.97          | fishingalt            | 2025-03-16 15:45:17 |
-| 91    | 🥀 wiltedflower    | 2.97          | uumgi                 | 2024-12-19 20:15:08 |
+| 91    | 🥀 wiltedflower    | 2.97          | chudceo               | 2024-12-19 20:15:08 |
 | 93    | 🌹 rose            | 2.96          | osnyatsky             | 2024-03-28 12:12:36 |
 | 93    | 🥪 sandwich        | 2.96          | qu4ttromila           | 2023-05-29 08:10:17 |
 | 95    | 🍎 apple           | 2.92          | orldofwarcraft        | 2025-11-04 23:27:16 |
@@ -129,4 +129,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-29 11:09:24 UTC_
+_Last updated at 2026-12-20 11:06:14 UTC_

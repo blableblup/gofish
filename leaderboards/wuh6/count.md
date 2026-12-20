@@ -2,20 +2,20 @@
 
 | Rank  | Player                    | Fish caught |
 |:------|:--------------------------|:------------|
-| 1 🥇  | ranctious                 | 5667 (+65)  |
+| 1 🥇  | ranctious                 | 5736 (+69)  |
 | 2 🥈  | iflya320                  | 5263        |
-| 3 🥉  | bubinga                   | 4641 (+9)   |
-| 4     | theevirus                 | 4421 (+25)  |
-| 5     | eeziiii                   | 4401 (+8)   |
-| 6     | lobuhtomy                 | 3378 (+45)  |
-| 7     | wowitsdub                 | 2798 (+5)   |
+| 3 🥉  | bubinga                   | 4652 (+11)  |
+| 4     | theevirus                 | 4438 (+17)  |
+| 5     | eeziiii                   | 4401        |
+| 6     | lobuhtomy                 | 3415 (+37)  |
+| 7     | wowitsdub                 | 2807 (+9)   |
 | 8     | huuuuuuuuuuuuuuuuuuuuuurz | 2772        |
-| 9     | nndiana*                  | 2042 (+2)   |
-| 10    | gorillapark               | 1572 (+1)   |
+| 9     | nndiana*                  | 2045 (+3)   |
+| 10    | gorillapark               | 1572        |
 | 11    | veny2lbs                  | 954         |
-| 12    | rancbot                   | 920 (+1)    |
+| 12    | rancbot                   | 920         |
 | 13    | creepycode*               | 873         |
-| 14    | feelsaceman               | 599 (+5)    |
+| 14    | feelsaceman               | 606 (+7)    |
 | 15    | mazzo_tv                  | 567         |
 | 16    | caprisen_*                | 470         |
 | 17    | sandwichsundays*          | 400         |
@@ -26,9 +26,9 @@
 | 22    | ocrw                      | 296         |
 | 23    | bluberry                  | 267         |
 | 24    | flovrek                   | 257         |
-| 25    | supibot                   | 230         |
+| 25    | supibot                   | 231 (+1)    |
 | 26    | ewpert1                   | 215         |
-| 27    | flvx_flux*                | 205 (+1)    |
+| 27    | flvx_flux*                | 205         |
 | 28    | poons_u                   | 151         |
 | 29    | ceriise__                 | 150         |
 | 30    | thetaxmen                 | 148         |
@@ -79,4 +79,4 @@
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-12-13 09:57:03 UTC_
+_Last updated at 2026-12-20 11:04:10 UTC_

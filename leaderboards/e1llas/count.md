@@ -8,7 +8,7 @@
 | 4     | gofishgamer    | 43          |
 | 5     | elisworm       | 42          |
 | 6     | respirate_     | 36          |
-| 7     | besceny        | 32 (+1)     |
+| 7     | besceny        | 33 (+1)     |
 | 8     | jboy42o        | 30          |
 | 9     | xopowosidim667 | 21          |
 | 10    | mersufy        | 18          |
@@ -16,4 +16,4 @@
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-09-27 09:49:59 UTC_
+_Last updated at 2026-12-20 11:04:10 UTC_

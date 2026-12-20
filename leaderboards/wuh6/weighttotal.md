@@ -2,34 +2,34 @@
 
 | Rank  | Player                    | Total Weight in lbs  |
 |:------|:--------------------------|:---------------------|
-| 1 🥇  | ranctious                 | 102934.41 (+1312.69) |
-| 2 🥈  | bubinga                   | 88022.55 (+206.88)   |
-| 3 🥉  | eeziiii                   | 77272.61 (+121.23)   |
+| 1 🥇  | ranctious                 | 104528.04 (+1593.63) |
+| 2 🥈  | bubinga                   | 88343.09 (+320.54)   |
+| 3 🥉  | eeziiii                   | 77272.61             |
 | 4     | iflya320                  | 77022.28             |
-| 5     | theevirus                 | 75169.57 (+608.31)   |
+| 5     | theevirus                 | 75472.76 (+303.19)   |
 | 6     | huuuuuuuuuuuuuuuuuuuuuurz | 57546.30             |
-| 7     | lobuhtomy                 | 49570.89 (+607.94)   |
-| 8     | wowitsdub                 | 49139.64 (+190.95)   |
-| 9     | nndiana*                  | 37501.07 (+40.29)    |
-| 10    | gorillapark               | 30050.92 (+0.11)     |
+| 7     | lobuhtomy                 | 50235.63 (+664.74)   |
+| 8     | wowitsdub                 | 49426.57 (+286.93)   |
+| 9     | nndiana*                  | 37605.57 (+104.50)   |
+| 10    | gorillapark               | 30050.92             |
 | 11    | veny2lbs                  | 21146.70             |
-| 12    | rancbot                   | 13106.80 (+1.20)     |
+| 12    | rancbot                   | 13106.80             |
 | 13    | mazzo_tv                  | 12132.50             |
 | 14    | sandwichsundays*          | 8993.77              |
 | 15    | creepycode*               | 8479.19              |
 | 16    | caprisen_*                | 8467.92              |
-| 17    | feelsaceman               | 8266.28 (+128.57)    |
+| 17    | feelsaceman               | 8391.58 (+125.30)    |
 | 18    | commanda_u                | 7064.26              |
 | 19    | riririririririririririkko | 6950.21              |
 | 20    | blu_inx                   | 6225.66              |
 | 21    | bluberry                  | 5990.61              |
 | 22    | bcarw                     | 4984.95              |
 | 23    | jr_mime                   | 4064.84              |
-| 24 ⬆  | flvx_flux*                | 3625.21 (+0.46)      |
-| 25 ⬇  | flovrek                   | 3625.19              |
+| 24    | flvx_flux*                | 3625.21              |
+| 25    | flovrek                   | 3625.19              |
 | 26    | ewpert1                   | 3441.45              |
-| 27    | ocrw                      | 3026.67              |
-| 28    | supibot                   | 3020.40              |
+| 27 ⬆  | supibot                   | 3030.52 (+10.12)     |
+| 28 ⬇  | ocrw                      | 3026.67              |
 | 29    | teddbearcs                | 2938.09              |
 | 30    | benciee                   | 2935.59              |
 | 31    | thetaxmen                 | 2208.30              |
@@ -75,4 +75,4 @@
 
 _Only showing fishers with a total weight of >= 200 lbs_
 
-_Last updated at 2026-12-13 09:57:08 UTC_
+_Last updated at 2026-12-20 11:02:04 UTC_

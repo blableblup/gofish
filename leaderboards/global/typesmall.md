@@ -35,12 +35,12 @@
 | 28    | 🥒 seacucumber     | 0.06          | gruble                    | 2023-10-19 13:14:09 | ![psp1g](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/psp1g.png)           |
 | 32    | 🧋 bobacup         | 0.05          | boyykisser                | 2026-08-03 16:36:29 | ![psp1g](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/psp1g.png)           |
 | 32    | 🍥 sanddollar      | 0.05          | poons_u                   | 2026-08-11 16:46:13 | ![psp1g](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/psp1g.png)           |
-| 32    | 🧸 teddybear       | 0.05          | huuuuuuuuuuuuuuuuuuuuuurz | 2024-11-15 07:52:38 | ![psp1g](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/psp1g.png)           |
-| 35    | 🧃 beveragebox     | 0.04          | larvaew                   | 2025-06-12 04:57:02 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png) |
-| 35    | 🪁 kite            | 0.04          | eeziiii                   | 2025-06-29 14:46:14 | ![wuh6](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/wuh6.png)             |
-| 35    | 🍄‍🟫 mushroom      | 0.04          | nndiana                   | 2025-12-27 01:39:15 | ![wuh6](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/wuh6.png)             |
-| 35    | 🧣 scarf           | 0.04          | acornpond                 | 2025-12-31 08:29:04 | ![ajspyman](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/ajspyman.png)     |
-| 35    | 🧽 sponge          | 0.04          | osnyisdead                | 2024-09-19 13:45:06 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png) |
+| 34 ⬆  | 🧃 beveragebox     | 0.04          | larvaew                   | 2025-06-12 04:57:02 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png) |
+| 34 ⬆  | 🪁 kite            | 0.04          | eeziiii                   | 2025-06-29 14:46:14 | ![wuh6](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/wuh6.png)             |
+| 34 ⬆  | 🍄‍🟫 mushroom      | 0.04          | nndiana                   | 2025-12-27 01:39:15 | ![wuh6](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/wuh6.png)             |
+| 34 ⬆  | 🧣 scarf           | 0.04          | acornpond                 | 2025-12-31 08:29:04 | ![ajspyman](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/ajspyman.png)     |
+| 34 ⬆  | 🧽 sponge          | 0.04          | osnyisdead                | 2024-09-19 13:45:06 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png) |
+| 34 ⬇  | 🧸 teddybear       | 0.04 (-0.01)  | sidit1g                   | 2026-12-16 14:19:13 | ![psp1g](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/psp1g.png)           |
 | 40    | 🍎 apple           | 0.03          | theevirus                 | 2025-11-02 20:47:18 | ![wuh6](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/wuh6.png)             |
 | 40    | 🐬 dolphin         | 0.03          | nndiana                   | 2025-01-08 13:59:09 | ![wuh6](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/wuh6.png)             |
 | 40    | 🐙 octopus         | 0.03          | qu4ttromila               | 2023-08-30 11:27:07 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png) |
@@ -104,7 +104,7 @@
 | 72    | 🍁 leaf            | 0.00          | caprisen_                 | 2024-10-29 14:04:53 | ![psp1g](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/psp1g.png)           |
 | 72    | 🦎 lizard          | 0.00          | bcarw                     | 2024-08-16 11:04:52 | ![psp1g](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/psp1g.png)           |
 | 72    | 🪵 log             | 0.00          | derinturitierutz          | 2023-10-13 22:37:34 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png) |
-| 72    | 🪻 lupine          | 0.00          | uumgi                     | 2026-07-21 09:45:27 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png) |
+| 72    | 🪻 lupine          | 0.00          | chudceo                   | 2026-07-21 09:45:27 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png) |
 | 72    | 🎏 lure            | 0.00          | kildofris*                | 2022-12-13 00:44:33 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png) |
 | 72    | 🦟 mosquito        | 0.00          | elisworm                  | 2025-08-27 20:02:13 | ![ajspyman](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/ajspyman.png)     |
 | 72    | 🪺 nestwitheggs    | 0.00          | derinturitierutz          | 2026-09-17 16:36:40 | ![breadworms](https://raw.githubusercontent.com/blableblup/gofish/main/images/players/breadworms.png) |
@@ -130,4 +130,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-29 11:07:58 UTC_
+_Last updated at 2026-12-20 11:03:34 UTC_

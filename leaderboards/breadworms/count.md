@@ -4,37 +4,37 @@
 |:------|:------------------------|:------------|
 | 1 🥇  | lluuucy                 | 5533        |
 | 2 🥈  | osnyatsky*              | 5070        |
-| 3 🥉  | osnyisdead              | 5037 (+11)  |
+| 3 🥉  | osnyisdead              | 5057 (+20)  |
 | 4     | sicklymaidrobot         | 3850        |
 | 5     | puzzlow                 | 3760        |
 | 6     | derinturitierutz        | 3432        |
-| 7     | qu4ttromila             | 3336        |
+| 7     | qu4ttromila             | 3340 (+4)   |
 | 8     | destin357               | 3331        |
-| 9     | miiiiisho               | 3288 (+3)   |
-| 10 ⬇  | leanmeister             | 3285        |
+| 9     | miiiiisho               | 3303 (+15)  |
+| 10    | leanmeister             | 3285        |
 | 11    | dazedforevermore        | 2958        |
 | 12    | kishma9                 | 2796        |
-| 13    | derintu                 | 2644 (+2)   |
-| 14    | esvelles                | 2251 (+13)  |
+| 13    | derintu                 | 2644        |
+| 14    | esvelles                | 2284 (+33)  |
 | 15    | sussy_amonge            | 2230        |
 | 16    | fishingalt              | 2201        |
 | 17    | booty_bread             | 2102        |
 | 18    | ytp_dl*                 | 1771        |
-| 19    | dougiefresh_83*         | 1728 (+8)   |
+| 19    | dougiefresh_83*         | 1732 (+4)   |
 | 20    | ninjaross*              | 1685        |
 | 21    | larvaew                 | 1650        |
-| 22    | uumgi                   | 1534 (+4)   |
-| 23    | gstaman911              | 1445 (+1)   |
+| 22    | chudceo                 | 1535 (+1)   |
+| 23    | gstaman911              | 1445        |
 | 24    | paras220                | 1070        |
 | 25    | comiqq                  | 1047        |
-| 26    | breadworms              | 987 (+6)    |
+| 26    | breadworms              | 990 (+3)    |
 | 27    | ouacewi                 | 967         |
 | 28    | ryebreadward            | 957         |
 | 29    | crazytown_bananapants   | 938         |
-| 30    | orldofwarcraft          | 827 (+1)    |
+| 30    | orldofwarcraft          | 827         |
 | 31    | respirate_              | 810         |
 | 32    | bussinongnocap          | 797         |
-| 33    | wceol                   | 669 (+1)    |
+| 33    | esvelles2               | 675 (+6)    |
 | 34    | michael_bay65           | 627         |
 | 35    | julialuxel              | 620         |
 | 36    | xth49*                  | 619         |
@@ -80,4 +80,4 @@
 
 _Only showing fishers who caught >= 100 fish_
 
-_Last updated at 2026-12-13 09:57:02 UTC_
+_Last updated at 2026-12-20 11:04:10 UTC_

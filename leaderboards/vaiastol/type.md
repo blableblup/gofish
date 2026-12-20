@@ -16,7 +16,7 @@
 | 12    | 🧜‍♀️ mermaid        | 138.32        | thespecialone22    | 2026-04-24 23:55:40 |
 | 13    | 🦭 seal            | 133.82        | vaiastol           | 2025-02-01 09:46:57 |
 | 14    | 🦪 oyster          | 125.98        | julialuxel         | 2024-12-28 19:05:43 |
-| 15    | 🧞‍♂️ genie          | 119.98        | wceol              | 2025-11-01 20:23:46 |
+| 15    | 🧞‍♂️ genie          | 119.98        | esvelles2          | 2025-11-01 20:23:46 |
 | 16    | 🧟 deadbody        | 119.06        | tiaguitos97        | 2025-10-06 18:05:35 |
 | 17    | 🐬 dolphin         | 109.90        | leanmeister        | 2025-06-02 19:28:09 |
 | 18    | 🪸 coral           | 107.61        | itsthara           | 2026-07-21 22:38:08 |
@@ -122,4 +122,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-10-18 09:26:41 UTC_
+_Last updated at 2026-12-20 11:04:36 UTC_
