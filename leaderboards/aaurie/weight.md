@@ -38,20 +38,21 @@
 | 34    | frostytangent          | 🐊 crocodile    | 77.06         | 2025-05-23 04:28:33 |
 | 35    | ojedi8                 | 🐙 octopus      | 74.77         | 2026-09-15 02:17:39 |
 | 36    | ratlover2244           | 🦕 sauropod     | 73.51         | 2025-03-11 05:49:46 |
-| 37    | blackberryking00       | 🐋 whale        | 69.25         | 2025-10-27 06:47:06 |
-| 38    | metalxml               | 🛒 shoppingcart | 68.75         | 2025-12-08 04:30:22 |
-| 39    | midwestbaddie574       | 🦑 squid        | 62.59         | 2025-08-15 03:23:42 |
-| 40    | themandog              | 🐬 dolphin      | 61.41         | 2026-03-09 04:41:11 |
-| 41    | a_purring_cat          | 🐋 whale        | 61.10         | 2026-04-17 04:26:41 |
-| 42    | jah_alexander          | 🪸 coral        | 60.80         | 2025-08-12 03:57:19 |
-| 43    | brody5020              | 🦑 squid        | 60.29         | 2025-04-08 05:20:51 |
-| 44    | slimdoggiedog          | 🐢 turtle       | 58.86         | 2025-03-17 03:26:26 |
-| 45    | zilarrezko             | 🐙 octopus      | 58.15         | 2026-06-26 00:45:53 |
-| 46    | kittymeowms            | 🦑 squid        | 56.22         | 2026-05-08 01:04:21 |
-| 47    | nobrockudvn            | 🦞 lobster      | 56.21         | 2025-08-02 03:46:23 |
-| 48    | tongxxing              | 🐢 turtle       | 50.58         | 2026-11-23 04:32:53 |
-| 49    | dirvish                | 🐊 crocodile    | 50.24         | 2025-03-22 03:31:44 |
+| 37 🆕 | gandalf_thesmall       | 🦭 seal         | 73.03         | 2026-12-26 01:10:53 |
+| 38 ⬇  | blackberryking00       | 🐋 whale        | 69.25         | 2025-10-27 06:47:06 |
+| 39 ⬇  | metalxml               | 🛒 shoppingcart | 68.75         | 2025-12-08 04:30:22 |
+| 40 ⬇  | midwestbaddie574       | 🦑 squid        | 62.59         | 2025-08-15 03:23:42 |
+| 41 ⬇  | themandog              | 🐬 dolphin      | 61.41         | 2026-03-09 04:41:11 |
+| 42 ⬇  | a_purring_cat          | 🐋 whale        | 61.10         | 2026-04-17 04:26:41 |
+| 43 ⬇  | jah_alexander          | 🪸 coral        | 60.80         | 2025-08-12 03:57:19 |
+| 44 ⬇  | brody5020              | 🦑 squid        | 60.29         | 2025-04-08 05:20:51 |
+| 45 ⬇  | slimdoggiedog          | 🐢 turtle       | 58.86         | 2025-03-17 03:26:26 |
+| 46 ⬇  | zilarrezko             | 🐙 octopus      | 58.15         | 2026-06-26 00:45:53 |
+| 47 ⬇  | kittymeowms            | 🦑 squid        | 56.22         | 2026-05-08 01:04:21 |
+| 48 ⬇  | nobrockudvn            | 🦞 lobster      | 56.21         | 2025-08-02 03:46:23 |
+| 49 ⬇  | tongxxing              | 🐢 turtle       | 50.58         | 2026-11-23 04:32:53 |
+| 50 ⬇  | dirvish                | 🐊 crocodile    | 50.24         | 2025-03-22 03:31:44 |
 
 _Only showing fish weighing >= 50 lbs_
 
-_Last updated at 2026-12-13 10:01:17 UTC_
+_Last updated at 2026-12-27 10:20:02 UTC_

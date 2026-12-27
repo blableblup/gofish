@@ -1277,33 +1277,6 @@
 			"checkfdata": true,
 			"board_enabled": false
 		},
-		"theyvno": {
-			"twitchid": "504059939",
-			"logs_instances": [
-				{
-					"url": "https://logs.spanix.team",
-					"logs_added": "2024/8"
-				},
-				{
-					"url": "https://logs.ivr.fi",
-					"logs_added": "2024/8"
-				},
-				{
-					"url": "https://logs.potat.app",
-					"logs_added": "2024/8"
-				},
-				{
-					"url": "https://logs.cyex.app",
-					"logs_added": "2025/6"
-				},
-				{
-					"url": "https://logs.twitchmetrics.xyz",
-					"logs_added": "no logs added found"
-				}
-			],
-			"checkfdata": true,
-			"board_enabled": false
-		},
 		"svdylan": {
 			"twitchid": "1214675336",
 			"logs_instances": [
@@ -1362,6 +1335,33 @@
 			"unique_limit": 10,
 			"checkfdata": true,
 			"board_enabled": true
+		},
+		"theyvno": {
+			"twitchid": "504059939",
+			"logs_instances": [
+				{
+					"url": "https://logs.spanix.team",
+					"logs_added": "2024/8"
+				},
+				{
+					"url": "https://logs.ivr.fi",
+					"logs_added": "2024/8"
+				},
+				{
+					"url": "https://logs.potat.app",
+					"logs_added": "2024/8"
+				},
+				{
+					"url": "https://logs.cyex.app",
+					"logs_added": "2025/6"
+				},
+				{
+					"url": "https://logs.twitchmetrics.xyz",
+					"logs_added": "no logs added found"
+				}
+			],
+			"checkfdata": true,
+			"board_enabled": false
 		},
 		"tipicogato": {
 			"twitchid": "550816449",

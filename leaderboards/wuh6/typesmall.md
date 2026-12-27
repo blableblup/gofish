@@ -46,26 +46,25 @@
 | 42    | 🕶️ darksunglasses   | 0.11          | bubinga                   | 2025-07-15 16:35:28 |
 | 42    | 🧽 sponge          | 0.11          | ranctious                 | 2026-05-20 10:47:53 |
 | 42    | 🐠 tropicalfish    | 0.11          | theevirus                 | 2025-04-09 12:45:59 |
-| 45 ⬆  | 🪳 cockroach       | 0.09          | nndiana                   | 2026-11-05 16:51:34 |
-| 45 ⬆  | 🐦‍⬛ robin         | 0.09          | theevirus                 | 2026-04-09 14:39:45 |
-| 47 ⬆  | 🐙 octopus         | 0.08          | caprisen_                 | 2025-09-16 11:51:37 |
-| 47 ⬆  | 👡 sandal          | 0.08          | theevirus                 | 2025-04-17 15:11:02 |
-| 47 ⬆  | 🍥 sanddollar      | 0.08          | iflya320                  | 2025-08-25 15:38:48 |
-| 47 ⬆  | 👟 sneaker         | 0.08          | bubinga                   | 2026-04-24 13:13:05 |
-| 51 ⬆  | 🐞 ladybug         | 0.07          | iflya320                  | 2026-08-05 09:56:40 |
-| 51 ⬆  | 🪺 nestwitheggs    | 0.07          | lobuhtomy                 | 2026-10-08 11:12:50 |
-| 51 ⬆  | 🪨 rock            | 0.07          | nndiana                   | 2025-11-02 19:49:10 |
-| 51 ⬆  | ☂️ umbrella         | 0.07          | bluberry                  | 2025-04-29 14:20:33 |
-| 55 ⬆  | 🐊 crocodile       | 0.06          | xyqra                     | 2026-05-03 09:10:32 |
-| 55 ⬆  | 🍄 oceanplant      | 0.06          | huuuuuuuuuuuuuuuuuuuuuurz | 2026-01-29 11:12:29 |
-| 55 ⬆  | 🧣 scarf           | 0.06          | bubinga                   | 2024-12-29 00:47:04 |
-| 58 ⬆  | 👒 hat             | 0.05          | feelsaceman               | 2026-12-06 18:21:36 |
-| 58 ⬇  | 🦠 plankton        | 0.05 (-0.06)  | ranctious                 | 2026-12-18 20:42:15 |
+| 45    | 🪳 cockroach       | 0.09          | nndiana                   | 2026-11-05 16:51:34 |
+| 45    | 🐦‍⬛ robin         | 0.09          | theevirus                 | 2026-04-09 14:39:45 |
+| 47    | 🐙 octopus         | 0.08          | caprisen_                 | 2025-09-16 11:51:37 |
+| 47    | 👡 sandal          | 0.08          | theevirus                 | 2025-04-17 15:11:02 |
+| 47    | 🍥 sanddollar      | 0.08          | iflya320                  | 2025-08-25 15:38:48 |
+| 47    | 👟 sneaker         | 0.08          | bubinga                   | 2026-04-24 13:13:05 |
+| 51    | 🐞 ladybug         | 0.07          | iflya320                  | 2026-08-05 09:56:40 |
+| 51    | 🪺 nestwitheggs    | 0.07          | lobuhtomy                 | 2026-10-08 11:12:50 |
+| 51    | 🪨 rock            | 0.07          | nndiana                   | 2025-11-02 19:49:10 |
+| 51    | ☂️ umbrella         | 0.07          | bluberry                  | 2025-04-29 14:20:33 |
+| 55    | 🐊 crocodile       | 0.06          | xyqra                     | 2026-05-03 09:10:32 |
+| 55    | 🍄 oceanplant      | 0.06          | huuuuuuuuuuuuuuuuuuuuuurz | 2026-01-29 11:12:29 |
+| 55    | 🧣 scarf           | 0.06          | bubinga                   | 2024-12-29 00:47:04 |
+| 58    | 👒 hat             | 0.05          | feelsaceman               | 2026-12-06 18:21:36 |
+| 58    | 🦠 plankton        | 0.05          | ranctious                 | 2026-12-18 20:42:15 |
 | 60    | 🩰 balletshoes     | 0.04          | wowitsdub                 | 2026-07-20 16:53:47 |
 | 60    | 🪶 feather         | 0.04          | bubinga                   | 2024-12-15 20:15:50 |
 | 60    | 🪁 kite            | 0.04          | eeziiii                   | 2025-06-29 14:46:14 |
 | 60    | 🍄‍🟫 mushroom      | 0.04          | nndiana                   | 2025-12-27 01:39:15 |
-| 64    | 🎱 8ball           | 0.03          | eeziiii                   | 2025-06-22 05:42:45 |
 | 64    | 🐜 ant             | 0.03          | feelsaceman               | 2026-07-20 18:37:49 |
 | 64    | 🍎 apple           | 0.03          | theevirus                 | 2025-11-02 20:47:18 |
 | 64    | 🦋 butterfly       | 0.03          | wowitsdub                 | 2026-08-04 08:06:59 |
@@ -74,33 +73,34 @@
 | 64    | 🌹 rose            | 0.03          | huuuuuuuuuuuuuuuuuuuuuurz | 2025-09-19 12:03:20 |
 | 64    | 🦑 squid           | 0.03          | lobuhtomy                 | 2025-02-08 02:53:04 |
 | 64    | 🌻 sunflower       | 0.03          | nndiana                   | 2026-06-24 16:05:15 |
-| 73    | 🐳 bluewhale       | 0.02          | theevirus                 | 2025-07-23 15:14:09 |
-| 73    | 🐛 caterpillar     | 0.02          | ranctious                 | 2026-08-05 15:58:32 |
-| 73    | 🪹 emptynest       | 0.02          | lobuhtomy                 | 2026-06-07 16:49:01 |
-| 73    | 🌾 grass           | 0.02          | nndiana                   | 2025-09-01 03:00:17 |
-| 73    | ⛸️ iceskate         | 0.02          | mazzo_tv                  | 2025-02-26 06:00:10 |
-| 73    | 📱 iphone          | 0.02          | ranctious                 | 2026-06-22 01:54:47 |
-| 73    | 🌷 tulip           | 0.02          | lobuhtomy                 | 2026-04-23 09:06:36 |
-| 80    | 🐝 bee             | 0.01          | eeziiii                   | 2026-07-23 18:14:40 |
-| 80    | 🐦 cardinal        | 0.01          | eeziiii                   | 2025-10-26 16:37:52 |
-| 80    | 🪸 coral           | 0.01          | drecklo                   | 2025-10-30 10:47:19 |
-| 80    | 🦗 cricket         | 0.01          | theevirus                 | 2025-07-16 04:13:55 |
-| 80    | 🍃 deadleaves      | 0.01          | ranctious                 | 2026-03-02 13:18:45 |
-| 80    | 🧤 gloves          | 0.01          | huuuuuuuuuuuuuuuuuuuuuurz | 2025-12-21 16:36:26 |
-| 80    | 🧊 icecube         | 0.01          | theevirus                 | 2025-02-07 12:59:06 |
-| 80    | 🦎 lizard          | 0.01          | creepycode                | 2026-01-11 04:44:42 |
-| 80    | 🪻 lupine          | 0.01          | lobuhtomy                 | 2026-07-31 09:29:54 |
-| 80    | 🎃 pumpkin         | 0.01          | iflya320                  | 2025-10-31 21:24:23 |
-| 80    | 🦂 scorpion        | 0.01          | theevirus                 | 2025-08-28 14:48:52 |
-| 80    | 🐚 shell           | 0.01          | teddbearcs                | 2024-12-23 21:32:54 |
-| 80    | 💀 skull           | 0.01          | iflya320                  | 2025-04-21 15:37:14 |
-| 80    | 🕷️ spider           | 0.01          | lobuhtomy                 | 2024-12-18 14:22:22 |
-| 80    | 🦢 swan            | 0.01          | bcarw                     | 2026-04-22 14:38:51 |
-| 80    | 🩴 thongsandal     | 0.01          | lobuhtomy                 | 2026-07-23 11:28:10 |
-| 80    | 🐢 turtle          | 0.01          | bubinga                   | 2025-04-17 15:17:36 |
-| 80    | 🥀 wiltedflower    | 0.01          | rancbot                   | 2025-12-13 11:22:08 |
-| 80    | 🧵 wireline        | 0.01          | veny2lbs                  | 2025-09-19 22:09:33 |
-| 80    | 🪱 worm            | 0.01          | lobuhtomy                 | 2026-11-10 16:46:35 |
+| 72 ⬆  | 🐳 bluewhale       | 0.02          | theevirus                 | 2025-07-23 15:14:09 |
+| 72 ⬆  | 🐛 caterpillar     | 0.02          | ranctious                 | 2026-08-05 15:58:32 |
+| 72 ⬆  | 🪹 emptynest       | 0.02          | lobuhtomy                 | 2026-06-07 16:49:01 |
+| 72 ⬆  | 🌾 grass           | 0.02          | nndiana                   | 2025-09-01 03:00:17 |
+| 72 ⬆  | ⛸️ iceskate         | 0.02          | mazzo_tv                  | 2025-02-26 06:00:10 |
+| 72 ⬆  | 📱 iphone          | 0.02          | ranctious                 | 2026-06-22 01:54:47 |
+| 72 ⬆  | 🌷 tulip           | 0.02          | lobuhtomy                 | 2026-04-23 09:06:36 |
+| 79 ⬇  | 🎱 8ball           | 0.01 (-0.02)  | lobuhtomy                 | 2026-12-24 01:18:00 |
+| 79 ⬆  | 🐝 bee             | 0.01          | eeziiii                   | 2026-07-23 18:14:40 |
+| 79 ⬆  | 🐦 cardinal        | 0.01          | eeziiii                   | 2025-10-26 16:37:52 |
+| 79 ⬆  | 🪸 coral           | 0.01          | drecklo                   | 2025-10-30 10:47:19 |
+| 79 ⬆  | 🦗 cricket         | 0.01          | theevirus                 | 2025-07-16 04:13:55 |
+| 79 ⬆  | 🍃 deadleaves      | 0.01          | ranctious                 | 2026-03-02 13:18:45 |
+| 79 ⬆  | 🧤 gloves          | 0.01          | huuuuuuuuuuuuuuuuuuuuuurz | 2025-12-21 16:36:26 |
+| 79 ⬆  | 🧊 icecube         | 0.01          | theevirus                 | 2025-02-07 12:59:06 |
+| 79 ⬆  | 🦎 lizard          | 0.01          | creepycode                | 2026-01-11 04:44:42 |
+| 79 ⬆  | 🪻 lupine          | 0.01          | lobuhtomy                 | 2026-07-31 09:29:54 |
+| 79 ⬆  | 🎃 pumpkin         | 0.01          | iflya320                  | 2025-10-31 21:24:23 |
+| 79 ⬆  | 🦂 scorpion        | 0.01          | theevirus                 | 2025-08-28 14:48:52 |
+| 79 ⬆  | 🐚 shell           | 0.01          | teddbearcs                | 2024-12-23 21:32:54 |
+| 79 ⬆  | 💀 skull           | 0.01          | iflya320                  | 2025-04-21 15:37:14 |
+| 79 ⬆  | 🕷️ spider           | 0.01          | lobuhtomy                 | 2024-12-18 14:22:22 |
+| 79 ⬆  | 🦢 swan            | 0.01          | bcarw                     | 2026-04-22 14:38:51 |
+| 79 ⬆  | 🩴 thongsandal     | 0.01          | lobuhtomy                 | 2026-07-23 11:28:10 |
+| 79 ⬆  | 🐢 turtle          | 0.01          | bubinga                   | 2025-04-17 15:17:36 |
+| 79 ⬆  | 🥀 wiltedflower    | 0.01          | rancbot                   | 2025-12-13 11:22:08 |
+| 79 ⬆  | 🧵 wireline        | 0.01          | veny2lbs                  | 2025-09-19 22:09:33 |
+| 79 ⬆  | 🪱 worm            | 0.01          | lobuhtomy                 | 2026-11-10 16:46:35 |
 | 100   | 🌰 acorn           | 0.00          | lobuhtomy                 | 2026-10-06 09:44:02 |
 | 100   | 🐡 blowfish        | 0.00          | veny2lbs                  | 2025-06-04 11:17:40 |
 | 100   | 🪀 bobber          | 0.00          | lobuhtomy                 | 2026-06-23 10:31:42 |
@@ -128,4 +128,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-12-20 11:03:59 UTC_
+_Last updated at 2026-12-27 10:21:14 UTC_

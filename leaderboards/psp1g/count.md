@@ -2,55 +2,55 @@
 
 | Rank  | Player                    | Fish caught |
 |:------|:--------------------------|:------------|
-| 1 🥇  | nndiana*                  | 6102 (+8)   |
-| 2 🥈  | luneckie                  | 2922 (+25)  |
-| 3 🥉  | bubinga                   | 2498        |
-| 4     | jayayseaohbee             | 2360 (+13)  |
+| 1 🥇  | nndiana*                  | 6124 (+22)  |
+| 2 🥈  | luneckie                  | 2960 (+38)  |
+| 3 🥉  | bubinga                   | 2504 (+6)   |
+| 4     | jayayseaohbee             | 2361 (+1)   |
 | 5     | caprisen_*                | 2108        |
-| 6 ⬆   | feelsaceman               | 1908 (+11)  |
-| 7 ⬇   | huuuuuuuuuuuuuuuuuuuuuurz | 1907        |
-| 8     | mazzo_tv                  | 1736 (+1)   |
+| 6     | feelsaceman               | 1931 (+23)  |
+| 7     | huuuuuuuuuuuuuuuuuuuuuurz | 1907        |
+| 8     | mazzo_tv                  | 1737 (+1)   |
 | 9     | sandwichsundays*          | 1507        |
 | 10    | iflya320                  | 1334        |
-| 11    | boyykisser                | 1231 (+1)   |
+| 11    | boyykisser                | 1242 (+11)  |
 | 12    | jr_mime                   | 1215        |
-| 13    | blu_inx                   | 1201        |
+| 13    | blu_inx                   | 1210 (+9)   |
 | 14    | inders                    | 1192        |
 | 15    | pengeg                    | 1101        |
 | 16    | ratot                     | 1053        |
-| 17    | theevirus                 | 1034        |
-| 18    | lobuhtomy                 | 1032 (+2)   |
-| 19    | kevinlukejager            | 994         |
+| 17 ⬆  | lobuhtomy                 | 1040 (+8)   |
+| 18 ⬇  | theevirus                 | 1034        |
+| 19    | kevinlukejager            | 1009 (+15)  |
 | 20    | zwockel01                 | 974         |
 | 21    | benciee                   | 963         |
-| 22    | sillymeow32               | 913         |
+| 22    | sillymeow32               | 917 (+4)    |
 | 23    | jem_mp3                   | 895         |
 | 24    | angus_lpc                 | 884         |
 | 25    | flunke_                   | 814         |
 | 26    | markenzy01                | 805         |
-| 27    | poons_u                   | 799 (+3)    |
+| 27    | poons_u                   | 799         |
 | 28    | commanda_u                | 773         |
 | 28    | gorillapark               | 773         |
-| 30    | llikotesnecil             | 736         |
-| 31    | veny2lbs                  | 726         |
-| 32    | bluberry                  | 724         |
-| 32    | elusiin                   | 724         |
-| 34    | deatron                   | 718 (+1)    |
+| 30    | llikotesnecil             | 738 (+2)    |
+| 31 ⬆  | deatron                   | 728 (+10)   |
+| 32 ⬇  | veny2lbs                  | 726         |
+| 33 ⬇  | bluberry                  | 724         |
+| 33 ⬇  | elusiin                   | 724         |
 | 35    | joshuabzz                 | 714         |
-| 36    | sklortch                  | 687 (+11)   |
+| 36    | sklortch                  | 704 (+17)   |
 | 37    | rottarded                 | 655         |
 | 38    | disappointingtrash        | 625         |
 | 39    | ducksleazzy               | 583         |
-| 40    | flovrek                   | 544 (+1)    |
+| 40    | flovrek                   | 549 (+5)    |
 | 41    | r1cz4rd                   | 531         |
 | 42    | wisdom_frog               | 527         |
 | 43    | deo7gen                   | 502         |
-| 44    | kitenbleh                 | 437         |
-| 45    | bamfzi                    | 432 (+3)    |
-| 45 ⬆  | duykute                   | 432 (+12)   |
-| 47    | maplegif                  | 429 (+3)    |
-| 48 ⬇  | divra__                   | 428         |
-| 49 ⬇  | quinrayy                  | 425         |
+| 44 ⬆  | maplegif                  | 442 (+13)   |
+| 45    | bamfzi                    | 437 (+5)    |
+| 45 ⬇  | kitenbleh                 | 437         |
+| 47 ⬇  | duykute                   | 432         |
+| 48    | divra__                   | 428         |
+| 49    | quinrayy                  | 425         |
 | 50    | maksmusz*                 | 411         |
 | 51    | eeziiii                   | 407         |
 | 52    | fonuwu                    | 400         |
@@ -60,10 +60,10 @@
 | 56    | seryxx                    | 384         |
 | 57    | faslker                   | 374         |
 | 58    | copper_qq                 | 346         |
-| 59    | sidit1g                   | 315 (+9)    |
-| 60 ⬇  | bananenshak3              | 306         |
-| 61    | eng0_                     | 301         |
-| 61    | riririririririririririkko | 301         |
+| 59    | sidit1g                   | 326 (+11)   |
+| 60 ⬆  | riririririririririririkko | 309 (+8)    |
+| 61 ⬇  | bananenshak3              | 306         |
+| 62 ⬇  | eng0_                     | 301         |
 | 63    | euxoa                     | 297         |
 | 64    | popfizzgg                 | 296         |
 | 65    | onarrrrrrrr               | 289         |
@@ -73,14 +73,14 @@
 | 69    | pspisafemboy              | 262         |
 | 70    | hahppyy                   | 255         |
 | 71    | paju1g                    | 252         |
-| 72 ⬆  | sacredpom                 | 241 (+5)    |
-| 73 ⬇  | kalechap                  | 238         |
+| 72    | sacredpom                 | 242 (+1)    |
+| 73    | kalechap                  | 238         |
 | 74    | dankunite*                | 231         |
 | 75    | cale4                     | 230         |
 | 75    | harnas_pro                | 230         |
 | 77    | jeejee_jjl                | 229         |
 | 78    | thetaxmen                 | 217         |
-| 79    | somefeimi                 | 215 (+1)    |
+| 79    | somefeimi                 | 216 (+1)    |
 | 80    | bartohehe                 | 213         |
 | 80    | cappo7117                 | 213         |
 | 82    | flowersofblood            | 208         |
@@ -96,7 +96,7 @@
 | 92    | faal_lazarino*            | 176         |
 | 93    | satic____                 | 175         |
 | 94    | quton                     | 173         |
-| 95    | esca1g                    | 171 (+2)    |
+| 95    | esca1g                    | 171         |
 | 96    | yopego                    | 168         |
 | 97    | ranctious                 | 167         |
 | 98    | crunch_sack               | 166         |
@@ -119,21 +119,21 @@
 | 114   | xkimi1337                 | 134         |
 | 116   | eskibroyo                 | 132         |
 | 117   | defirence                 | 130         |
-| 117 ⬆ | garciaerik                | 130 (+1)    |
+| 117   | garciaerik                | 130         |
 | 117   | rttvname                  | 130         |
 | 117   | sunflowerrr8              | 130         |
-| 121 ⬇ | ovrhtcd                   | 129         |
-| 122   | xyqra                     | 128         |
-| 123   | autisticfemboy_           | 126         |
-| 123   | benlol_l*                 | 126         |
-| 125   | chow_peepohappy*          | 125         |
-| 125 ⬆ | miagooper                 | 125 (+8)    |
-| 127 ⬆ | 100_ski                   | 121 (+3)    |
-| 127 ⬇ | 3mikel                    | 121         |
-| 127 ⬇ | 6blmue                    | 121         |
-| 130 ⬇ | damon__okami*             | 120         |
-| 131 ⬇ | pookiesnowman             | 118         |
-| 132 ⬇ | theskritsch               | 117         |
+| 121 ⬆ | miagooper                 | 129 (+4)    |
+| 121   | ovrhtcd                   | 129         |
+| 121 ⬆ | xyqra                     | 129 (+1)    |
+| 124 ⬇ | autisticfemboy_           | 126         |
+| 124 ⬇ | benlol_l*                 | 126         |
+| 126 ⬇ | chow_peepohappy*          | 125         |
+| 127   | 100_ski                   | 121         |
+| 127   | 3mikel                    | 121         |
+| 127   | 6blmue                    | 121         |
+| 130   | damon__okami*             | 120         |
+| 131   | pookiesnowman             | 118         |
+| 132   | theskritsch               | 117         |
 | 133   | crticly                   | 116         |
 | 134   | funnywhitecat12*          | 114         |
 | 135   | keatonmeow*               | 111         |
@@ -149,4 +149,4 @@
 
 _Only showing fishers who caught >= 100 fish_
 
-_Last updated at 2026-12-20 11:04:10 UTC_
+_Last updated at 2026-12-27 10:20:03 UTC_

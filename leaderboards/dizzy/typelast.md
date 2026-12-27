@@ -2,28 +2,28 @@
 
 | Rank | Fish             | Weight in lbs | Player          | Date in UTC         |
 |:-----|:-----------------|:--------------|:----------------|:--------------------|
-| 110  | 🪝 hook          | 0.00          | hamoodhabibee   | 2026-11-14 05:22:10 |
-| 109  | 🐙 octopus       | 57.66         | hamoodhabibee   | 2026-11-14 05:21:48 |
-| 108  | 🍁 leaf          | 0.35          | vagdy           | 2026-11-06 21:05:47 |
-| 107  | 🐋 whale         | 27.92         | hamoodhabibee   | 2026-10-10 20:04:47 |
-| 106  | 🐊 crocodile     | 57.35         | hamoodhabibee   | 2026-10-03 22:24:20 |
-| 105  | 🪨 rock          | 21.57         | hamoodhabibee   | 2026-09-28 19:33:58 |
-| 104  | 🐉 dragon        | 252.02        | hamoodhabibee   | 2026-09-19 22:54:56 |
-| 103  | 🪼 jellyfish     | 15.23         | baiii__         | 2026-08-09 10:35:18 |
-| 102  | 🌵 cactus        | 6.51          | buhl00n         | 2026-08-05 03:12:21 |
-| 101  | 🕷️ spider         | 1.20          | hamoodhabibee   | 2026-07-22 18:42:44 |
-| 100  | 🫙 jar           | 0.52          | hamoodhabibee   | 2026-07-21 20:23:36 |
-| 99   | 🦐 shrimp        | 6.43          | hamoodhabibee   | 2026-07-01 23:46:01 |
-| 98   | 🐠 tropicalfish  | 15.03         | ofaisalz        | 2026-06-09 16:11:44 |
-| 97   | 🦪 oyster        | 17.35         | meppppi         | 2026-05-22 21:31:52 |
-| 96   | 🪸 coral         | 1.19          | kyonuwu         | 2026-04-25 22:56:19 |
-| 95   | 🐍 snake         | 10.44         | notnownico      | 2026-03-29 19:47:57 |
-| 94   | 🐡 blowfish      | 3.50          | notnownico      | 2026-03-29 15:17:41 |
-| 93   | 🎏 lure          | 2.50          | avrwhy          | 2026-03-26 21:05:49 |
-| 92   | 🐢 turtle        | 66.30         | notnownico      | 2026-03-23 21:02:58 |
-| 91   | 💀 skull         | 8.02          | notnownico      | 2026-03-23 13:26:05 |
-| 90   | 🪳 cockroach     | 0.21          | notnownico      | 2026-03-19 16:52:40 |
-| 89   | 🐟 fish          | 1.70          | notnownico      | 2026-03-18 17:47:25 |
+| 110  | 🐟 fish          | 6.34          | vagdy           | 2026-12-22 17:09:15 |
+| 109  | 🪝 hook          | 0.00          | hamoodhabibee   | 2026-11-14 05:22:10 |
+| 108  | 🐙 octopus       | 57.66         | hamoodhabibee   | 2026-11-14 05:21:48 |
+| 107  | 🍁 leaf          | 0.35          | vagdy           | 2026-11-06 21:05:47 |
+| 106  | 🐋 whale         | 27.92         | hamoodhabibee   | 2026-10-10 20:04:47 |
+| 105  | 🐊 crocodile     | 57.35         | hamoodhabibee   | 2026-10-03 22:24:20 |
+| 104  | 🪨 rock          | 21.57         | hamoodhabibee   | 2026-09-28 19:33:58 |
+| 103  | 🐉 dragon        | 252.02        | hamoodhabibee   | 2026-09-19 22:54:56 |
+| 102  | 🪼 jellyfish     | 15.23         | baiii__         | 2026-08-09 10:35:18 |
+| 101  | 🌵 cactus        | 6.51          | buhl00n         | 2026-08-05 03:12:21 |
+| 100  | 🕷️ spider         | 1.20          | hamoodhabibee   | 2026-07-22 18:42:44 |
+| 99   | 🫙 jar           | 0.52          | hamoodhabibee   | 2026-07-21 20:23:36 |
+| 98   | 🦐 shrimp        | 6.43          | hamoodhabibee   | 2026-07-01 23:46:01 |
+| 97   | 🐠 tropicalfish  | 15.03         | ofaisalz        | 2026-06-09 16:11:44 |
+| 96   | 🦪 oyster        | 17.35         | meppppi         | 2026-05-22 21:31:52 |
+| 95   | 🪸 coral         | 1.19          | kyonuwu         | 2026-04-25 22:56:19 |
+| 94   | 🐍 snake         | 10.44         | notnownico      | 2026-03-29 19:47:57 |
+| 93   | 🐡 blowfish      | 3.50          | notnownico      | 2026-03-29 15:17:41 |
+| 92   | 🎏 lure          | 2.50          | avrwhy          | 2026-03-26 21:05:49 |
+| 91   | 🐢 turtle        | 66.30         | notnownico      | 2026-03-23 21:02:58 |
+| 90   | 💀 skull         | 8.02          | notnownico      | 2026-03-23 13:26:05 |
+| 89   | 🪳 cockroach     | 0.21          | notnownico      | 2026-03-19 16:52:40 |
 | 88   | ☂️ umbrella       | 2.69          | notnownico      | 2026-03-12 22:52:31 |
 | 87   | 🦢 swan          | 1.44          | notnownico      | 2026-03-11 15:26:50 |
 | 86   | 🦞 lobster       | 28.29         | notnownico      | 2026-03-10 16:37:00 |
@@ -113,4 +113,4 @@
 | 2    | 👑 crown         | 30.94         | glorp_fishing   | 2024-12-12 21:16:52 |
 | 1    | 🧞‍♂️ genie        | 17.60         | feuha           | 2024-11-01 09:40:30 |
 
-_Last updated at 2026-11-15 09:25:59 UTC_
+_Last updated at 2026-12-27 10:20:01 UTC_

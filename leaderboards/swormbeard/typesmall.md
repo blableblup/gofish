@@ -44,11 +44,11 @@
 | 40    | 🪺 nestwitheggs    | 0.69          | leanmeister      | 2025-03-15 19:07:45 |
 | 41    | 🦴 bone            | 0.67          | derintu          | 2026-07-19 19:52:38 |
 | 42    | 🩴 thongsandal     | 0.65          | dazedforevermore | 2024-08-03 15:29:46 |
-| 43    | 📱 iphone          | 0.64          | derintu          | 2026-09-14 08:19:44 |
-| 44    | 🪚 icesaw          | 0.57          | derintu          | 2025-03-17 16:55:26 |
-| 45    | 🐢 turtle          | 0.54          | derinturitierutz | 2025-03-15 20:44:53 |
-| 46    | 🍬 candy           | 0.53          | elisworm         | 2025-11-20 07:00:16 |
-| 47    | 🐜 ant             | 0.49          | derinturitierutz | 2026-07-19 20:56:05 |
+| 43 ⬆  | 🪚 icesaw          | 0.57          | derintu          | 2025-03-17 16:55:26 |
+| 44 ⬆  | 🐢 turtle          | 0.54          | derinturitierutz | 2025-03-15 20:44:53 |
+| 45 ⬆  | 🍬 candy           | 0.53          | elisworm         | 2025-11-20 07:00:16 |
+| 46 ⬆  | 🐜 ant             | 0.49          | derinturitierutz | 2026-07-19 20:56:05 |
+| 46 ⬇  | 📱 iphone          | 0.49 (-0.15)  | chudceo          | 2026-12-25 21:43:51 |
 | 48    | 👢 boot            | 0.35          | leanmeister      | 2024-11-27 21:07:52 |
 | 49    | 🐟 fish            | 0.33          | derintu          | 2025-10-09 20:19:26 |
 | 50    | 🍃 deadleaves      | 0.32          | derintu          | 2025-03-17 22:31:58 |
@@ -85,4 +85,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-12-20 11:02:53 UTC_
+_Last updated at 2026-12-27 10:21:35 UTC_

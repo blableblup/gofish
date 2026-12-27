@@ -5,8 +5,8 @@
 | 1 🥇  | 🫎 moose           | 48.74         | derintu               | 2025-03-16 14:42:36 |
 | 2 🥈  | 🐻‍❄️ polarbear      | 14.96         | derintu               | 2025-03-25 15:00:46 |
 | 3 🥉  | 🛢️ oildrum          | 13.36         | islcfc                | 2024-07-12 03:25:59 |
-| 4     | 🛒 shoppingcart    | 9.38          | esvelles              | 2025-12-26 10:29:24 |
-| 5     | 🐁 mouse           | 3.92          | breadworms            | 2026-11-17 06:36:50 |
+| 4 ⬆   | 🐁 mouse           | 3.92          | breadworms            | 2026-11-17 06:36:50 |
+| 5 ⬇   | 🛒 shoppingcart    | 3.32 (-6.06)  | miiiiisho             | 2026-12-24 08:28:07 |
 | 6     | 🧞‍♂️ genie          | 3.22          | osnyatsky             | 2024-02-11 00:58:17 |
 | 7     | 👑 crown           | 3.10          | osnyatsky*            | 2023-06-12 13:09:46 |
 | 8     | 🦉 owl             | 2.87          | chudceo               | 2026-10-17 04:54:17 |
@@ -129,4 +129,4 @@
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-12-20 11:03:08 UTC_
+_Last updated at 2026-12-27 10:20:19 UTC_

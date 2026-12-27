@@ -5,7 +5,7 @@
 | 1 🥇  | derintu          | 260         |
 | 2 🥈  | lluuucy          | 160         |
 | 3 🥉  | leanmeister      | 77          |
-| 4     | derinturitierutz | 72          |
+| 4     | derinturitierutz | 73 (+1)     |
 | 5     | respirate_       | 63          |
 | 6     | ytp_dl*          | 59          |
 | 7     | pinksynthesis29  | 32          |
@@ -13,11 +13,11 @@
 | 9     | dazedforevermore | 28          |
 | 10    | elisworm         | 25          |
 | 11    | kishma9          | 23          |
-| 12    | chudceo          | 15          |
+| 12    | chudceo          | 16 (+1)     |
 | 13    | larvaew          | 14          |
 | 14    | fvkdylan         | 13          |
 | 15    | esvelles         | 11          |
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-12-20 11:04:10 UTC_
+_Last updated at 2026-12-27 10:20:03 UTC_

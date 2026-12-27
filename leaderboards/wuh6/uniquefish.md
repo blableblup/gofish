@@ -2,9 +2,9 @@
 
 | Rank  | Player                    | Fish seen |
 |:------|:--------------------------|:----------|
-| 1 🥇  | eeziiii                   | 116       |
+| 1 🥇  | eeziiii                   | 117 (+1)  |
 | 2 🥈  | theevirus                 | 115       |
-| 3 🥉  | lobuhtomy                 | 114 (+1)  |
+| 3 🥉  | lobuhtomy                 | 114       |
 | 4     | iflya320                  | 112       |
 | 5     | bubinga                   | 111       |
 | 6     | ranctious                 | 106       |
@@ -12,14 +12,14 @@
 | 8     | wowitsdub                 | 101       |
 | 9     | huuuuuuuuuuuuuuuuuuuuuurz | 96        |
 | 10    | gorillapark               | 90        |
-| 11 ⬆  | feelsaceman               | 82 (+1)   |
-| 11    | veny2lbs                  | 82        |
-| 13    | rancbot                   | 70        |
-| 14    | caprisen_*                | 63        |
-| 14    | riririririririririririkko | 63        |
+| 11    | feelsaceman               | 84 (+2)   |
+| 12 ⬇  | veny2lbs                  | 82        |
+| 13    | rancbot                   | 71 (+1)   |
+| 14    | riririririririririririkko | 65 (+2)   |
+| 15 ⬇  | caprisen_*                | 63        |
 | 16    | mazzo_tv                  | 62        |
 | 17    | bcarw                     | 60        |
-| 17 ⬆  | supibot                   | 60 (+1)   |
+| 17    | supibot                   | 60        |
 | 19    | commanda_u                | 58        |
 | 20    | ocrw                      | 55        |
 | 21    | bluberry                  | 54        |
@@ -62,4 +62,4 @@ _This does not include fish seen through gifting to another player during the wi
 
 _Only showing fishers who have seen >= 20 fish_
 
-_Last updated at 2026-12-20 11:02:06 UTC_
+_Last updated at 2026-12-27 10:17:53 UTC_

@@ -1,30 +1,30 @@
 {
 	"8ball": {
-		"player": "vagdy",
-		"playerid": 3067,
-		"weight": 0.34,
+		"player": "glorp_fishing",
+		"playerid": 3448,
+		"weight": 0.94,
 		"bot": "gofishgame",
 		"fishtype": "🎱",
 		"fishname": "8ball",
 		"catchtype": "normal",
 		"chat": "buhl00n",
-		"fishid": 226406,
-		"chatid": 152,
-		"date": "2025-12-20T16:50:33Z",
-		"rank": 12
+		"fishid": 300949,
+		"chatid": 1582,
+		"date": "2026-12-25T07:33:28Z",
+		"rank": 82
 	},
 	"acorn": {
-		"player": "vagdy",
-		"playerid": 3067,
+		"player": "glorp_fishing",
+		"playerid": 3448,
 		"bot": "gofishgame",
 		"fishtype": "🌰",
 		"fishname": "acorn",
 		"catchtype": "sonnythrow",
 		"chat": "buhl00n",
-		"fishid": 223673,
-		"chatid": 84,
-		"date": "2025-12-15T20:29:38Z",
-		"rank": 5
+		"fishid": 301194,
+		"chatid": 1600,
+		"date": "2026-12-26T13:26:35Z",
+		"rank": 93
 	},
 	"ant": {
 		"player": "gimmeschmoneys",
@@ -38,7 +38,7 @@
 		"fishid": 282148,
 		"chatid": 1123,
 		"date": "2026-08-04T09:01:30Z",
-		"rank": 37
+		"rank": 31
 	},
 	"apple": {
 		"player": "buhl00n",
@@ -52,7 +52,7 @@
 		"fishid": 295877,
 		"chatid": 1512,
 		"date": "2026-11-07T21:22:46Z",
-		"rank": 70
+		"rank": 61
 	},
 	"balletshoes": {
 		"player": "buhl00n",
@@ -66,7 +66,7 @@
 		"fishid": 246746,
 		"chatid": 646,
 		"date": "2026-03-15T10:40:48Z",
-		"rank": 30
+		"rank": 24
 	},
 	"beaver": {
 		"player": "buhl00n",
@@ -80,7 +80,7 @@
 		"fishid": 223735,
 		"chatid": 88,
 		"date": "2025-12-15T22:40:04Z",
-		"rank": 6
+		"rank": 3
 	},
 	"bee": {
 		"player": "gimmeschmoneys",
@@ -94,7 +94,7 @@
 		"fishid": 282164,
 		"chatid": 1124,
 		"date": "2026-08-04T11:04:37Z",
-		"rank": 38
+		"rank": 32
 	},
 	"beetle": {
 		"player": "glorp_fishing",
@@ -108,20 +108,20 @@
 		"fishid": 278653,
 		"chatid": 917,
 		"date": "2026-07-23T18:22:17Z",
-		"rank": 33
+		"rank": 27
 	},
 	"bell": {
-		"player": "buhl00n",
-		"playerid": 3121,
+		"player": "glorp_fishing",
+		"playerid": 3448,
 		"bot": "gofishgame",
 		"fishtype": "🔔",
 		"fishname": "bell",
-		"catchtype": "giftbell",
+		"catchtype": "sonnythrow",
 		"chat": "buhl00n",
-		"fishid": 222107,
-		"chatid": 15,
-		"date": "2025-12-13T11:15:38Z",
-		"rank": 2
+		"fishid": 301024,
+		"chatid": 1591,
+		"date": "2026-12-25T16:12:27Z",
+		"rank": 87
 	},
 	"blowfish": {
 		"player": "buhl00n",
@@ -135,7 +135,7 @@
 		"fishid": 293992,
 		"chatid": 1394,
 		"date": "2026-10-27T21:41:41Z",
-		"rank": 61
+		"rank": 54
 	},
 	"bluewhale": {
 		"player": "buhl00n",
@@ -149,7 +149,7 @@
 		"fishid": 291034,
 		"chatid": 1342,
 		"date": "2026-10-04T01:17:33Z",
-		"rank": 53
+		"rank": 46
 	},
 	"bobber": {
 		"player": "buhl00n",
@@ -159,10 +159,10 @@
 		"fishname": "bobber",
 		"catchtype": "release",
 		"chat": "buhl00n",
-		"fishid": 300166,
-		"chatid": 1570,
-		"date": "2026-12-16T06:31:41Z",
-		"rank": 90
+		"fishid": 300937,
+		"chatid": 1578,
+		"date": "2026-12-25T05:32:44Z",
+		"rank": 80
 	},
 	"bone": {
 		"player": "buhl00n",
@@ -176,7 +176,7 @@
 		"fishid": 282212,
 		"chatid": 1127,
 		"date": "2026-08-04T14:39:11Z",
-		"rank": 39
+		"rank": 33
 	},
 	"boot": {
 		"player": "buhl00n",
@@ -190,7 +190,7 @@
 		"fishid": 243570,
 		"chatid": 598,
 		"date": "2026-02-27T18:50:08Z",
-		"rank": 27
+		"rank": 21
 	},
 	"butterfly": {
 		"player": "buhl00n",
@@ -204,7 +204,7 @@
 		"fishid": 282584,
 		"chatid": 1148,
 		"date": "2026-08-05T22:35:46Z",
-		"rank": 42
+		"rank": 36
 	},
 	"cactus": {
 		"player": "gimmeschmoneys",
@@ -218,7 +218,7 @@
 		"fishid": 281339,
 		"chatid": 1085,
 		"date": "2026-07-31T22:59:43Z",
-		"rank": 36
+		"rank": 30
 	},
 	"candle": {
 		"player": "buhl00n",
@@ -231,20 +231,20 @@
 		"fishid": 296111,
 		"chatid": 1525,
 		"date": "2026-11-09T02:04:35Z",
-		"rank": 73
+		"rank": 64
 	},
 	"candy": {
-		"player": "gimmeschmoneys",
-		"playerid": 3086,
+		"player": "buhl00n",
+		"playerid": 3121,
 		"bot": "gofishgame",
 		"fishtype": "🍬",
 		"fishname": "candy",
 		"catchtype": "release",
 		"chat": "buhl00n",
-		"fishid": 289487,
-		"chatid": 1271,
-		"date": "2026-09-22T20:51:44Z",
-		"rank": 47
+		"fishid": 300938,
+		"chatid": 1579,
+		"date": "2026-12-25T05:32:59Z",
+		"rank": 81
 	},
 	"cannedfood": {
 		"player": "buhl00n",
@@ -258,7 +258,7 @@
 		"fishid": 299820,
 		"chatid": 1567,
 		"date": "2026-12-12T08:02:03Z",
-		"rank": 88
+		"rank": 77
 	},
 	"cardinal": {
 		"player": "buhl00n",
@@ -272,7 +272,7 @@
 		"fishid": 231383,
 		"chatid": 387,
 		"date": "2026-01-04T17:08:41Z",
-		"rank": 19
+		"rank": 13
 	},
 	"caterpillar": {
 		"player": "buhl00n",
@@ -286,21 +286,21 @@
 		"fishid": 282496,
 		"chatid": 1142,
 		"date": "2026-08-05T16:03:31Z",
-		"rank": 40
+		"rank": 34
 	},
 	"clover": {
-		"player": "buhl00n",
-		"playerid": 3121,
-		"weight": 1.85,
+		"player": "glorp_fishing",
+		"playerid": 3448,
+		"weight": 1.21,
 		"bot": "gofishgame",
 		"fishtype": "☘️",
 		"fishname": "clover",
 		"catchtype": "normal",
 		"chat": "buhl00n",
-		"fishid": 222220,
-		"chatid": 26,
-		"date": "2025-12-13T17:07:17Z",
-		"rank": 3
+		"fishid": 301036,
+		"chatid": 1595,
+		"date": "2026-12-25T17:52:21Z",
+		"rank": 89
 	},
 	"coat": {
 		"player": "buhl00n",
@@ -314,7 +314,7 @@
 		"fishid": 230460,
 		"chatid": 325,
 		"date": "2026-01-01T15:38:41Z",
-		"rank": 16
+		"rank": 10
 	},
 	"cockroach": {
 		"player": "gimmeschmoneys",
@@ -328,7 +328,7 @@
 		"fishid": 298572,
 		"chatid": 1557,
 		"date": "2026-11-28T15:44:06Z",
-		"rank": 84
+		"rank": 73
 	},
 	"cookie": {
 		"player": "buhl00n",
@@ -341,7 +341,7 @@
 		"fishid": 225654,
 		"chatid": 116,
 		"date": "2025-12-18T06:15:35Z",
-		"rank": 8
+		"rank": 4
 	},
 	"coral": {
 		"player": "buhl00n",
@@ -355,7 +355,7 @@
 		"fishid": 293502,
 		"chatid": 1378,
 		"date": "2026-10-24T14:04:50Z",
-		"rank": 58
+		"rank": 51
 	},
 	"crab": {
 		"player": "buhl00n",
@@ -369,7 +369,7 @@
 		"fishid": 300335,
 		"chatid": 1573,
 		"date": "2026-12-18T05:31:39Z",
-		"rank": 92
+		"rank": 79
 	},
 	"crocodile": {
 		"player": "buhl00n",
@@ -383,7 +383,7 @@
 		"fishid": 296721,
 		"chatid": 1540,
 		"date": "2026-11-12T07:53:05Z",
-		"rank": 78
+		"rank": 68
 	},
 	"deadbody": {
 		"player": "glorp_fishing",
@@ -397,7 +397,7 @@
 		"fishid": 291186,
 		"chatid": 1349,
 		"date": "2026-10-05T03:29:16Z",
-		"rank": 55
+		"rank": 48
 	},
 	"deadleaves": {
 		"player": "gimmeschmoneys",
@@ -411,7 +411,7 @@
 		"fishid": 296546,
 		"chatid": 1534,
 		"date": "2026-11-10T20:37:18Z",
-		"rank": 75
+		"rank": 66
 	},
 	"dolphin": {
 		"player": "buhl00n",
@@ -425,7 +425,7 @@
 		"fishid": 290152,
 		"chatid": 1303,
 		"date": "2026-09-27T17:23:00Z",
-		"rank": 49
+		"rank": 42
 	},
 	"dragon": {
 		"player": "buhl00n",
@@ -439,7 +439,7 @@
 		"fishid": 284761,
 		"chatid": 1190,
 		"date": "2026-08-21T09:49:33Z",
-		"rank": 45
+		"rank": 39
 	},
 	"feather": {
 		"player": "buhl00n",
@@ -453,21 +453,21 @@
 		"fishid": 291017,
 		"chatid": 1339,
 		"date": "2026-10-03T21:37:16Z",
-		"rank": 52
+		"rank": 45
 	},
 	"fish": {
 		"player": "buhl00n",
 		"playerid": 3121,
-		"weight": 6.52,
+		"weight": 3.76,
 		"bot": "gofishgame",
 		"fishtype": "🐟",
 		"fishname": "fish",
 		"catchtype": "normal",
 		"chat": "buhl00n",
-		"fishid": 300322,
-		"chatid": 1572,
-		"date": "2026-12-18T01:26:35Z",
-		"rank": 91
+		"fishid": 301121,
+		"chatid": 1596,
+		"date": "2026-12-26T04:09:26Z",
+		"rank": 90
 	},
 	"fly": {
 		"player": "gimmeschmoneys",
@@ -481,7 +481,7 @@
 		"fishid": 282497,
 		"chatid": 1143,
 		"date": "2026-08-05T16:04:12Z",
-		"rank": 41
+		"rank": 35
 	},
 	"frog": {
 		"player": "buhl00n",
@@ -495,7 +495,7 @@
 		"fishid": 299551,
 		"chatid": 1562,
 		"date": "2026-12-07T16:58:43Z",
-		"rank": 86
+		"rank": 75
 	},
 	"gloves": {
 		"player": "vagdy",
@@ -509,7 +509,7 @@
 		"fishid": 236962,
 		"chatid": 589,
 		"date": "2026-01-28T16:48:03Z",
-		"rank": 25
+		"rank": 19
 	},
 	"grass": {
 		"player": "buhl00n",
@@ -523,7 +523,7 @@
 		"fishid": 296873,
 		"chatid": 1543,
 		"date": "2026-11-13T14:02:49Z",
-		"rank": 79
+		"rank": 69
 	},
 	"hook": {
 		"player": "buhl00n",
@@ -537,7 +537,7 @@
 		"fishid": 299875,
 		"chatid": 1568,
 		"date": "2026-12-13T02:38:36Z",
-		"rank": 89
+		"rank": 78
 	},
 	"icecube": {
 		"player": "buhl00n",
@@ -551,7 +551,7 @@
 		"fishid": 232884,
 		"chatid": 453,
 		"date": "2026-01-11T21:48:00Z",
-		"rank": 21
+		"rank": 15
 	},
 	"icesaw": {
 		"player": "gimmeschmoneys",
@@ -565,7 +565,7 @@
 		"fishid": 230890,
 		"chatid": 356,
 		"date": "2026-01-03T00:08:11Z",
-		"rank": 17
+		"rank": 11
 	},
 	"iceskate": {
 		"player": "gimmeschmoneys",
@@ -579,21 +579,21 @@
 		"fishid": 229384,
 		"chatid": 277,
 		"date": "2025-12-29T07:35:46Z",
-		"rank": 13
+		"rank": 7
 	},
 	"iphone": {
-		"player": "gimmeschmoneys",
-		"playerid": 3086,
-		"weight": 1.18,
+		"player": "glorp_fishing",
+		"playerid": 3448,
+		"weight": 0.29,
 		"bot": "gofishgame",
 		"fishtype": "📱",
 		"fishname": "iphone",
 		"catchtype": "normal",
 		"chat": "buhl00n",
-		"fishid": 296662,
-		"chatid": 1539,
-		"date": "2026-11-11T19:43:49Z",
-		"rank": 77
+		"fishid": 300955,
+		"chatid": 1583,
+		"date": "2026-12-25T08:16:14Z",
+		"rank": 83
 	},
 	"jar": {
 		"player": "gimmeschmoneys",
@@ -607,7 +607,7 @@
 		"fishid": 283486,
 		"chatid": 1172,
 		"date": "2026-08-12T11:04:48Z",
-		"rank": 44
+		"rank": 38
 	},
 	"kite": {
 		"player": "buhl00n",
@@ -621,7 +621,7 @@
 		"fishid": 276671,
 		"chatid": 835,
 		"date": "2026-07-17T20:47:17Z",
-		"rank": 32
+		"rank": 26
 	},
 	"ladybug": {
 		"player": "buhl00n",
@@ -635,7 +635,7 @@
 		"fishid": 279719,
 		"chatid": 974,
 		"date": "2026-07-26T14:27:50Z",
-		"rank": 34
+		"rank": 28
 	},
 	"leaf": {
 		"player": "buhl00n",
@@ -649,7 +649,7 @@
 		"fishid": 296398,
 		"chatid": 1531,
 		"date": "2026-11-10T02:46:56Z",
-		"rank": 74
+		"rank": 65
 	},
 	"letter": {
 		"player": "buhl00n",
@@ -662,21 +662,21 @@
 		"fishid": 225653,
 		"chatid": 115,
 		"date": "2025-12-18T06:15:35Z",
-		"rank": 8
+		"rank": 4
 	},
 	"lizard": {
-		"player": "vagdy",
-		"playerid": 3067,
-		"weight": 0.04,
+		"player": "glorp_fishing",
+		"playerid": 3448,
+		"weight": 6.36,
 		"bot": "gofishgame",
 		"fishtype": "🦎",
 		"fishname": "lizard",
 		"catchtype": "normal",
 		"chat": "buhl00n",
-		"fishid": 225775,
-		"chatid": 124,
-		"date": "2025-12-18T12:34:50Z",
-		"rank": 11
+		"fishid": 300963,
+		"chatid": 1585,
+		"date": "2026-12-25T08:46:53Z",
+		"rank": 85
 	},
 	"lobster": {
 		"player": "glorp_fishing",
@@ -690,7 +690,7 @@
 		"fishid": 294612,
 		"chatid": 1425,
 		"date": "2026-11-01T03:25:56Z",
-		"rank": 62
+		"rank": 55
 	},
 	"lupine": {
 		"player": "buhl00n",
@@ -704,7 +704,7 @@
 		"fishid": 297629,
 		"chatid": 1551,
 		"date": "2026-11-19T11:52:03Z",
-		"rank": 81
+		"rank": 71
 	},
 	"lure": {
 		"player": "buhl00n",
@@ -718,7 +718,7 @@
 		"fishid": 298610,
 		"chatid": 1558,
 		"date": "2026-11-28T22:32:54Z",
-		"rank": 85
+		"rank": 74
 	},
 	"mosquito": {
 		"player": "buhl00n",
@@ -732,7 +732,7 @@
 		"fishid": 283297,
 		"chatid": 1169,
 		"date": "2026-08-11T12:04:19Z",
-		"rank": 43
+		"rank": 37
 	},
 	"mushroom": {
 		"player": "glorp_fishing",
@@ -746,7 +746,7 @@
 		"fishid": 230955,
 		"chatid": 361,
 		"date": "2026-01-03T05:12:11Z",
-		"rank": 18
+		"rank": 12
 	},
 	"nestwitheggs": {
 		"player": "buhl00n",
@@ -774,7 +774,7 @@
 		"fishid": 236477,
 		"chatid": 583,
 		"date": "2026-01-26T15:13:29Z",
-		"rank": 24
+		"rank": 18
 	},
 	"octopus": {
 		"player": "buhl00n",
@@ -788,7 +788,7 @@
 		"fishid": 296095,
 		"chatid": 1522,
 		"date": "2026-11-09T00:11:47Z",
-		"rank": 71
+		"rank": 62
 	},
 	"otter": {
 		"player": "ofaisalz",
@@ -802,7 +802,7 @@
 		"fishid": 232779,
 		"chatid": 444,
 		"date": "2026-01-11T12:55:48Z",
-		"rank": 20
+		"rank": 14
 	},
 	"oyster": {
 		"player": "gimmeschmoneys",
@@ -816,7 +816,7 @@
 		"fishid": 294940,
 		"chatid": 1451,
 		"date": "2026-11-03T05:38:29Z",
-		"rank": 63
+		"rank": 56
 	},
 	"penguin": {
 		"player": "gimmeschmoneys",
@@ -830,7 +830,7 @@
 		"fishid": 230226,
 		"chatid": 319,
 		"date": "2026-01-01T00:12:02Z",
-		"rank": 15
+		"rank": 9
 	},
 	"plankton": {
 		"player": "glorp_fishing",
@@ -844,7 +844,7 @@
 		"fishid": 236458,
 		"chatid": 580,
 		"date": "2026-01-26T14:23:05Z",
-		"rank": 23
+		"rank": 17
 	},
 	"present": {
 		"player": "buhl00n",
@@ -857,7 +857,7 @@
 		"fishid": 223377,
 		"chatid": 66,
 		"date": "2025-12-15T06:08:22Z",
-		"rank": 4
+		"rank": 2
 	},
 	"pumpkin": {
 		"player": "buhl00n",
@@ -871,7 +871,7 @@
 		"fishid": 296109,
 		"chatid": 1524,
 		"date": "2026-11-09T02:04:11Z",
-		"rank": 72
+		"rank": 63
 	},
 	"rock": {
 		"player": "glorp_fishing",
@@ -885,7 +885,7 @@
 		"fishid": 295375,
 		"chatid": 1465,
 		"date": "2026-11-05T21:34:34Z",
-		"rank": 64
+		"rank": 57
 	},
 	"sandal": {
 		"player": "gimmeschmoneys",
@@ -899,7 +899,7 @@
 		"fishid": 244565,
 		"chatid": 622,
 		"date": "2026-03-04T14:52:40Z",
-		"rank": 28
+		"rank": 22
 	},
 	"sanddollar": {
 		"player": "buhl00n",
@@ -913,7 +913,7 @@
 		"fishid": 285538,
 		"chatid": 1209,
 		"date": "2026-08-28T20:51:35Z",
-		"rank": 46
+		"rank": 40
 	},
 	"sandwich": {
 		"player": "buhl00n",
@@ -927,7 +927,7 @@
 		"fishid": 253198,
 		"chatid": 670,
 		"date": "2026-04-08T00:09:03Z",
-		"rank": 31
+		"rank": 25
 	},
 	"sauropod": {
 		"player": "buhl00n",
@@ -941,7 +941,7 @@
 		"fishid": 245945,
 		"chatid": 636,
 		"date": "2026-03-11T15:17:56Z",
-		"rank": 29
+		"rank": 23
 	},
 	"scarf": {
 		"player": "gimmeschmoneys",
@@ -955,7 +955,7 @@
 		"fishid": 230027,
 		"chatid": 306,
 		"date": "2025-12-31T13:05:59Z",
-		"rank": 14
+		"rank": 8
 	},
 	"scorpion": {
 		"player": "gimmeschmoneys",
@@ -969,7 +969,7 @@
 		"fishid": 281183,
 		"chatid": 1073,
 		"date": "2026-07-31T14:14:50Z",
-		"rank": 35
+		"rank": 29
 	},
 	"seal": {
 		"player": "vagdy",
@@ -983,7 +983,7 @@
 		"fishid": 235175,
 		"chatid": 555,
 		"date": "2026-01-20T23:00:55Z",
-		"rank": 22
+		"rank": 16
 	},
 	"seaweed": {
 		"player": "buhl00n",
@@ -997,7 +997,7 @@
 		"fishid": 290632,
 		"chatid": 1327,
 		"date": "2026-09-30T23:33:09Z",
-		"rank": 51
+		"rank": 44
 	},
 	"shark": {
 		"player": "buhl00n",
@@ -1011,7 +1011,7 @@
 		"fishid": 293790,
 		"chatid": 1388,
 		"date": "2026-10-26T14:54:01Z",
-		"rank": 59
+		"rank": 52
 	},
 	"shell": {
 		"player": "buhl00n",
@@ -1025,21 +1025,21 @@
 		"fishid": 299695,
 		"chatid": 1564,
 		"date": "2026-12-10T20:13:16Z",
-		"rank": 87
+		"rank": 76
 	},
 	"shrimp": {
 		"player": "buhl00n",
 		"playerid": 3121,
-		"weight": 7.82,
+		"weight": 3.13,
 		"bot": "gofishgame",
 		"fishtype": "🦐",
 		"fishname": "shrimp",
 		"catchtype": "normal",
 		"chat": "buhl00n",
-		"fishid": 300417,
-		"chatid": 1574,
-		"date": "2026-12-19T11:25:44Z",
-		"rank": 93
+		"fishid": 301030,
+		"chatid": 1593,
+		"date": "2026-12-25T16:45:00Z",
+		"rank": 88
 	},
 	"skull": {
 		"player": "buhl00n",
@@ -1053,7 +1053,7 @@
 		"fishid": 292724,
 		"chatid": 1373,
 		"date": "2026-10-17T21:29:49Z",
-		"rank": 57
+		"rank": 50
 	},
 	"slotmachine": {
 		"player": "buhl00n",
@@ -1066,35 +1066,35 @@
 		"fishid": 293956,
 		"chatid": 1390,
 		"date": "2026-10-27T15:50:19Z",
-		"rank": 60
+		"rank": 53
 	},
 	"snail": {
 		"player": "buhl00n",
 		"playerid": 3121,
-		"weight": 10.16,
+		"weight": 0.21,
 		"bot": "gofishgame",
 		"fishtype": "🐌",
 		"fishname": "snail",
 		"catchtype": "normal",
 		"chat": "buhl00n",
-		"fishid": 298156,
-		"chatid": 1554,
-		"date": "2026-11-24T23:57:26Z",
-		"rank": 83
+		"fishid": 300956,
+		"chatid": 1584,
+		"date": "2026-12-25T08:16:17Z",
+		"rank": 84
 	},
 	"snake": {
-		"player": "glorp_fishing",
-		"playerid": 3448,
-		"weight": 0.79,
+		"player": "buhl00n",
+		"playerid": 3121,
+		"weight": 3.88,
 		"bot": "gofishgame",
 		"fishtype": "🐍",
 		"fishname": "snake",
 		"catchtype": "normal",
 		"chat": "buhl00n",
-		"fishid": 295382,
-		"chatid": 1466,
-		"date": "2026-11-05T22:17:23Z",
-		"rank": 65
+		"fishid": 301144,
+		"chatid": 1597,
+		"date": "2026-12-26T09:52:35Z",
+		"rank": 91
 	},
 	"socks": {
 		"player": "buhl00n",
@@ -1108,7 +1108,7 @@
 		"fishid": 291196,
 		"chatid": 1353,
 		"date": "2026-10-05T07:51:43Z",
-		"rank": 56
+		"rank": 49
 	},
 	"spider": {
 		"player": "gimmeschmoneys",
@@ -1122,7 +1122,7 @@
 		"fishid": 295861,
 		"chatid": 1509,
 		"date": "2026-11-07T19:57:12Z",
-		"rank": 68
+		"rank": 59
 	},
 	"spiderweb": {
 		"player": "glorp_fishing",
@@ -1136,7 +1136,7 @@
 		"fishid": 295862,
 		"chatid": 1510,
 		"date": "2026-11-07T19:58:45Z",
-		"rank": 69
+		"rank": 60
 	},
 	"sponge": {
 		"player": "buhl00n",
@@ -1150,7 +1150,7 @@
 		"fishid": 290481,
 		"chatid": 1315,
 		"date": "2026-09-30T00:06:34Z",
-		"rank": 50
+		"rank": 43
 	},
 	"squid": {
 		"player": "gimmeschmoneys",
@@ -1164,7 +1164,7 @@
 		"fishid": 295625,
 		"chatid": 1484,
 		"date": "2026-11-06T21:23:46Z",
-		"rank": 66
+		"rank": 58
 	},
 	"teddybear": {
 		"player": "buhl00n",
@@ -1178,7 +1178,7 @@
 		"fishid": 237056,
 		"chatid": 590,
 		"date": "2026-01-29T03:45:54Z",
-		"rank": 26
+		"rank": 20
 	},
 	"thongsandal": {
 		"player": "buhl00n",
@@ -1192,7 +1192,7 @@
 		"fishid": 289791,
 		"chatid": 1286,
 		"date": "2026-09-25T00:03:42Z",
-		"rank": 48
+		"rank": 41
 	},
 	"tropicalfish": {
 		"player": "buhl00n",
@@ -1206,21 +1206,21 @@
 		"fishid": 297783,
 		"chatid": 1553,
 		"date": "2026-11-20T19:44:10Z",
-		"rank": 82
+		"rank": 72
 	},
 	"turtle": {
 		"player": "glorp_fishing",
 		"playerid": 3448,
-		"weight": 76.53,
+		"weight": 12.69,
 		"bot": "gofishgame",
 		"fishtype": "🐢",
 		"fishname": "turtle",
 		"catchtype": "normal",
 		"chat": "buhl00n",
-		"fishid": 295670,
-		"chatid": 1492,
-		"date": "2026-11-07T01:12:26Z",
-		"rank": 67
+		"fishid": 301181,
+		"chatid": 1599,
+		"date": "2026-12-26T12:04:19Z",
+		"rank": 92
 	},
 	"umbrella": {
 		"player": "buhl00n",
@@ -1234,7 +1234,7 @@
 		"fishid": 291043,
 		"chatid": 1346,
 		"date": "2026-10-04T02:08:01Z",
-		"rank": 54
+		"rank": 47
 	},
 	"whale": {
 		"player": "buhl00n",
@@ -1248,21 +1248,21 @@
 		"fishid": 297162,
 		"chatid": 1550,
 		"date": "2026-11-15T14:27:24Z",
-		"rank": 80
+		"rank": 70
 	},
 	"wiltedflower": {
-		"player": "vagdy",
-		"playerid": 3067,
-		"weight": 1.77,
+		"player": "buhl00n",
+		"playerid": 3121,
+		"weight": 2.59,
 		"bot": "gofishgame",
 		"fishtype": "🥀",
 		"fishname": "wiltedflower",
 		"catchtype": "normal",
 		"chat": "buhl00n",
-		"fishid": 223879,
-		"chatid": 97,
-		"date": "2025-12-16T10:34:04Z",
-		"rank": 7
+		"fishid": 301022,
+		"chatid": 1590,
+		"date": "2026-12-25T15:58:49Z",
+		"rank": 86
 	},
 	"worm": {
 		"player": "gimmeschmoneys",
@@ -1276,7 +1276,7 @@
 		"fishid": 296596,
 		"chatid": 1536,
 		"date": "2026-11-11T05:57:11Z",
-		"rank": 76
+		"rank": 67
 	},
 	"wrappingpaper": {
 		"player": "buhl00n",
@@ -1289,6 +1289,6 @@
 		"fishid": 225652,
 		"chatid": 114,
 		"date": "2025-12-18T06:15:35Z",
-		"rank": 8
+		"rank": 4
 	}
 }

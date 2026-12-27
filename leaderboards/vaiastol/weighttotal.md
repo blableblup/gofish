@@ -2,14 +2,14 @@
 
 | Rank  | Player                | Total Weight in lbs |
 |:------|:----------------------|:--------------------|
-| 1 🥇  | vaiastol              | 60604.41 (+415.58)  |
+| 1 🥇  | vaiastol              | 61061.62 (+457.21)  |
 | 2 🥈  | hahppyy               | 36131.39            |
 | 3 🥉  | eelacy                | 16302.36            |
 | 4     | proswift              | 13587.41            |
 | 5     | divra__               | 12549.83            |
 | 6     | garout                | 12474.94            |
-| 7 ⬆   | zfk770                | 11455.50 (+315.69)  |
-| 8 ⬇   | ichezero              | 11210.20            |
+| 7     | zfk770                | 11492.13 (+36.63)   |
+| 8     | ichezero              | 11210.20            |
 | 9     | nicestnarwhal         | 9929.13             |
 | 10    | leastsussyimposter    | 9791.51             |
 | 11    | leanmeister           | 9660.42             |
@@ -39,7 +39,7 @@
 | 35    | esmeohmy              | 445.30              |
 | 36    | houseofleaves*        | 439.90              |
 | 37    | creepycode*           | 434.45              |
-| 38    | jorpiter              | 381.82 (+24.10)     |
+| 38    | jorpiter              | 381.82              |
 | 39    | ermnest               | 352.56              |
 | 40    | v6r_                  | 325.01              |
 | 41    | j4song                | 321.68              |
@@ -54,4 +54,4 @@
 
 _Only showing fishers with a total weight of >= 200 lbs_
 
-_Last updated at 2026-12-20 11:02:04 UTC_
+_Last updated at 2026-12-27 10:20:00 UTC_

@@ -20,8 +20,8 @@
 | 16    | 🪨 rock          | 45.07         | stofeyxd         | 2025-07-12 17:43:38 |
 | 17    | 🦫 beaver        | 40.70         | glorpiusbot      | 2026-01-31 04:38:00 |
 | 18    | 🦀 crab          | 38.55         | bubinga          | 2025-07-10 16:04:33 |
-| 19 ⬆  | 🦪 oyster        | 37.46 (+1.69) | underpaidchatter | 2026-09-22 19:32:54 |
-| 20 ⬇  | 🛢️ oildrum        | 37.07         | rustezzz         | 2025-06-21 00:09:40 |
+| 19    | 🦪 oyster        | 37.46         | underpaidchatter | 2026-09-22 19:32:54 |
+| 20    | 🛢️ oildrum        | 37.07         | rustezzz         | 2025-06-21 00:09:40 |
 | 21    | 🐟 fish          | 27.27         | desxyne          | 2025-11-02 22:21:08 |
 | 22    | 🦐 shrimp        | 26.47         | velantix         | 2025-01-17 11:20:20 |
 | 23    | 🐡 blowfish      | 25.12         | poggu_           | 2024-12-01 21:24:56 |
@@ -39,37 +39,38 @@
 | 35    | 🧸 teddybear     | 11.14         | beepisla         | 2024-12-28 19:52:13 |
 | 36    | 👒 hat           | 10.81         | syberiak_        | 2025-12-07 20:20:18 |
 | 37    | 🐌 snail         | 10.36         | kargalay         | 2025-07-06 18:04:51 |
-| 38    | 🧊 icecube       | 9.68          | respirate_       | 2025-11-29 00:46:15 |
-| 38    | 💀 skull         | 9.68          | cute_ducc        | 2026-07-14 23:59:22 |
+| 38    | 🧊 icecube       | 10.28 (+0.60) | syberiak_        | 2026-12-25 18:13:26 |
+| 39 ⬇  | 💀 skull         | 9.68          | cute_ducc        | 2026-07-14 23:59:22 |
 | 40    | 🪺 nestwitheggs  | 8.55          | glorpiusbot      | 2026-04-02 17:38:22 |
 | 41    | 🪱 worm          | 8.50          | kaitechpl        | 2025-01-29 11:34:20 |
 | 42    | 🪹 emptynest     | 8.04          | glorpiusbot      | 2026-04-10 23:13:18 |
 | 43    | 🧃 beveragebox   | 7.68          | cute_ducc        | 2026-05-26 20:52:15 |
 | 44    | 🦎 lizard        | 7.57          | bubinga          | 2025-09-24 07:03:29 |
-| 45    | 🐸 frog          | 5.08          | giorping         | 2024-12-01 20:21:52 |
-| 46    | 🎏 lure          | 4.91          | dom1torii        | 2025-12-12 04:51:11 |
-| 47    | 🐚 shell         | 3.99          | aquaismissing    | 2025-06-28 14:39:26 |
-| 48    | ☘️ clover         | 3.98          | glorpiusbot      | 2026-01-05 15:05:34 |
-| 49    | 🕶️ darksunglasses | 3.92          | cute_ducc        | 2026-07-23 19:11:49 |
-| 50    | 🪝 hook          | 3.82          | sammevevo        | 2025-04-03 00:08:48 |
-| 51    | 🌰 acorn         | 3.14          | glorpiusbot      | 2025-10-03 14:12:03 |
-| 52    | ☂️ umbrella       | 2.65          | cute_ducc        | 2025-12-02 20:25:35 |
-| 53    | 🐦‍⬛ robin       | 2.01          | glorpiusbot      | 2026-05-01 22:52:29 |
-| 54    | 👢 boot          | 1.92          | respirate_       | 2025-12-01 23:45:00 |
-| 55    | 🧦 socks         | 1.90          | velantix         | 2024-11-27 18:39:52 |
-| 56    | 🩴 thongsandal   | 1.76          | kam3l_           | 2025-09-27 08:44:11 |
-| 57    | 🥫 cannedfood    | 1.71          | yyaaaaaaaas      | 2024-12-28 18:16:47 |
-| 58    | 🪀 bobber        | 1.56          | glorpiusbot      | 2026-03-25 00:53:43 |
-| 59    | 🥪 sandwich      | 1.49          | mir9_9           | 2026-07-25 22:28:21 |
-| 60    | 🫙 jar           | 1.43          | bubinga          | 2026-07-25 23:21:08 |
-| 61    | 🩰 balletshoes   | 1.25          | delfino921       | 2025-02-22 23:48:09 |
-| 62    | 🧤 gloves        | 0.98          | artibuhn         | 2025-11-09 17:41:43 |
-| 63    | 🌿 seaweed       | 0.88          | smurfcat258      | 2025-05-14 21:25:22 |
-| 64    | 🎱 8ball         | 0.74          | glorpiusbot      | 2025-12-22 01:06:01 |
-| 65    | 📱 iphone        | 0.43          | glorpiusbot      | 2026-03-23 16:02:48 |
-| 66    | 🧵 wireline      | 0.37          | glorpiusbot      | 2025-09-19 09:56:00 |
-| 67    | 🕸️ spiderweb      | 0.32          | respirate_       | 2025-11-26 07:41:24 |
+| 45 🆕 | 🧥 coat          | 5.44          | syberiak_        | 2026-12-25 00:17:29 |
+| 46 ⬇  | 🐸 frog          | 5.08          | giorping         | 2024-12-01 20:21:52 |
+| 47 ⬇  | 🎏 lure          | 4.91          | dom1torii        | 2025-12-12 04:51:11 |
+| 48 ⬇  | 🐚 shell         | 3.99          | aquaismissing    | 2025-06-28 14:39:26 |
+| 49 ⬇  | ☘️ clover         | 3.98          | glorpiusbot      | 2026-01-05 15:05:34 |
+| 50 ⬇  | 🕶️ darksunglasses | 3.92          | cute_ducc        | 2026-07-23 19:11:49 |
+| 51 ⬇  | 🪝 hook          | 3.82          | sammevevo        | 2025-04-03 00:08:48 |
+| 52 ⬇  | 🌰 acorn         | 3.14          | glorpiusbot      | 2025-10-03 14:12:03 |
+| 53 ⬇  | ☂️ umbrella       | 2.65          | cute_ducc        | 2025-12-02 20:25:35 |
+| 54 ⬇  | 🐦‍⬛ robin       | 2.01          | glorpiusbot      | 2026-05-01 22:52:29 |
+| 55 ⬇  | 👢 boot          | 1.92          | respirate_       | 2025-12-01 23:45:00 |
+| 56 ⬇  | 🧦 socks         | 1.90          | velantix         | 2024-11-27 18:39:52 |
+| 57 ⬇  | 🩴 thongsandal   | 1.76          | kam3l_           | 2025-09-27 08:44:11 |
+| 58 ⬇  | 🥫 cannedfood    | 1.71          | yyaaaaaaaas      | 2024-12-28 18:16:47 |
+| 59 ⬇  | 🪀 bobber        | 1.56          | glorpiusbot      | 2026-03-25 00:53:43 |
+| 60 ⬇  | 🥪 sandwich      | 1.49          | mir9_9           | 2026-07-25 22:28:21 |
+| 61 ⬇  | 🫙 jar           | 1.43          | bubinga          | 2026-07-25 23:21:08 |
+| 62 ⬇  | 🩰 balletshoes   | 1.25          | delfino921       | 2025-02-22 23:48:09 |
+| 63 ⬇  | 🧤 gloves        | 0.98          | artibuhn         | 2025-11-09 17:41:43 |
+| 64 ⬇  | 🌿 seaweed       | 0.88          | smurfcat258      | 2025-05-14 21:25:22 |
+| 65 ⬇  | 🎱 8ball         | 0.74          | glorpiusbot      | 2025-12-22 01:06:01 |
+| 66 ⬇  | 📱 iphone        | 0.43          | glorpiusbot      | 2026-03-23 16:02:48 |
+| 67 ⬇  | 🧵 wireline      | 0.37          | glorpiusbot      | 2025-09-19 09:56:00 |
+| 68 ⬇  | 🕸️ spiderweb      | 0.32          | respirate_       | 2025-11-26 07:41:24 |
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-09-27 09:47:49 UTC_
+_Last updated at 2026-12-27 10:19:26 UTC_

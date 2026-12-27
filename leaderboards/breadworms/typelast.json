@@ -1,31 +1,32 @@
 {
 	"8ball": {
-		"player": "kohrro",
-		"playerid": 2887,
-		"weight": 0.47,
+		"player": "qu4ttromila",
+		"playerid": 58,
+		"verified": true,
+		"weight": 0.04,
 		"bot": "gofishgame",
 		"fishtype": "🎱",
 		"fishname": "8ball",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 295390,
-		"chatid": 92242,
-		"date": "2026-11-05T23:06:08Z",
-		"rank": 70
+		"fishid": 301224,
+		"chatid": 93124,
+		"date": "2026-12-26T16:17:00Z",
+		"rank": 129
 	},
 	"acorn": {
-		"player": "esvelles2",
-		"playerid": 2360,
-		"weight": 1.52,
+		"player": "qu4ttromila",
+		"playerid": 58,
+		"verified": true,
 		"bot": "gofishgame",
 		"fishtype": "🌰",
 		"fishname": "acorn",
-		"catchtype": "normal",
+		"catchtype": "sonnythrow",
 		"chat": "breadworms",
-		"fishid": 298570,
-		"chatid": 92737,
-		"date": "2026-11-28T15:24:39Z",
-		"rank": 92
+		"fishid": 301225,
+		"chatid": 93125,
+		"date": "2026-12-26T16:17:39Z",
+		"rank": 130
 	},
 	"ant": {
 		"player": "fishingalt",
@@ -39,7 +40,7 @@
 		"fishid": 283471,
 		"chatid": 89792,
 		"date": "2026-08-12T09:19:20Z",
-		"rank": 44
+		"rank": 34
 	},
 	"apple": {
 		"player": "chudceo",
@@ -53,7 +54,7 @@
 		"fishid": 296340,
 		"chatid": 92505,
 		"date": "2026-11-09T20:52:30Z",
-		"rank": 74
+		"rank": 59
 	},
 	"balletshoes": {
 		"player": "gardenweeds",
@@ -67,7 +68,7 @@
 		"fishid": 292344,
 		"chatid": 91709,
 		"date": "2026-10-14T11:45:33Z",
-		"rank": 63
+		"rank": 51
 	},
 	"bat": {
 		"player": "esvelles2",
@@ -81,21 +82,21 @@
 		"fishid": 287745,
 		"chatid": 90728,
 		"date": "2026-09-15T13:37:52Z",
-		"rank": 53
+		"rank": 43
 	},
 	"beaver": {
-		"player": "kohrro",
-		"playerid": 2887,
-		"weight": 12.75,
+		"player": "dougiefresh_83",
+		"playerid": 129,
+		"weight": 41.04,
 		"bot": "gofishgame",
 		"fishtype": "🦫",
 		"fishname": "beaver",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 295396,
-		"chatid": 92243,
-		"date": "2026-11-05T23:58:13Z",
-		"rank": 71
+		"fishid": 300926,
+		"chatid": 93039,
+		"date": "2026-12-25T03:17:23Z",
+		"rank": 103
 	},
 	"bee": {
 		"player": "ommcyrene",
@@ -109,7 +110,7 @@
 		"fishid": 282097,
 		"chatid": 89580,
 		"date": "2026-08-03T23:50:36Z",
-		"rank": 35
+		"rank": 25
 	},
 	"beetle": {
 		"player": "larvaew",
@@ -123,20 +124,20 @@
 		"fishid": 282098,
 		"chatid": 89581,
 		"date": "2026-08-03T23:54:01Z",
-		"rank": 36
+		"rank": 26
 	},
 	"bell": {
-		"player": "dougiefresh_83",
-		"playerid": 129,
+		"player": "esvelles",
+		"playerid": 3551,
 		"bot": "gofishgame",
 		"fishtype": "🔔",
 		"fishname": "bell",
-		"catchtype": "giftbell",
+		"catchtype": "sonnythrow",
 		"chat": "breadworms",
-		"fishid": 223256,
-		"chatid": 79931,
-		"date": "2025-12-14T21:42:39Z",
-		"rank": 5
+		"fishid": 300991,
+		"chatid": 93059,
+		"date": "2026-12-25T11:36:08Z",
+		"rank": 107
 	},
 	"beveragebox": {
 		"player": "osnyisdead",
@@ -150,7 +151,7 @@
 		"fishid": 290488,
 		"chatid": 91392,
 		"date": "2026-09-30T00:54:04Z",
-		"rank": 58
+		"rank": 46
 	},
 	"bilberries": {
 		"player": "ytp_dl",
@@ -164,22 +165,21 @@
 		"fishid": 271512,
 		"chatid": 87247,
 		"date": "2026-06-27T20:06:36Z",
-		"rank": 28
+		"rank": 18
 	},
 	"blackcat": {
-		"player": "leanmeister",
-		"playerid": 135,
-		"verified": true,
-		"weight": 8.83,
+		"player": "derintu",
+		"playerid": 3638,
+		"weight": 4.67,
 		"bot": "gofishgame",
 		"fishtype": "🐈‍⬛",
 		"fishname": "blackcat",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 223431,
-		"chatid": 79966,
-		"date": "2025-12-15T09:12:26Z",
-		"rank": 6
+		"fishid": 300960,
+		"chatid": 93050,
+		"date": "2026-12-25T08:29:13Z",
+		"rank": 106
 	},
 	"blowfish": {
 		"player": "chudceo",
@@ -193,21 +193,22 @@
 		"fishid": 295014,
 		"chatid": 92146,
 		"date": "2026-11-04T02:37:39Z",
-		"rank": 68
+		"rank": 56
 	},
 	"bluewhale": {
-		"player": "esvelles",
-		"playerid": 3551,
-		"weight": 241.84,
+		"player": "qu4ttromila",
+		"playerid": 58,
+		"verified": true,
+		"weight": 34.62,
 		"bot": "gofishgame",
 		"fishtype": "🐳",
 		"fishname": "bluewhale",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 298912,
-		"chatid": 92765,
-		"date": "2026-11-30T12:23:29Z",
-		"rank": 95
+		"fishid": 300818,
+		"chatid": 93019,
+		"date": "2026-12-24T13:05:02Z",
+		"rank": 100
 	},
 	"bobacup": {
 		"player": "feelsaceman",
@@ -221,21 +222,22 @@
 		"fishid": 196611,
 		"chatid": 73692,
 		"date": "2025-08-31T16:07:35Z",
-		"rank": 4
+		"rank": 3
 	},
 	"bobber": {
-		"player": "qu4ttromila",
-		"playerid": 58,
+		"player": "breadworms",
+		"playerid": 26,
 		"verified": true,
+		"weight": 0.06,
 		"bot": "gofishgame",
 		"fishtype": "🪀",
 		"fishname": "bobber",
-		"catchtype": "release",
+		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300442,
-		"chatid": 92922,
-		"date": "2026-12-19T17:06:00Z",
-		"rank": 126
+		"fishid": 301196,
+		"chatid": 93113,
+		"date": "2026-12-26T13:32:52Z",
+		"rank": 123
 	},
 	"bone": {
 		"player": "gawblemachine",
@@ -249,7 +251,7 @@
 		"fishid": 285559,
 		"chatid": 90343,
 		"date": "2026-08-28T23:47:56Z",
-		"rank": 47
+		"rank": 37
 	},
 	"boot": {
 		"player": "qu4ttromila",
@@ -264,7 +266,7 @@
 		"fishid": 300441,
 		"chatid": 92921,
 		"date": "2026-12-19T17:05:21Z",
-		"rank": 124
+		"rank": 84
 	},
 	"briefs": {
 		"player": "miiiiisho",
@@ -279,7 +281,7 @@
 		"fishid": 292331,
 		"chatid": 91706,
 		"date": "2026-10-14T07:58:05Z",
-		"rank": 62
+		"rank": 50
 	},
 	"butterfly": {
 		"player": "dazedforevermore",
@@ -294,7 +296,7 @@
 		"fishid": 281795,
 		"chatid": 89495,
 		"date": "2026-08-02T20:15:51Z",
-		"rank": 32
+		"rank": 22
 	},
 	"cactus": {
 		"player": "ommcyrene",
@@ -308,7 +310,7 @@
 		"fishid": 282466,
 		"chatid": 89657,
 		"date": "2026-08-05T13:56:07Z",
-		"rank": 38
+		"rank": 28
 	},
 	"candle": {
 		"player": "fishingalt",
@@ -321,34 +323,34 @@
 		"fishid": 296432,
 		"chatid": 92522,
 		"date": "2026-11-10T09:13:14Z",
-		"rank": 75
+		"rank": 60
 	},
 	"candy": {
-		"player": "osnyisdead",
-		"playerid": 2701,
+		"player": "fishingalt",
+		"playerid": 1459,
 		"bot": "gofishgame",
 		"fishtype": "🍬",
 		"fishname": "candy",
-		"catchtype": "release",
+		"catchtype": "sonnythrow",
 		"chat": "breadworms",
-		"fishid": 300439,
-		"chatid": 92919,
-		"date": "2026-12-19T16:46:36Z",
-		"rank": 123
+		"fishid": 301189,
+		"chatid": 93111,
+		"date": "2026-12-26T12:34:50Z",
+		"rank": 121
 	},
 	"cannedfood": {
-		"player": "esvelles",
-		"playerid": 3551,
-		"weight": 1.83,
+		"player": "osnyisdead",
+		"playerid": 2701,
+		"weight": 3.41,
 		"bot": "gofishgame",
 		"fishtype": "🥫",
 		"fishname": "cannedfood",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300429,
-		"chatid": 92914,
-		"date": "2026-12-19T14:11:37Z",
-		"rank": 121
+		"fishid": 301023,
+		"chatid": 93068,
+		"date": "2026-12-25T16:09:25Z",
+		"rank": 111
 	},
 	"cardinal": {
 		"player": "qu4ttromila",
@@ -363,7 +365,7 @@
 		"fishid": 300462,
 		"chatid": 92928,
 		"date": "2026-12-19T23:56:36Z",
-		"rank": 132
+		"rank": 85
 	},
 	"caterpillar": {
 		"player": "ytp_dl",
@@ -377,21 +379,21 @@
 		"fishid": 283651,
 		"chatid": 89845,
 		"date": "2026-08-13T02:04:43Z",
-		"rank": 45
+		"rank": 35
 	},
 	"clover": {
-		"player": "esvelles2",
-		"playerid": 2360,
-		"weight": 4.61,
+		"player": "derintu",
+		"playerid": 3638,
+		"weight": 0.76,
 		"bot": "gofishgame",
 		"fishtype": "☘️",
 		"fishname": "clover",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 298823,
-		"chatid": 92754,
-		"date": "2026-11-29T13:40:20Z",
-		"rank": 94
+		"fishid": 301214,
+		"chatid": 93120,
+		"date": "2026-12-26T15:23:20Z",
+		"rank": 125
 	},
 	"coat": {
 		"player": "fishingalt",
@@ -405,7 +407,7 @@
 		"fishid": 243510,
 		"chatid": 83550,
 		"date": "2026-02-27T10:26:31Z",
-		"rank": 19
+		"rank": 11
 	},
 	"cockroach": {
 		"player": "osnyisdead",
@@ -419,36 +421,34 @@
 		"fishid": 300389,
 		"chatid": 92906,
 		"date": "2026-12-18T22:55:07Z",
-		"rank": 118
+		"rank": 83
 	},
 	"compass": {
-		"player": "qu4ttromila",
-		"playerid": 58,
-		"verified": true,
-		"weight": 18.47,
+		"player": "esvelles",
+		"playerid": 3551,
+		"weight": 7.08,
 		"bot": "gofishgame",
 		"fishtype": "🧭",
 		"fishname": "compass",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 230470,
-		"chatid": 81070,
-		"date": "2026-01-01T16:19:47Z",
-		"rank": 11
+		"fishid": 301005,
+		"chatid": 93062,
+		"date": "2026-12-25T13:32:30Z",
+		"rank": 108
 	},
 	"cookie": {
-		"player": "qu4ttromila",
-		"playerid": 58,
-		"verified": true,
+		"player": "esvelles",
+		"playerid": 3551,
 		"bot": "gofishgame",
 		"fishtype": "🍪",
 		"fishname": "cookie",
 		"catchtype": "giftwinter",
 		"chat": "breadworms",
-		"fishid": 253531,
-		"chatid": 84935,
-		"date": "2026-04-09T03:56:25Z",
-		"rank": 24
+		"fishid": 301177,
+		"chatid": 93106,
+		"date": "2026-12-26T11:57:32Z",
+		"rank": 119
 	},
 	"coral": {
 		"player": "esvelles",
@@ -462,22 +462,21 @@
 		"fishid": 300114,
 		"chatid": 92875,
 		"date": "2026-12-15T16:13:49Z",
-		"rank": 107
+		"rank": 80
 	},
 	"crab": {
-		"player": "miiiiisho",
-		"playerid": 2,
-		"verified": true,
-		"weight": 0.52,
+		"player": "osnyisdead",
+		"playerid": 2701,
+		"weight": 0.56,
 		"bot": "gofishgame",
 		"fishtype": "🦀",
 		"fishname": "crab",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300266,
-		"chatid": 92890,
-		"date": "2026-12-17T08:46:11Z",
-		"rank": 111
+		"fishid": 300941,
+		"chatid": 93044,
+		"date": "2026-12-25T06:15:09Z",
+		"rank": 105
 	},
 	"cricket": {
 		"player": "lluuucy",
@@ -492,21 +491,21 @@
 		"fishid": 252274,
 		"chatid": 84766,
 		"date": "2026-04-05T00:52:31Z",
-		"rank": 21
+		"rank": 13
 	},
 	"crocodile": {
-		"player": "esvelles",
-		"playerid": 3551,
-		"weight": 49.15,
+		"player": "larvaew",
+		"playerid": 1212,
+		"weight": 40.21,
 		"bot": "gofishgame",
 		"fishtype": "🐊",
 		"fishname": "crocodile",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300366,
-		"chatid": 92899,
-		"date": "2026-12-18T15:18:53Z",
-		"rank": 114
+		"fishid": 300757,
+		"chatid": 92993,
+		"date": "2026-12-24T04:09:11Z",
+		"rank": 95
 	},
 	"crowberries": {
 		"player": "fishingalt",
@@ -520,7 +519,7 @@
 		"fishid": 270982,
 		"chatid": 87112,
 		"date": "2026-06-26T10:34:43Z",
-		"rank": 27
+		"rank": 17
 	},
 	"crown": {
 		"player": "respirate_",
@@ -534,7 +533,7 @@
 		"fishid": 190614,
 		"chatid": 72544,
 		"date": "2025-07-29T22:34:15Z",
-		"rank": 3
+		"rank": 2
 	},
 	"dagger": {
 		"player": "gardenweeds",
@@ -548,7 +547,7 @@
 		"fishid": 289183,
 		"chatid": 91119,
 		"date": "2026-09-21T11:45:03Z",
-		"rank": 56
+		"rank": 45
 	},
 	"darksunglasses": {
 		"player": "ommcyrene",
@@ -562,7 +561,7 @@
 		"fishid": 286236,
 		"chatid": 90470,
 		"date": "2026-09-03T09:54:16Z",
-		"rank": 51
+		"rank": 41
 	},
 	"deadbody": {
 		"player": "breadworms",
@@ -577,7 +576,7 @@
 		"fishid": 298778,
 		"chatid": 92747,
 		"date": "2026-12-02T03:18:29Z",
-		"rank": 96
+		"rank": 75
 	},
 	"deadleaves": {
 		"player": "chudceo",
@@ -591,21 +590,21 @@
 		"fishid": 296695,
 		"chatid": 92560,
 		"date": "2026-11-12T01:52:57Z",
-		"rank": 81
+		"rank": 66
 	},
 	"dolphin": {
-		"player": "dougiefresh_83",
-		"playerid": 129,
-		"weight": 73.21,
+		"player": "osnyisdead",
+		"playerid": 2701,
+		"weight": 7.99,
 		"bot": "gofishgame",
 		"fishtype": "🐬",
 		"fishname": "dolphin",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 299631,
-		"chatid": 92831,
-		"date": "2026-12-10T02:42:05Z",
-		"rank": 98
+		"fishid": 300646,
+		"chatid": 92969,
+		"date": "2026-12-22T19:28:34Z",
+		"rank": 89
 	},
 	"dragon": {
 		"player": "osnyisdead",
@@ -619,7 +618,7 @@
 		"fishid": 298348,
 		"chatid": 92701,
 		"date": "2026-11-26T17:50:02Z",
-		"rank": 88
+		"rank": 71
 	},
 	"duck": {
 		"player": "osnyisdead",
@@ -633,7 +632,7 @@
 		"fishid": 298042,
 		"chatid": 92672,
 		"date": "2026-11-23T16:54:57Z",
-		"rank": 86
+		"rank": 70
 	},
 	"emptynest": {
 		"player": "derintu",
@@ -647,7 +646,7 @@
 		"fishid": 295555,
 		"chatid": 92312,
 		"date": "2026-11-06T14:50:05Z",
-		"rank": 72
+		"rank": 58
 	},
 	"feather": {
 		"player": "derintu",
@@ -661,21 +660,21 @@
 		"fishid": 293809,
 		"chatid": 91895,
 		"date": "2026-10-26T16:12:40Z",
-		"rank": 66
+		"rank": 54
 	},
 	"fish": {
-		"player": "chudceo",
-		"playerid": 1369,
-		"weight": 10.68,
+		"player": "derintu",
+		"playerid": 3638,
+		"weight": 2.07,
 		"bot": "gofishgame",
 		"fishtype": "🐟",
 		"fishname": "fish",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300452,
-		"chatid": 92927,
-		"date": "2026-12-19T20:54:32Z",
-		"rank": 131
+		"fishid": 301205,
+		"chatid": 93117,
+		"date": "2026-12-26T14:21:50Z",
+		"rank": 124
 	},
 	"fly": {
 		"player": "fishingalt",
@@ -689,21 +688,21 @@
 		"fishid": 283339,
 		"chatid": 89759,
 		"date": "2026-08-11T16:41:35Z",
-		"rank": 42
+		"rank": 32
 	},
 	"frog": {
-		"player": "osnyisdead",
-		"playerid": 2701,
-		"weight": 1.75,
+		"player": "rinfernity",
+		"playerid": 2114,
+		"weight": 2.52,
 		"bot": "gofishgame",
 		"fishtype": "🐸",
 		"fishname": "frog",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300388,
-		"chatid": 92905,
-		"date": "2026-12-18T22:00:40Z",
-		"rank": 117
+		"fishid": 300657,
+		"chatid": 92974,
+		"date": "2026-12-22T21:19:08Z",
+		"rank": 91
 	},
 	"genie": {
 		"player": "esvelles",
@@ -717,21 +716,21 @@
 		"fishid": 296476,
 		"chatid": 92538,
 		"date": "2026-11-10T13:41:13Z",
-		"rank": 76
+		"rank": 61
 	},
 	"gloves": {
-		"player": "esvelles",
-		"playerid": 3551,
-		"weight": 0.3,
+		"player": "esvelles2",
+		"playerid": 2360,
+		"weight": 0.76,
 		"bot": "gofishgame",
 		"fishtype": "🧤",
 		"fishname": "gloves",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 299036,
-		"chatid": 92772,
-		"date": "2026-12-03T12:15:28Z",
-		"rank": 97
+		"fishid": 301228,
+		"chatid": 93127,
+		"date": "2026-12-26T16:26:50Z",
+		"rank": 132
 	},
 	"goose": {
 		"player": "gstaman911",
@@ -745,7 +744,7 @@
 		"fishid": 241654,
 		"chatid": 83250,
 		"date": "2026-02-18T03:12:34Z",
-		"rank": 18
+		"rank": 10
 	},
 	"grass": {
 		"player": "ommcyrene",
@@ -759,7 +758,7 @@
 		"fishid": 276912,
 		"chatid": 88257,
 		"date": "2026-07-19T11:08:24Z",
-		"rank": 30
+		"rank": 20
 	},
 	"hat": {
 		"player": "esvelles",
@@ -773,36 +772,37 @@
 		"fishid": 288329,
 		"chatid": 90885,
 		"date": "2026-09-17T16:14:38Z",
-		"rank": 54
+		"rank": 44
 	},
 	"hook": {
-		"player": "miiiiisho",
-		"playerid": 2,
+		"player": "breadworms",
+		"playerid": 26,
 		"verified": true,
-		"weight": 1.37,
+		"weight": 1.51,
 		"bot": "gofishgame",
 		"fishtype": "🪝",
 		"fishname": "hook",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300446,
-		"chatid": 92925,
-		"date": "2026-12-19T17:58:40Z",
-		"rank": 129
+		"fishid": 301097,
+		"chatid": 93072,
+		"date": "2026-12-26T01:28:40Z",
+		"rank": 112
 	},
 	"icecube": {
-		"player": "dougiefresh_83",
-		"playerid": 129,
-		"weight": 2.01,
+		"player": "miiiiisho",
+		"playerid": 2,
+		"verified": true,
+		"weight": 4.03,
 		"bot": "gofishgame",
 		"fishtype": "🧊",
 		"fishname": "icecube",
-		"catchtype": "normal",
+		"catchtype": "mouth",
 		"chat": "breadworms",
-		"fishid": 300337,
-		"chatid": 92894,
-		"date": "2026-12-18T06:39:09Z",
-		"rank": 113
+		"fishid": 300471,
+		"chatid": 92931,
+		"date": "2026-12-20T06:18:26Z",
+		"rank": 86
 	},
 	"icesaw": {
 		"player": "osnyisdead",
@@ -816,35 +816,36 @@
 		"fishid": 232252,
 		"chatid": 81384,
 		"date": "2026-01-09T12:48:53Z",
-		"rank": 14
+		"rank": 8
 	},
 	"iceskate": {
-		"player": "osnyisdead",
-		"playerid": 2701,
-		"weight": 1.97,
+		"player": "breadworms",
+		"playerid": 26,
+		"verified": true,
+		"weight": 0.03,
 		"bot": "gofishgame",
 		"fishtype": "⛸️",
 		"fishname": "iceskate",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 232659,
-		"chatid": 81471,
-		"date": "2026-01-10T23:12:30Z",
-		"rank": 15
+		"fishid": 301017,
+		"chatid": 93066,
+		"date": "2026-12-25T15:33:23Z",
+		"rank": 109
 	},
 	"iphone": {
-		"player": "orldofwarcraft",
-		"playerid": 3937,
-		"weight": 1.73,
+		"player": "chudceo",
+		"playerid": 1369,
+		"weight": 0.4,
 		"bot": "gofishgame",
 		"fishtype": "📱",
 		"fishname": "iphone",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 298416,
-		"chatid": 92715,
-		"date": "2026-11-27T02:41:14Z",
-		"rank": 89
+		"fishid": 301124,
+		"chatid": 93082,
+		"date": "2026-12-26T04:51:16Z",
+		"rank": 116
 	},
 	"jar": {
 		"player": "kishma9",
@@ -859,7 +860,7 @@
 		"fishid": 285561,
 		"chatid": 90344,
 		"date": "2026-08-28T23:48:28Z",
-		"rank": 48
+		"rank": 38
 	},
 	"jellyfish": {
 		"player": "breadworms",
@@ -874,7 +875,7 @@
 		"fishid": 290508,
 		"chatid": 91398,
 		"date": "2026-09-30T04:51:15Z",
-		"rank": 60
+		"rank": 48
 	},
 	"kite": {
 		"player": "chudceo",
@@ -888,7 +889,7 @@
 		"fishid": 297236,
 		"chatid": 92605,
 		"date": "2026-11-16T04:28:17Z",
-		"rank": 82
+		"rank": 67
 	},
 	"ladybug": {
 		"player": "fishingalt",
@@ -902,7 +903,7 @@
 		"fishid": 283292,
 		"chatid": 89736,
 		"date": "2026-08-11T09:59:14Z",
-		"rank": 40
+		"rank": 30
 	},
 	"leaf": {
 		"player": "esvelles2",
@@ -916,7 +917,7 @@
 		"fishid": 298024,
 		"chatid": 92667,
 		"date": "2026-11-23T11:30:28Z",
-		"rank": 85
+		"rank": 69
 	},
 	"letter": {
 		"player": "leanmeister",
@@ -930,36 +931,36 @@
 		"fishid": 230452,
 		"chatid": 81063,
 		"date": "2026-01-01T15:07:48Z",
-		"rank": 9
+		"rank": 6
 	},
 	"lizard": {
-		"player": "esvelles2",
-		"playerid": 2360,
-		"weight": 0.27,
+		"player": "dougiefresh_83",
+		"playerid": 129,
+		"weight": 3.02,
 		"bot": "gofishgame",
 		"fishtype": "🦎",
 		"fishname": "lizard",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 298250,
-		"chatid": 92695,
-		"date": "2026-11-25T23:17:22Z",
-		"rank": 87
+		"fishid": 301108,
+		"chatid": 93075,
+		"date": "2026-12-26T02:20:44Z",
+		"rank": 113
 	},
 	"lobster": {
 		"player": "miiiiisho",
 		"playerid": 2,
 		"verified": true,
-		"weight": 7.56,
+		"weight": 63.5,
 		"bot": "gofishgame",
 		"fishtype": "🦞",
 		"fishname": "lobster",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300090,
-		"chatid": 92871,
-		"date": "2026-12-15T11:31:32Z",
-		"rank": 105
+		"fishid": 300680,
+		"chatid": 92979,
+		"date": "2026-12-23T08:55:55Z",
+		"rank": 93
 	},
 	"log": {
 		"player": "dougiefresh_83",
@@ -973,7 +974,7 @@
 		"fishid": 286224,
 		"chatid": 90462,
 		"date": "2026-09-03T05:14:31Z",
-		"rank": 50
+		"rank": 40
 	},
 	"lupine": {
 		"player": "osnyisdead",
@@ -987,21 +988,21 @@
 		"fishid": 296634,
 		"chatid": 92557,
 		"date": "2026-11-11T15:07:53Z",
-		"rank": 79
+		"rank": 64
 	},
 	"lure": {
 		"player": "osnyisdead",
 		"playerid": 2701,
-		"weight": 1.53,
+		"weight": 4.54,
 		"bot": "gofishgame",
 		"fishtype": "🎏",
 		"fishname": "lure",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300404,
-		"chatid": 92908,
-		"date": "2026-12-19T05:40:57Z",
-		"rank": 119
+		"fishid": 300904,
+		"chatid": 93034,
+		"date": "2026-12-24T23:55:39Z",
+		"rank": 102
 	},
 	"mermaid": {
 		"player": "esvelles2",
@@ -1015,7 +1016,7 @@
 		"fishid": 281961,
 		"chatid": 89546,
 		"date": "2026-08-03T15:38:47Z",
-		"rank": 33
+		"rank": 23
 	},
 	"moose": {
 		"player": "breadworms",
@@ -1030,7 +1031,7 @@
 		"fishid": 170659,
 		"chatid": 67825,
 		"date": "2025-05-04T18:44:20Z",
-		"rank": 2
+		"rank": 1
 	},
 	"mosquito": {
 		"player": "osnyisdead",
@@ -1044,7 +1045,7 @@
 		"fishid": 282589,
 		"chatid": 89662,
 		"date": "2026-08-05T23:07:42Z",
-		"rank": 39
+		"rank": 29
 	},
 	"mouse": {
 		"player": "breadworms",
@@ -1059,7 +1060,7 @@
 		"fishid": 297381,
 		"chatid": 92618,
 		"date": "2026-11-17T06:36:50Z",
-		"rank": 83
+		"rank": 68
 	},
 	"mushroom": {
 		"player": "dougiefresh_83",
@@ -1073,49 +1074,49 @@
 		"fishid": 233404,
 		"chatid": 81598,
 		"date": "2026-01-14T01:25:35Z",
-		"rank": 17
+		"rank": 9
 	},
 	"nestwitheggs": {
-		"player": "orldofwarcraft",
-		"playerid": 3937,
-		"weight": 4.63,
+		"player": "derintu",
+		"playerid": 3638,
+		"weight": 10.43,
 		"bot": "gofishgame",
 		"fishtype": "🪺",
 		"fishname": "nestwitheggs",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 289563,
-		"chatid": 91196,
-		"date": "2026-09-23T09:42:08Z",
-		"rank": 57
+		"fishid": 301221,
+		"chatid": 93122,
+		"date": "2026-12-26T15:57:14Z",
+		"rank": 127
 	},
 	"oceanplant": {
-		"player": "esvelles",
-		"playerid": 3551,
-		"weight": 14.16,
+		"player": "dougiefresh_83",
+		"playerid": 129,
+		"weight": 13.92,
 		"bot": "gofishgame",
 		"fishtype": "🍄",
 		"fishname": "oceanplant",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300445,
-		"chatid": 92924,
-		"date": "2026-12-19T17:49:07Z",
-		"rank": 128
+		"fishid": 300775,
+		"chatid": 92998,
+		"date": "2026-12-24T08:45:34Z",
+		"rank": 97
 	},
 	"octopus": {
 		"player": "esvelles",
 		"playerid": 3551,
-		"weight": 35.82,
+		"weight": 56.03,
 		"bot": "gofishgame",
 		"fishtype": "🐙",
 		"fishname": "octopus",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300223,
-		"chatid": 92882,
-		"date": "2026-12-16T19:57:48Z",
-		"rank": 109
+		"fishid": 300652,
+		"chatid": 92972,
+		"date": "2026-12-22T20:59:55Z",
+		"rank": 90
 	},
 	"oildrum": {
 		"player": "osnyisdead",
@@ -1129,7 +1130,7 @@
 		"fishid": 283426,
 		"chatid": 89782,
 		"date": "2026-08-12T00:40:35Z",
-		"rank": 43
+		"rank": 33
 	},
 	"orange": {
 		"player": "chudceo",
@@ -1142,7 +1143,7 @@
 		"fishid": 225856,
 		"chatid": 80288,
 		"date": "2025-12-18T17:29:29Z",
-		"rank": 7
+		"rank": 4
 	},
 	"otter": {
 		"player": "esvelles",
@@ -1156,7 +1157,7 @@
 		"fishid": 300228,
 		"chatid": 92884,
 		"date": "2026-12-16T21:04:36Z",
-		"rank": 110
+		"rank": 82
 	},
 	"owl": {
 		"player": "chudceo",
@@ -1170,35 +1171,36 @@
 		"fishid": 292655,
 		"chatid": 91758,
 		"date": "2026-10-17T04:54:17Z",
-		"rank": 64
+		"rank": 52
 	},
 	"oyster": {
-		"player": "esvelles",
-		"playerid": 3551,
-		"weight": 20.85,
+		"player": "miiiiisho",
+		"playerid": 2,
+		"verified": true,
+		"weight": 10.04,
 		"bot": "gofishgame",
 		"fishtype": "🦪",
 		"fishname": "oyster",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300373,
-		"chatid": 92901,
-		"date": "2026-12-18T18:03:00Z",
-		"rank": 115
+		"fishid": 300817,
+		"chatid": 93018,
+		"date": "2026-12-24T13:01:00Z",
+		"rank": 99
 	},
 	"penguin": {
-		"player": "larvaew",
-		"playerid": 1212,
-		"weight": 13.21,
+		"player": "esvelles",
+		"playerid": 3551,
+		"weight": 7.28,
 		"bot": "gofishgame",
 		"fishtype": "🐧",
 		"fishname": "penguin",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 232664,
-		"chatid": 81473,
-		"date": "2026-01-10T23:30:05Z",
-		"rank": 16
+		"fishid": 301019,
+		"chatid": 93067,
+		"date": "2026-12-25T15:38:01Z",
+		"rank": 110
 	},
 	"plankton": {
 		"player": "esvelles",
@@ -1212,35 +1214,36 @@
 		"fishid": 299669,
 		"chatid": 92833,
 		"date": "2026-12-10T13:57:39Z",
-		"rank": 99
+		"rank": 76
 	},
 	"polarbear": {
-		"player": "derintu",
-		"playerid": 3638,
-		"weight": 14.96,
+		"player": "breadworms",
+		"playerid": 26,
+		"verified": true,
+		"weight": 61.52,
 		"bot": "gofishgame",
 		"fishtype": "🐻‍❄️",
 		"fishname": "polarbear",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 158973,
-		"chatid": 64915,
-		"date": "2025-03-25T15:00:46Z",
-		"rank": 1
+		"fishid": 300933,
+		"chatid": 93041,
+		"date": "2026-12-25T04:41:53Z",
+		"rank": 104
 	},
 	"present": {
-		"player": "qu4ttromila",
-		"playerid": 58,
+		"player": "breadworms",
+		"playerid": 26,
 		"verified": true,
 		"bot": "gofishgame",
 		"fishtype": "🎁",
 		"fishname": "present",
 		"catchtype": "giftpresent",
 		"chat": "breadworms",
-		"fishid": 253529,
-		"chatid": 84933,
-		"date": "2026-04-09T03:54:42Z",
-		"rank": 23
+		"fishid": 301217,
+		"chatid": 93121,
+		"date": "2026-12-26T15:31:42Z",
+		"rank": 126
 	},
 	"pumpkin": {
 		"player": "derinturitierutz",
@@ -1255,7 +1258,7 @@
 		"fishid": 296501,
 		"chatid": 92544,
 		"date": "2026-11-10T15:15:54Z",
-		"rank": 77
+		"rank": 62
 	},
 	"rat": {
 		"player": "derinturitierutz",
@@ -1270,7 +1273,7 @@
 		"fishid": 287673,
 		"chatid": 90709,
 		"date": "2026-09-15T06:40:32Z",
-		"rank": 52
+		"rank": 42
 	},
 	"robin": {
 		"player": "qu4ttromila",
@@ -1285,7 +1288,7 @@
 		"fishid": 283962,
 		"chatid": 89944,
 		"date": "2026-08-14T20:42:52Z",
-		"rank": 46
+		"rank": 36
 	},
 	"rock": {
 		"player": "chudceo",
@@ -1299,7 +1302,7 @@
 		"fishid": 298574,
 		"chatid": 92738,
 		"date": "2026-11-28T16:38:32Z",
-		"rank": 93
+		"rank": 74
 	},
 	"rose": {
 		"player": "orldofwarcraft",
@@ -1313,7 +1316,7 @@
 		"fishid": 293485,
 		"chatid": 91846,
 		"date": "2026-10-24T09:25:27Z",
-		"rank": 65
+		"rank": 53
 	},
 	"sandal": {
 		"player": "ytp_dl",
@@ -1327,7 +1330,7 @@
 		"fishid": 262665,
 		"chatid": 86056,
 		"date": "2026-05-17T08:55:39Z",
-		"rank": 26
+		"rank": 16
 	},
 	"sanddollar": {
 		"player": "gardenweeds",
@@ -1341,7 +1344,7 @@
 		"fishid": 282053,
 		"chatid": 89568,
 		"date": "2026-08-03T20:45:14Z",
-		"rank": 34
+		"rank": 24
 	},
 	"sandwich": {
 		"player": "wispmode",
@@ -1356,7 +1359,7 @@
 		"fishid": 273515,
 		"chatid": 87641,
 		"date": "2026-07-04T22:33:01Z",
-		"rank": 29
+		"rank": 19
 	},
 	"sauropod": {
 		"player": "miiiiisho",
@@ -1371,7 +1374,7 @@
 		"fishid": 300192,
 		"chatid": 92879,
 		"date": "2026-12-16T14:25:23Z",
-		"rank": 108
+		"rank": 81
 	},
 	"scarf": {
 		"player": "feelsaceman",
@@ -1385,7 +1388,7 @@
 		"fishid": 230472,
 		"chatid": 81071,
 		"date": "2026-01-01T16:30:58Z",
-		"rank": 12
+		"rank": 7
 	},
 	"scorpion": {
 		"player": "fishingalt",
@@ -1399,7 +1402,7 @@
 		"fishid": 282211,
 		"chatid": 89616,
 		"date": "2026-08-04T14:39:09Z",
-		"rank": 37
+		"rank": 27
 	},
 	"seacucumber": {
 		"player": "osnyisdead",
@@ -1413,36 +1416,36 @@
 		"fishid": 290497,
 		"chatid": 91393,
 		"date": "2026-09-30T02:09:54Z",
-		"rank": 59
+		"rank": 47
 	},
 	"seal": {
-		"player": "qu4ttromila",
-		"playerid": 58,
+		"player": "breadworms",
+		"playerid": 26,
 		"verified": true,
-		"weight": 30.29,
+		"weight": 4.87,
 		"bot": "gofishgame",
 		"fishtype": "🦭",
 		"fishname": "seal",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300440,
-		"chatid": 92920,
-		"date": "2026-12-19T17:05:21Z",
-		"rank": 124
+		"fishid": 300832,
+		"chatid": 93023,
+		"date": "2026-12-24T14:34:10Z",
+		"rank": 101
 	},
 	"seaweed": {
 		"player": "esvelles2",
 		"playerid": 2360,
-		"weight": 0.62,
+		"weight": 0.06,
 		"bot": "gofishgame",
 		"fishtype": "🌿",
 		"fishname": "seaweed",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300443,
-		"chatid": 92923,
-		"date": "2026-12-19T17:09:03Z",
-		"rank": 127
+		"fishid": 300682,
+		"chatid": 92981,
+		"date": "2026-12-23T10:50:42Z",
+		"rank": 94
 	},
 	"shark": {
 		"player": "miiiiisho",
@@ -1457,49 +1460,51 @@
 		"fishid": 299916,
 		"chatid": 92847,
 		"date": "2026-12-13T13:57:13Z",
-		"rank": 101
+		"rank": 78
 	},
 	"shell": {
-		"player": "osnyisdead",
-		"playerid": 2701,
-		"weight": 2.52,
+		"player": "breadworms",
+		"playerid": 26,
+		"verified": true,
+		"weight": 3.64,
 		"bot": "gofishgame",
 		"fishtype": "🐚",
 		"fishname": "shell",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 299929,
-		"chatid": 92848,
-		"date": "2026-12-13T17:26:05Z",
-		"rank": 102
+		"fishid": 301111,
+		"chatid": 93077,
+		"date": "2026-12-26T02:33:55Z",
+		"rank": 115
 	},
 	"shoppingcart": {
-		"player": "osnyisdead",
-		"playerid": 2701,
-		"weight": 60.59,
+		"player": "miiiiisho",
+		"playerid": 2,
+		"verified": true,
+		"weight": 3.32,
 		"bot": "gofishgame",
 		"fishtype": "🛒",
 		"fishname": "shoppingcart",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 230523,
-		"chatid": 81103,
-		"date": "2026-01-01T20:27:10Z",
-		"rank": 13
+		"fishid": 300773,
+		"chatid": 92997,
+		"date": "2026-12-24T08:28:07Z",
+		"rank": 96
 	},
 	"shrimp": {
-		"player": "esvelles",
-		"playerid": 3551,
-		"weight": 18.58,
+		"player": "derintu",
+		"playerid": 3638,
+		"weight": 1.44,
 		"bot": "gofishgame",
 		"fishtype": "🦐",
 		"fishname": "shrimp",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300387,
-		"chatid": 92904,
-		"date": "2026-12-18T22:00:10Z",
-		"rank": 116
+		"fishid": 301160,
+		"chatid": 93098,
+		"date": "2026-12-26T11:18:18Z",
+		"rank": 117
 	},
 	"skull": {
 		"player": "osnyisdead",
@@ -1513,49 +1518,48 @@
 		"fishid": 298553,
 		"chatid": 92732,
 		"date": "2026-11-28T12:22:57Z",
-		"rank": 91
+		"rank": 73
 	},
 	"slotmachine": {
-		"player": "esvelles",
-		"playerid": 3551,
-		"weight": 32,
+		"player": "esvelles2",
+		"playerid": 2360,
 		"bot": "gofishgame",
 		"fishtype": "🎰",
 		"fishname": "slotmachine",
-		"catchtype": "normal",
+		"catchtype": "release",
 		"chat": "breadworms",
-		"fishid": 295971,
-		"chatid": 92426,
-		"date": "2026-11-08T13:19:36Z",
-		"rank": 73
+		"fishid": 300815,
+		"chatid": 93017,
+		"date": "2026-12-24T12:55:38Z",
+		"rank": 98
 	},
 	"snail": {
-		"player": "esvelles",
-		"playerid": 3551,
-		"weight": 6.59,
+		"player": "chudceo",
+		"playerid": 1369,
+		"weight": 1.54,
 		"bot": "gofishgame",
 		"fishtype": "🐌",
 		"fishname": "snail",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 297732,
-		"chatid": 92644,
-		"date": "2026-11-20T10:51:08Z",
-		"rank": 84
+		"fishid": 301227,
+		"chatid": 93126,
+		"date": "2026-12-26T16:23:27Z",
+		"rank": 131
 	},
 	"snake": {
 		"player": "osnyisdead",
 		"playerid": 2701,
-		"weight": 17.85,
+		"weight": 9.42,
 		"bot": "gofishgame",
 		"fishtype": "🐍",
 		"fishname": "snake",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300098,
-		"chatid": 92872,
-		"date": "2026-12-15T14:28:23Z",
-		"rank": 106
+		"fishid": 301110,
+		"chatid": 93076,
+		"date": "2026-12-26T02:33:45Z",
+		"rank": 114
 	},
 	"sneaker": {
 		"player": "derintu",
@@ -1569,7 +1573,7 @@
 		"fishid": 293917,
 		"chatid": 91920,
 		"date": "2026-10-27T10:01:45Z",
-		"rank": 67
+		"rank": 55
 	},
 	"socks": {
 		"player": "esvelles",
@@ -1583,21 +1587,21 @@
 		"fishid": 298447,
 		"chatid": 92722,
 		"date": "2026-11-27T11:24:36Z",
-		"rank": 90
+		"rank": 72
 	},
 	"spider": {
-		"player": "osnyisdead",
-		"playerid": 2701,
-		"weight": 6.33,
+		"player": "chudceo",
+		"playerid": 1369,
+		"weight": 6.5,
 		"bot": "gofishgame",
 		"fishtype": "🕷️",
 		"fishname": "spider",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300039,
-		"chatid": 92866,
-		"date": "2026-12-14T23:14:02Z",
-		"rank": 103
+		"fishid": 300605,
+		"chatid": 92955,
+		"date": "2026-12-22T03:48:43Z",
+		"rank": 88
 	},
 	"spiderweb": {
 		"player": "chudceo",
@@ -1611,7 +1615,7 @@
 		"fishid": 296589,
 		"chatid": 92546,
 		"date": "2026-11-11T03:18:09Z",
-		"rank": 78
+		"rank": 63
 	},
 	"sponge": {
 		"player": "osnyisdead",
@@ -1625,22 +1629,22 @@
 		"fishid": 295019,
 		"chatid": 92148,
 		"date": "2026-11-04T04:31:02Z",
-		"rank": 69
+		"rank": 57
 	},
 	"squid": {
 		"player": "miiiiisho",
 		"playerid": 2,
 		"verified": true,
-		"weight": 35.94,
+		"weight": 58.13,
 		"bot": "gofishgame",
 		"fishtype": "🦑",
 		"fishname": "squid",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300436,
-		"chatid": 92917,
-		"date": "2026-12-19T15:53:11Z",
-		"rank": 122
+		"fishid": 300479,
+		"chatid": 92935,
+		"date": "2026-12-20T09:24:18Z",
+		"rank": 87
 	},
 	"squirrel": {
 		"player": "chudceo",
@@ -1653,7 +1657,7 @@
 		"fishid": 227041,
 		"chatid": 80504,
 		"date": "2025-12-22T16:47:58Z",
-		"rank": 8
+		"rank": 5
 	},
 	"sunflower": {
 		"player": "gstaman911",
@@ -1667,7 +1671,7 @@
 		"fishid": 285795,
 		"chatid": 90396,
 		"date": "2026-08-31T03:48:42Z",
-		"rank": 49
+		"rank": 39
 	},
 	"sunscreenbottle": {
 		"player": "esvelles",
@@ -1681,7 +1685,7 @@
 		"fishid": 283338,
 		"chatid": 89758,
 		"date": "2026-08-11T16:40:10Z",
-		"rank": 41
+		"rank": 31
 	},
 	"swan": {
 		"player": "derinturitierutz",
@@ -1696,7 +1700,7 @@
 		"fishid": 257604,
 		"chatid": 85514,
 		"date": "2026-04-24T12:59:55Z",
-		"rank": 25
+		"rank": 15
 	},
 	"tacklebox": {
 		"player": "derintu",
@@ -1710,7 +1714,7 @@
 		"fishid": 296640,
 		"chatid": 92559,
 		"date": "2026-11-11T16:18:05Z",
-		"rank": 80
+		"rank": 65
 	},
 	"teddybear": {
 		"player": "esvelles",
@@ -1724,7 +1728,7 @@
 		"fishid": 300080,
 		"chatid": 92870,
 		"date": "2026-12-15T09:27:22Z",
-		"rank": 104
+		"rank": 79
 	},
 	"thongsandal": {
 		"player": "esvelles",
@@ -1738,7 +1742,7 @@
 		"fishid": 291459,
 		"chatid": 91552,
 		"date": "2026-10-07T09:23:18Z",
-		"rank": 61
+		"rank": 49
 	},
 	"tropicalfish": {
 		"player": "esvelles",
@@ -1752,7 +1756,7 @@
 		"fishid": 299905,
 		"chatid": 92846,
 		"date": "2026-12-13T12:25:47Z",
-		"rank": 100
+		"rank": 77
 	},
 	"tulip": {
 		"player": "gstaman911",
@@ -1766,21 +1770,21 @@
 		"fishid": 253476,
 		"chatid": 84921,
 		"date": "2026-04-08T22:17:55Z",
-		"rank": 22
+		"rank": 14
 	},
 	"turtle": {
-		"player": "esvelles",
-		"playerid": 3551,
-		"weight": 12.74,
+		"player": "osnyisdead",
+		"playerid": 2701,
+		"weight": 40.52,
 		"bot": "gofishgame",
 		"fishtype": "🐢",
 		"fishname": "turtle",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300448,
-		"chatid": 92926,
-		"date": "2026-12-19T19:01:58Z",
-		"rank": 130
+		"fishid": 301191,
+		"chatid": 93112,
+		"date": "2026-12-26T12:39:45Z",
+		"rank": 122
 	},
 	"umbrella": {
 		"player": "gardenweeds",
@@ -1794,21 +1798,22 @@
 		"fishid": 281558,
 		"chatid": 89425,
 		"date": "2026-08-01T20:53:33Z",
-		"rank": 31
+		"rank": 21
 	},
 	"whale": {
-		"player": "dougiefresh_83",
-		"playerid": 129,
-		"weight": 53.97,
+		"player": "qu4ttromila",
+		"playerid": 58,
+		"verified": true,
+		"weight": 83.4,
 		"bot": "gofishgame",
 		"fishtype": "🐋",
 		"fishname": "whale",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300407,
-		"chatid": 92909,
-		"date": "2026-12-19T08:09:54Z",
-		"rank": 120
+		"fishid": 301164,
+		"chatid": 93100,
+		"date": "2026-12-26T11:37:35Z",
+		"rank": 118
 	},
 	"wiltedflower": {
 		"player": "orldofwarcraft",
@@ -1822,49 +1827,49 @@
 		"fishid": 243656,
 		"chatid": 83565,
 		"date": "2026-02-28T03:04:58Z",
-		"rank": 20
+		"rank": 12
 	},
 	"wireline": {
-		"player": "ytp_dl",
-		"playerid": 112,
-		"weight": 0.26,
+		"player": "miiiiisho",
+		"playerid": 2,
+		"verified": true,
+		"weight": 0.03,
 		"bot": "gofishgame",
 		"fishtype": "🧵",
 		"fishname": "wireline",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 288425,
-		"chatid": 90911,
-		"date": "2026-09-17T23:18:20Z",
-		"rank": 55
+		"fishid": 301223,
+		"chatid": 93123,
+		"date": "2026-12-26T16:05:13Z",
+		"rank": 128
 	},
 	"worm": {
 		"player": "miiiiisho",
 		"playerid": 2,
 		"verified": true,
-		"weight": 5.63,
+		"weight": 9.29,
 		"bot": "gofishgame",
 		"fishtype": "🪱",
 		"fishname": "worm",
 		"catchtype": "normal",
 		"chat": "breadworms",
-		"fishid": 300274,
-		"chatid": 92891,
-		"date": "2026-12-17T11:54:20Z",
-		"rank": 112
+		"fishid": 300676,
+		"chatid": 92977,
+		"date": "2026-12-23T07:25:32Z",
+		"rank": 92
 	},
 	"wrappingpaper": {
-		"player": "leanmeister",
-		"playerid": 135,
-		"verified": true,
+		"player": "esvelles",
+		"playerid": 3551,
 		"bot": "gofishgame",
 		"fishtype": "🎀",
 		"fishname": "wrappingpaper",
 		"catchtype": "giftwinter",
 		"chat": "breadworms",
-		"fishid": 230449,
-		"chatid": 81060,
-		"date": "2026-01-01T15:07:48Z",
-		"rank": 9
+		"fishid": 301178,
+		"chatid": 93107,
+		"date": "2026-12-26T11:57:32Z",
+		"rank": 119
 	}
 }

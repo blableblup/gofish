@@ -3,9 +3,9 @@
 | Rank  | Player      | Fish seen |
 |:------|:------------|:----------|
 | 1 🥇  | konsminator | 60        |
-| 2 🥈  | mowogan     | 58        |
+| 2 🥈  | mowogan     | 59 (+1)   |
 | 3 🥉  | lolspers    | 41        |
-| 4     | crazy__ape  | 40 (+1)   |
+| 4     | crazy__ape  | 40        |
 | 5     | xtlos       | 34        |
 | 6     | gibbbons    | 27        |
 | 6     | v6r_        | 27        |
@@ -16,4 +16,4 @@ _This does not include fish seen through gifting to another player during the wi
 
 _Only showing fishers who have seen >= 20 fish_
 
-_Last updated at 2026-12-13 09:57:07 UTC_
+_Last updated at 2026-12-27 10:17:54 UTC_

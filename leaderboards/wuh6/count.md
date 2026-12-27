@@ -2,31 +2,31 @@
 
 | Rank  | Player                    | Fish caught |
 |:------|:--------------------------|:------------|
-| 1 🥇  | ranctious                 | 5736 (+69)  |
+| 1 🥇  | ranctious                 | 5806 (+70)  |
 | 2 🥈  | iflya320                  | 5263        |
-| 3 🥉  | bubinga                   | 4652 (+11)  |
-| 4     | theevirus                 | 4438 (+17)  |
-| 5     | eeziiii                   | 4401        |
-| 6     | lobuhtomy                 | 3415 (+37)  |
-| 7     | wowitsdub                 | 2807 (+9)   |
+| 3 🥉  | bubinga                   | 4685 (+33)  |
+| 4     | theevirus                 | 4466 (+28)  |
+| 5     | eeziiii                   | 4409 (+8)   |
+| 6     | lobuhtomy                 | 3440 (+25)  |
+| 7     | wowitsdub                 | 2816 (+9)   |
 | 8     | huuuuuuuuuuuuuuuuuuuuuurz | 2772        |
-| 9     | nndiana*                  | 2045 (+3)   |
+| 9     | nndiana*                  | 2050 (+5)   |
 | 10    | gorillapark               | 1572        |
 | 11    | veny2lbs                  | 954         |
-| 12    | rancbot                   | 920         |
+| 12    | rancbot                   | 935 (+15)   |
 | 13    | creepycode*               | 873         |
-| 14    | feelsaceman               | 606 (+7)    |
+| 14    | feelsaceman               | 629 (+23)   |
 | 15    | mazzo_tv                  | 567         |
-| 16    | caprisen_*                | 470         |
+| 16    | caprisen_*                | 471 (+1)    |
 | 17    | sandwichsundays*          | 400         |
 | 18    | bcarw                     | 370         |
 | 19    | blu_inx                   | 338         |
 | 20    | commanda_u                | 328         |
-| 21    | riririririririririririkko | 303         |
-| 22    | ocrw                      | 296         |
+| 21    | riririririririririririkko | 319 (+16)   |
+| 22    | ocrw                      | 297 (+1)    |
 | 23    | bluberry                  | 267         |
 | 24    | flovrek                   | 257         |
-| 25    | supibot                   | 231 (+1)    |
+| 25    | supibot                   | 231         |
 | 26    | ewpert1                   | 215         |
 | 27    | flvx_flux*                | 205         |
 | 28    | poons_u                   | 151         |
@@ -79,4 +79,4 @@
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-12-20 11:04:10 UTC_
+_Last updated at 2026-12-27 10:20:03 UTC_

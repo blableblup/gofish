@@ -2,7 +2,7 @@
 
 | Rank  | Player                 | Fish caught |
 |:------|:-----------------------|:------------|
-| 1 🥇  | amatuhs                | 295 (+1)    |
+| 1 🥇  | amatuhs                | 299 (+4)    |
 | 2 🥈  | jeffbethyname69        | 233         |
 | 3 🥉  | dolp_fin               | 198         |
 | 4     | boogie_310             | 162         |
@@ -20,10 +20,10 @@
 | 16    | bluezebra17            | 38          |
 | 17    | honeytonguedbee        | 37          |
 | 18    | preemalone             | 34          |
-| 19 ⬆  | anyonebutfejjy         | 29 (+1)     |
+| 19    | anyonebutfejjy         | 29          |
 | 19    | brody5020              | 29          |
-| 21 ⬇  | dwaynepounder          | 28          |
-| 21 ⬇  | onetriforce            | 28          |
+| 21    | dwaynepounder          | 28          |
+| 21    | onetriforce            | 28          |
 | 23    | meanmestar             | 22          |
 | 24    | eldiabloskillet        | 21          |
 | 24    | one_guy_123            | 21          |
@@ -43,4 +43,4 @@
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-12-20 11:04:10 UTC_
+_Last updated at 2026-12-27 10:20:03 UTC_

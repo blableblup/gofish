@@ -2,49 +2,49 @@
 
 | Rank  | Player                    | Fish seen |
 |:------|:--------------------------|:----------|
-| 1 🥇  | nndiana*                  | 109       |
-| 2 🥈  | feelsaceman               | 99        |
-| 3 🥉  | luneckie                  | 98        |
+| 1 🥇  | nndiana*                  | 110 (+1)  |
+| 2 🥈  | feelsaceman               | 103 (+4)  |
+| 3 🥉  | luneckie                  | 100 (+2)  |
 | 4     | bubinga                   | 92        |
 | 4     | jayayseaohbee             | 92        |
-| 6     | blu_inx                   | 87        |
+| 6     | blu_inx                   | 88 (+1)   |
 | 7     | mazzo_tv                  | 86        |
 | 8     | llikotesnecil             | 83        |
 | 9     | huuuuuuuuuuuuuuuuuuuuuurz | 79        |
 | 10    | boyykisser                | 77        |
-| 11    | deatron                   | 76        |
-| 11    | lobuhtomy                 | 76        |
+| 10 ⬆  | deatron                   | 77 (+1)   |
+| 12 ⬇  | lobuhtomy                 | 76        |
 | 13    | bluberry                  | 72        |
 | 13    | joshuabzz                 | 72        |
+| 13 ⬆  | kevinlukejager            | 72 (+2)   |
 | 13    | poons_u                   | 72        |
-| 16    | caprisen_*                | 71        |
-| 16    | flunke_                   | 71        |
-| 16    | jr_mime                   | 71        |
-| 16 ⬆  | sklortch                  | 71 (+1)   |
-| 20 ⬇  | kevinlukejager            | 70        |
-| 20 ⬇  | sandwichsundays*          | 70        |
-| 22    | sillymeow32               | 69        |
-| 22    | zwockel01                 | 69        |
-| 24    | gorillapark               | 67        |
-| 24    | pengeg                    | 67        |
-| 24    | theevirus                 | 67        |
-| 27    | ratot                     | 66        |
-| 28 ⬆  | maplegif                  | 65 (+3)   |
-| 28    | rottarded                 | 65        |
-| 30 ⬇  | divra__                   | 63        |
-| 31 ⬇  | angus_lpc                 | 62        |
-| 31 ⬇  | inders                    | 62        |
-| 31 ⬇  | jem_mp3                   | 62        |
-| 34 ⬆  | bamfzi                    | 61 (+1)   |
+| 13 ⬆  | sklortch                  | 72 (+1)   |
+| 18 ⬇  | caprisen_*                | 71        |
+| 18 ⬇  | flunke_                   | 71        |
+| 18 ⬇  | jr_mime                   | 71        |
+| 21 ⬆  | maplegif                  | 70 (+5)   |
+| 21 ⬇  | sandwichsundays*          | 70        |
+| 23 ⬇  | sillymeow32               | 69        |
+| 23 ⬇  | zwockel01                 | 69        |
+| 25 ⬇  | gorillapark               | 67        |
+| 25 ⬇  | pengeg                    | 67        |
+| 25 ⬇  | theevirus                 | 67        |
+| 28 ⬇  | ratot                     | 66        |
+| 29 ⬇  | rottarded                 | 65        |
+| 30    | divra__                   | 63        |
+| 31    | angus_lpc                 | 62        |
+| 31    | inders                    | 62        |
+| 31    | jem_mp3                   | 62        |
+| 34    | bamfzi                    | 61        |
 | 34    | commanda_u                | 61        |
-| 36    | disappointingtrash        | 58        |
-| 36    | eeziiii                   | 58        |
-| 36    | flovrek                   | 58        |
-| 36    | markenzy01                | 58        |
-| 36    | veny2lbs                  | 58        |
-| 41    | iflya320                  | 57        |
-| 41    | kitenbleh                 | 57        |
-| 41    | riririririririririririkko | 57        |
+| 36 ⬆  | riririririririririririkko | 60 (+3)   |
+| 37 ⬇  | flovrek                   | 59 (+1)   |
+| 38 ⬇  | disappointingtrash        | 58        |
+| 38 ⬇  | eeziiii                   | 58        |
+| 38 ⬇  | markenzy01                | 58        |
+| 38 ⬇  | veny2lbs                  | 58        |
+| 42 ⬇  | iflya320                  | 57        |
+| 42 ⬇  | kitenbleh                 | 57        |
 | 44    | benciee                   | 56        |
 | 44    | creepycode*               | 56        |
 | 44    | deo7gen                   | 56        |
@@ -62,9 +62,10 @@
 | 57    | wisdom_frog               | 51        |
 | 59    | bartohehe                 | 50        |
 | 59    | seryxx                    | 50        |
+| 59 🆕 | sidit1g                   | 50        |
 
 _This does not include fish seen through gifting to another player during the winter events!_
 
 _Only showing fishers who have seen >= 50 fish_
 
-_Last updated at 2026-12-13 09:57:07 UTC_
+_Last updated at 2026-12-27 10:17:53 UTC_

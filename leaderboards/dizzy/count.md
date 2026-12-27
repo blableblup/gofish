@@ -12,9 +12,9 @@
 | 8     | ofaisalz       | 334         |
 | 9     | konsminator    | 326         |
 | 10    | notnownico     | 256         |
-| 11    | vagdy          | 255         |
+| 10 ⬆  | vagdy          | 256 (+1)    |
 | 12    | rabituwu       | 243         |
-| 13    | hamoodhabibee  | 223 (+2)    |
+| 13    | hamoodhabibee  | 223         |
 | 14    | simplydrack    | 183         |
 | 15    | ssenario       | 171         |
 | 16    | tairaaaaa      | 170         |
@@ -56,4 +56,4 @@
 
 _Only showing fishers who caught >= 30 fish_
 
-_Last updated at 2026-11-15 09:23:53 UTC_
+_Last updated at 2026-12-27 10:20:03 UTC_

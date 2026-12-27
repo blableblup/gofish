@@ -2,18 +2,18 @@
 
 | Rank | Fish               | Weight in lbs | Player               | Date in UTC         |
 |:-----|:-------------------|:--------------|:---------------------|:--------------------|
-| 62   | 🐬 dolphin         | 97.21         | lanisye              | 2026-12-18 18:13:42 |
-| 61   | 🐙 octopus         | 14.31         | luciafton            | 2026-12-18 17:40:04 |
-| 60   | 🕷️ spider           | 20.81         | flameryder12         | 2026-12-18 17:38:38 |
-| 59   | 🪝 hook            | 1.58          | francosbestie        | 2026-12-18 16:30:44 |
-| 58   | 🐋 whale           | 23.97         | flameryder12         | 2026-12-18 14:55:44 |
-| 57   | 🦪 oyster          | 11.43         | ikannnixl            | 2026-12-17 18:46:08 |
-| 56   | 🎏 lure            | 0.54          | itskoaia             | 2026-12-17 18:28:49 |
-| 55   | 🐟 fish            | 9.34          | lunaluminee          | 2026-12-17 18:27:33 |
-| 54   | 🥫 cannedfood      | 1.66          | mokamp6500           | 2026-12-17 14:13:11 |
-| 53   | 🦑 squid           | 18.64         | smp2k2_              | 2026-12-17 13:45:29 |
-| 52   | 🦕 sauropod        | 144.27        | kleinheld04          | 2026-12-16 18:42:04 |
-| 51   | 🦀 crab            | 2.57          | creative13mind       | 2026-12-16 18:02:10 |
+| 62   | 🦀 crab            | 1.54          | punkish_live         | 2026-12-25 17:22:57 |
+| 61   | 🐬 dolphin         | 97.21         | lanisye              | 2026-12-18 18:13:42 |
+| 60   | 🐙 octopus         | 14.31         | luciafton            | 2026-12-18 17:40:04 |
+| 59   | 🕷️ spider           | 20.81         | flameryder12         | 2026-12-18 17:38:38 |
+| 58   | 🪝 hook            | 1.58          | francosbestie        | 2026-12-18 16:30:44 |
+| 57   | 🐋 whale           | 23.97         | flameryder12         | 2026-12-18 14:55:44 |
+| 56   | 🦪 oyster          | 11.43         | ikannnixl            | 2026-12-17 18:46:08 |
+| 55   | 🎏 lure            | 0.54          | itskoaia             | 2026-12-17 18:28:49 |
+| 54   | 🐟 fish            | 9.34          | lunaluminee          | 2026-12-17 18:27:33 |
+| 53   | 🥫 cannedfood      | 1.66          | mokamp6500           | 2026-12-17 14:13:11 |
+| 52   | 🦑 squid           | 18.64         | smp2k2_              | 2026-12-17 13:45:29 |
+| 51   | 🦕 sauropod        | 144.27        | kleinheld04          | 2026-12-16 18:42:04 |
 | 50   | 🧸 teddybear       | 3.46          | thesleepycarrot      | 2026-12-16 17:55:37 |
 | 49   | 🐊 crocodile       | 88.92         | supertauro           | 2026-12-16 15:58:36 |
 | 48   | 🧤 gloves          | 0.59          | flameryder12         | 2026-12-16 15:47:11 |
@@ -57,7 +57,7 @@
 | 10   | 🩴 thongsandal     | 1.00          | xknownplayer         | 2026-08-24 13:46:37 |
 | 9    | 🍥 sanddollar      | 0.19          | whotookmamulukkikala | 2026-08-05 14:51:08 |
 | 8    | 🧋 bobacup         | 2.29          | xknownplayer         | 2026-08-03 17:03:28 |
-| 7    | 🕶️ darksunglasses   | 4.31          | comborl_             | 2026-07-31 16:48:31 |
+| 7    | 🕶️ darksunglasses   | 4.31          | c0mbination_         | 2026-07-31 16:48:31 |
 | 6    | 🧴 sunscreenbottle | 3.85          | ave0_                | 2026-07-31 14:23:38 |
 | 5    | 🦆 duck            | 3.49          | littlemunnster       | 2026-07-20 13:59:27 |
 | 4    | 🗡️ dagger           | 42.09         | whotookmamulukkikala | 2026-07-18 13:17:44 |
@@ -65,4 +65,4 @@
 | 2    | 🎰 slotmachine     | 0.00          | xknownplayer         | 2026-06-20 14:53:24 |
 | 1    | 🩲 briefs          | 9.54          | venus2642            | 2026-06-18 17:33:46 |
 
-_Last updated at 2026-12-20 11:04:14 UTC_
+_Last updated at 2026-12-27 10:20:02 UTC_

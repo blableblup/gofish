@@ -2,7 +2,7 @@
 
 | Rank  | Player            | Total Weight in lbs |
 |:------|:------------------|:--------------------|
-| 1 🥇  | amatuhs           | 6582.11 (+37.13)    |
+| 1 🥇  | amatuhs           | 6652.40 (+70.29)    |
 | 2 🥈  | jeffbethyname69   | 5635.69             |
 | 3 🥉  | dolp_fin          | 3830.56             |
 | 4     | boogie_310        | 2369.30             |
@@ -22,7 +22,7 @@
 | 18    | one_guy_123       | 446.76              |
 | 19    | dwaynepounder     | 438.31              |
 | 20    | slimdoggiedog     | 438.27              |
-| 21    | anyonebutfejjy    | 416.68 (+0.96)      |
+| 21    | anyonebutfejjy    | 416.68              |
 | 22    | eldiabloskillet   | 379.29              |
 | 23    | brody5020         | 369.60              |
 | 24    | mademooselle      | 313.87              |
@@ -35,4 +35,4 @@
 
 _Only showing fishers with a total weight of >= 200 lbs_
 
-_Last updated at 2026-12-20 11:02:04 UTC_
+_Last updated at 2026-12-27 10:20:00 UTC_

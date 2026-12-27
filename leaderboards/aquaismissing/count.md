@@ -10,15 +10,15 @@
 | 6     | aquaismissing    | 41          |
 | 7     | desxyne          | 39          |
 | 8     | likedom_         | 37          |
-| 9     | cute_ducc        | 35 (+1)     |
+| 9     | cute_ducc        | 36 (+1)     |
 | 10    | stofeyxd*        | 32          |
 | 11    | aistyrax3        | 27          |
 | 11    | yyaaaaaaaas      | 27          |
 | 13    | kaitechpl        | 26          |
 | 13    | velantix*        | 26          |
-| 15    | dom1torii        | 24 (+1)     |
-| 16 ⬇  | kam3l_           | 23          |
-| 16 ⬇  | poggu_           | 23          |
+| 15    | dom1torii        | 24          |
+| 16    | kam3l_           | 23          |
+| 16    | poggu_           | 23          |
 | 18    | kargalay         | 22          |
 | 19    | ggmagician       | 20          |
 | 19    | kaczer1          | 20          |
@@ -34,4 +34,4 @@
 
 _Only showing fishers who caught >= 10 fish_
 
-_Last updated at 2026-12-20 11:04:10 UTC_
+_Last updated at 2026-12-27 10:20:04 UTC_

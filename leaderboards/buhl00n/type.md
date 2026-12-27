@@ -35,8 +35,8 @@
 | 31    | 🧽 sponge       | 15.38         | buhl00n        | 2026-02-27 14:16:31 |
 | 32    | 🐧 penguin      | 11.00         | vagdy          | 2025-12-24 21:25:51 |
 | 33    | 🪺 nestwitheggs | 10.37         | buhl00n        | 2025-12-12 06:12:20 |
-| 34 ⬆  | 🐌 snail        | 10.16 (+0.19) | buhl00n        | 2026-11-24 23:57:26 |
-| 35 ⬇  | 🧊 icecube      | 9.98          | buhl00n        | 2025-12-24 08:30:53 |
+| 34    | 🐌 snail        | 10.16         | buhl00n        | 2026-11-24 23:57:26 |
+| 35    | 🧊 icecube      | 9.98          | buhl00n        | 2025-12-24 08:30:53 |
 | 36    | 💀 skull        | 9.94          | buhl00n        | 2026-10-03 01:23:00 |
 | 37    | 🌵 cactus       | 9.11          | buhl00n        | 2026-07-29 01:47:20 |
 | 38    | 🦀 crab         | 8.95          | buhl00n        | 2026-08-21 08:27:44 |
@@ -70,23 +70,23 @@
 | 66    | 🍁 leaf         | 0.99          | buhl00n        | 2026-11-01 23:25:00 |
 | 67    | 🪚 icesaw       | 0.97          | gimmeschmoneys | 2026-01-03 00:08:11 |
 | 68    | 🐛 caterpillar  | 0.96          | gimmeschmoneys | 2026-08-01 16:19:04 |
-| 69    | 🌾 grass        | 0.93          | buhl00n        | 2026-11-13 14:02:49 |
-| 70    | 🧤 gloves       | 0.92          | buhl00n        | 2025-12-26 18:30:41 |
-| 71    | 🩰 balletshoes  | 0.84          | ofaisalz       | 2026-01-24 15:12:49 |
-| 72    | 🐜 ant          | 0.83          | buhl00n        | 2026-07-31 13:54:44 |
-| 73    | 🌿 seaweed      | 0.81          | buhl00n        | 2025-12-16 06:00:05 |
-| 74    | 🐦 cardinal     | 0.78          | buhl00n        | 2026-01-04 17:08:41 |
-| 75    | 🦂 scorpion     | 0.74          | buhl00n        | 2026-07-25 20:15:18 |
-| 76    | 🪶 feather      | 0.65          | buhl00n        | 2026-06-10 01:27:30 |
-| 77    | 🦟 mosquito     | 0.63          | buhl00n        | 2026-07-31 20:21:56 |
-| 78    | 🧣 scarf        | 0.62          | gimmeschmoneys | 2025-12-31 13:05:59 |
-| 79    | 🍥 sanddollar   | 0.57          | buhl00n        | 2026-08-28 20:51:35 |
-| 80    | 🦋 butterfly    | 0.35          | gimmeschmoneys | 2026-07-23 11:48:01 |
-| 81    | 🎱 8ball        | 0.34          | vagdy          | 2025-12-20 16:50:33 |
+| 69 ⬆  | 🎱 8ball        | 0.94 (+0.60)  | glorp_fishing  | 2026-12-25 07:33:28 |
+| 70 ⬇  | 🌾 grass        | 0.93          | buhl00n        | 2026-11-13 14:02:49 |
+| 71 ⬇  | 🧤 gloves       | 0.92          | buhl00n        | 2025-12-26 18:30:41 |
+| 72 ⬇  | 🩰 balletshoes  | 0.84          | ofaisalz       | 2026-01-24 15:12:49 |
+| 73 ⬇  | 🐜 ant          | 0.83          | buhl00n        | 2026-07-31 13:54:44 |
+| 74 ⬇  | 🌿 seaweed      | 0.81          | buhl00n        | 2025-12-16 06:00:05 |
+| 75 ⬇  | 🐦 cardinal     | 0.78          | buhl00n        | 2026-01-04 17:08:41 |
+| 76 ⬇  | 🦂 scorpion     | 0.74          | buhl00n        | 2026-07-25 20:15:18 |
+| 77 ⬇  | 🪶 feather      | 0.65          | buhl00n        | 2026-06-10 01:27:30 |
+| 78 ⬇  | 🦟 mosquito     | 0.63          | buhl00n        | 2026-07-31 20:21:56 |
+| 79 ⬇  | 🧣 scarf        | 0.62          | gimmeschmoneys | 2025-12-31 13:05:59 |
+| 80 ⬇  | 🍥 sanddollar   | 0.57          | buhl00n        | 2026-08-28 20:51:35 |
+| 81 ⬇  | 🦋 butterfly    | 0.35          | gimmeschmoneys | 2026-07-23 11:48:01 |
 | 82    | ⛸️ iceskate      | 0.31          | gimmeschmoneys | 2025-12-29 07:35:46 |
 | 83    | 🪰 fly          | 0.28          | gimmeschmoneys | 2026-07-31 11:40:38 |
 | 84    | 🐞 ladybug      | 0.12          | buhl00n        | 2026-07-24 18:59:01 |
 
 _If there are multiple records with the same weight, only the player who caught it first is displayed_
 
-_Last updated at 2026-11-29 11:08:19 UTC_
+_Last updated at 2026-12-27 10:19:17 UTC_

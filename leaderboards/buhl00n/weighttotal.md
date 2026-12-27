@@ -2,12 +2,12 @@
 
 | Rank  | Player         | Total Weight in lbs |
 |:------|:---------------|:--------------------|
-| 1 🥇  | buhl00n        | 7958.99 (+30.72)    |
+| 1 🥇  | buhl00n        | 7985.64 (+26.65)    |
 | 2 🥈  | vagdy          | 3768.71             |
 | 3 🥉  | gimmeschmoneys | 2472.64             |
-| 4     | glorp_fishing  | 2041.16             |
+| 4     | glorp_fishing  | 2070.98 (+29.82)    |
 | 5     | ofaisalz       | 940.03              |
 
 _Only showing fishers with a total weight of >= 200 lbs_
 
-_Last updated at 2026-12-20 11:02:04 UTC_
+_Last updated at 2026-12-27 10:20:01 UTC_

@@ -12,13 +12,13 @@
 | 8     | leanmeister           | 102       |
 | 8     | qu4ttromila           | 102       |
 | 10    | dougiefresh_83*       | 100       |
-| 11    | breadworms            | 98        |
-| 11    | dazedforevermore      | 98        |
+| 11    | breadworms            | 99 (+1)   |
+| 12 ⬇  | dazedforevermore      | 98        |
 | 13    | ytp_dl*               | 95        |
 | 14    | kishma9               | 94        |
-| 15    | destin357             | 90        |
-| 15    | miiiiisho             | 90        |
-| 17    | esvelles              | 86        |
+| 15 ⬆  | esvelles              | 92 (+6)   |
+| 16 ⬇  | destin357             | 90        |
+| 16 ⬇  | miiiiisho             | 90        |
 | 18    | ninjaross*            | 78        |
 | 18    | orldofwarcraft        | 78        |
 | 20    | booty_bread           | 77        |
@@ -54,4 +54,4 @@ _This does not include fish seen through gifting to another player during the wi
 
 _Only showing fishers who have seen >= 50 fish_
 
-_Last updated at 2026-12-20 11:02:05 UTC_
+_Last updated at 2026-12-27 10:17:54 UTC_
