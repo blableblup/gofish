@@ -120,7 +120,7 @@
 		"trophies": 3,
 		"silver": 3,
 		"bronze": 6,
-		"rank": 24
+		"rank": 25
 	},
 	"14": {
 		"player": "ninjaross",
@@ -227,19 +227,19 @@
 	"26": {
 		"player": "breadworms",
 		"playerid": 26,
-		"weight": 15,
+		"weight": 17,
 		"date": "0001-01-01T00:00:00Z",
 		"trophies": 2,
-		"silver": 2,
-		"bronze": 14,
-		"rank": 24
+		"silver": 3,
+		"bronze": 16,
+		"rank": 23
 	},
 	"2701": {
 		"player": "osnyisdead",
 		"playerid": 2701,
-		"weight": 399,
+		"weight": 408,
 		"date": "0001-01-01T00:00:00Z",
-		"trophies": 100,
+		"trophies": 103,
 		"silver": 77,
 		"bronze": 44,
 		"rank": 1
@@ -323,11 +323,11 @@
 	"3551": {
 		"player": "esvelles",
 		"playerid": 3551,
-		"weight": 245.5,
+		"weight": 248,
 		"date": "0001-01-01T00:00:00Z",
 		"trophies": 65,
-		"silver": 39,
-		"bronze": 23,
+		"silver": 41,
+		"bronze": 24,
 		"rank": 2
 	},
 	"3638": {
